@@ -95,6 +95,34 @@
 					<default>true</default>
 					<control type="toggle"/>
 				</setting>
+				<setting id="syncPlaylists" type="boolean" label="33263" help="">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="overwriteLocalPlaylists" type="boolean" label="33267" help="33268" parent="syncPlaylists">
+					<level>0</level>
+					<default>false</default>
+					<dependencies>
+						<dependency type="enable">
+							<condition operator="is" setting="syncPlaylists">true</condition>
+						</dependency>
+					</dependencies>
+					<control type="toggle"/>
+				</setting>
+				<setting id="rememberRefusedOverwrites" type="boolean" label="33270" help="33271" parent="syncPlaylists">
+					<level>0</level>
+					<default>true</default>
+					<dependencies>
+						<dependency type="enable">
+							<and>
+								<condition operator="is" setting="syncPlaylists">true</condition>
+								<condition operator="is" setting="overwriteLocalPlaylists">false</condition>
+							</and>
+						</dependency>
+					</dependencies>
+					<control type="toggle"/>
+				</setting>
 			</group>
 			<group id="2" label="33111">
 				<setting id="useDirectPaths" type="integer" label="30511" help="">

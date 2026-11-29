@@ -1249,6 +1249,10 @@ msgctxt "#33262"
 msgid "Dismiss"
 msgstr "Dismiss"
 
+msgctxt "#33263"
+msgid "Sync playlists"
+msgstr "Sync playlists"
+
 msgctxt "#33264"
 msgid "{0}m {1}s"
 msgstr "{0}m {1}s"
@@ -1257,14 +1261,35 @@ msgctxt "#33265"
 msgid "{0}s"
 msgstr "{0}s"
 
+msgctxt "#33266"
+msgid "Some playlists were skipped. See the log for details."
+msgstr "Some playlists were skipped. See the log for details."
+
+msgctxt "#33267"
+msgid "Overwrite local playlists automatically"
+msgstr "Overwrite local playlists automatically"
+
+msgctxt "#33268"
+msgid "Caution: a local playlist sharing its name with a Jellyfin playlist is replaced by the Jellyfin one and its contents are lost, with no prompt and no way back. Leave this off to be asked about each one."
+msgstr "Caution: a local playlist sharing its name with a Jellyfin playlist is replaced by the Jellyfin one and its contents are lost, with no prompt and no way back. Leave this off to be asked about each one."
+
 msgctxt "#33269"
 msgid "Enable UpNext add-on integration"
 msgstr "Enable UpNext add-on integration"
+
+msgctxt "#33270"
+msgid "Do not ask again where overwriting was refused"
+msgstr "Do not ask again where overwriting was refused"
+
+msgctxt "#33271"
+msgid "A local playlist you refuse to overwrite is tagged, and is skipped from then on without asking. Turn this off to be asked about it again."
+msgstr "A local playlist you refuse to overwrite is tagged, and is skipped from then on without asking. Turn this off to be asked about it again."
+
+msgctxt "#33272"
+msgid "The local playlist \"{0}\" has the same name as a Jellyfin playlist.[CR][CR]Overwrite it? The local playlist's contents are lost and this cannot be undone."
+msgstr "The local playlist \"{0}\" has the same name as a Jellyfin playlist.[CR][CR]Overwrite it? The local playlist's contents are lost and this cannot be undone."
 
 #. Reserved: 33257, 33258 and 33260
 #. These are currently translated and
 #. reusing them would require removal
 #. across all language files.
-#. Unused: 33263, 33266, 33267, 33268
-#. Please use these next and remove from
-#. this list.
