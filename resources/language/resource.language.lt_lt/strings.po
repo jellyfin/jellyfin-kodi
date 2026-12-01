@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-21 19:47+0000\n"
+"PO-Revision-Date: 2026-12-01 12:04+0000\n"
 "Last-Translator: Vitalijus <vitalijus.n@gmail.com>\n"
 "Language-Team: Lithuanian <https://translate.jellyfin.org/projects/jellyfin/"
 "jellyfin-kodi/lt/>\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > "
 "19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? "
 "1 : 2);\n"
-"X-Generator: Weblate 2026.11\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 msgctxt "#30002"
 msgid "Force HTTP playback"
@@ -23,7 +23,7 @@ msgstr "Išplėstiniai"
 
 msgctxt "#30115"
 msgid "For Episodes"
-msgstr "Serijoms"
+msgstr "Epizodams"
 
 msgctxt "#30116"
 msgid "For Movies"
@@ -39,7 +39,7 @@ msgstr "Neseniai pridėti filmai"
 
 msgctxt "#30175"
 msgid "Recently Added Episodes"
-msgstr "Neseniai pridėtos serijos"
+msgstr "Neseniai pridėti epizodai"
 
 msgctxt "#30253"
 msgid "Favourite Home Videos"
@@ -151,11 +151,11 @@ msgstr "Žiūrimi Filmai"
 
 msgctxt "#30178"
 msgid "In Progress Episodes"
-msgstr "Žiūrimos serijos"
+msgstr "Žiūrimi epizodai"
 
 msgctxt "#30179"
 msgid "Next Episodes"
-msgstr "Tolesnės serijos"
+msgstr "Kiti epizodai"
 
 msgctxt "#30180"
 msgid "Favorite Movies"
@@ -167,7 +167,7 @@ msgstr "Mėgstami serialai"
 
 msgctxt "#30182"
 msgid "Favorite Episodes"
-msgstr "Mėgstamos serijos"
+msgstr "Mėgstami epizodai"
 
 msgctxt "#30185"
 msgid "Boxsets"
@@ -494,7 +494,7 @@ msgstr "Vietinis (tiesioginiai keliai)"
 
 msgctxt "#30527"
 msgid "Ignore specials in next episodes"
-msgstr "Ignoruoti specialias serijas tolesnėse serijose"
+msgstr "Ignoruoti specialiuosius epizodus kituose epizoduose"
 
 msgctxt "#33047"
 msgid "Kodi can't locate file:"
@@ -891,7 +891,7 @@ msgstr "Nuotolinis kelias"
 
 msgctxt "#30538"
 msgid "Max days in next episodes"
-msgstr "Didžiausias dienų skaičius skyriuje Tolesnės serijos"
+msgstr "Didžiausias dienų skaičius kituose epizoduose"
 
 msgctxt "#33035"
 msgid "Caution! If you choose Native mode, certain Jellyfin features will be missing, such as: Jellyfin cinema mode, direct stream/transcode options and parental access schedule."
