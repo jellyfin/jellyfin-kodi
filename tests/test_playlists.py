@@ -338,7 +338,7 @@ def test_get_playlists_raises_when_the_server_does_not_answer(monkeypatch):
     # A 500 comes back from the http layer as None.
     monkeypatch.setattr(downloader, "_get", lambda *args, **kwargs: None)
 
-    with pytest.raises(Exception):
+    with pytest.raises(RuntimeError):
         downloader.get_playlists()
 
 

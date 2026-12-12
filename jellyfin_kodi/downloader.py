@@ -184,7 +184,12 @@ def get_playlists():
         "Recursive": True,
     }
 
-    return _get("Users/{UserId}/Items", params)["Items"]
+    result = _get("Users/{UserId}/Items", params)
+
+    if not result:
+        raise RuntimeError("Playlist listing failed")
+
+    return result["Items"]
 
 
 @stop
