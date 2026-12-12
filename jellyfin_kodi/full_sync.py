@@ -218,9 +218,10 @@ class FullSync(object):
             self.sync["Libraries"].pop(self.sync["Libraries"].index(library))
             self.sync["RestorePoint"] = {}
 
-        Playlists().sync_playlists()
-        # So the library thread does not repeat it when startup() returns.
-        self.library.playlists_synced = True
+        # At startup the library thread does this once it takes change events.
+        if window("jellyfin_startup.bool"):
+            Playlists().sync_playlists()
+            self.library.playlists_synced = True
 
         elapsed = datetime.datetime.now() - start_time
         settings("SyncInstallRunDone.bool", True)

@@ -90,13 +90,17 @@ class Library(threading.Thread):
 
         LOG.info("--->[ library ]")
 
-        if not self.startup():
+        started = self.startup()
+
+        if not started:
             self.stop_client()
-        elif not self.playlists_synced:
-            # A full sync in startup() already ends with one.
-            Playlists().sync_playlists()
 
         window("jellyfin_startup.bool", True)
+
+        # After the flag, so library changes coming in meanwhile are queued
+        # rather than dropped while a prompt waits for an answer.
+        if started and not self.playlists_synced:
+            Playlists().sync_playlists()
 
         while not self.stop_thread:
 

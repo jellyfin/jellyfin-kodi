@@ -169,21 +169,22 @@ def get_items(parent_id, item_type=None, basic=False, params=None):
 
 
 def get_playlists():
-    """Every playlist visible to the user, regardless of which library holds it."""
-    query = {
-        "url": "Users/{UserId}/Items",
-        "params": {
-            "IncludeItemTypes": "Playlist",
-            "SortBy": "SortName",
-            "SortOrder": "Ascending",
-            "Fields": api.basic_info(),
-            "EnableTotalRecordCount": False,
-            "Recursive": True,
-        },
+    """Every playlist visible to the user, regardless of which library holds it.
+
+    One request rather than _get_items(), which logs a failed request and
+    yields nothing. Synced playlists missing from this list get deleted, so a
+    failure has to raise.
+    """
+    params = {
+        "IncludeItemTypes": "Playlist",
+        "SortBy": "SortName",
+        "SortOrder": "Ascending",
+        "Fields": api.basic_info(),
+        "EnableTotalRecordCount": False,
+        "Recursive": True,
     }
 
-    for items in _get_items(query):
-        yield items
+    return _get("Users/{UserId}/Items", params)["Items"]
 
 
 @stop

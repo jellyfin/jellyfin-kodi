@@ -23,6 +23,7 @@ def make_playlists():
     playlists.remember_refused = False
     playlists.player = FakePlayer()
     playlists.server_address = "http://localhost:8096"
+    playlists.conflicts = []
 
     return playlists
 
@@ -329,3 +330,114 @@ def test_a_tagged_playlist_is_still_not_ours(tmp_path, monkeypatch):
     )
 
     assert playlists.is_ours("music/Bowie.m3u") is False
+
+
+def test_get_playlists_raises_when_the_server_does_not_answer(monkeypatch):
+    import jellyfin_kodi.downloader as downloader
+
+    # A 500 comes back from the http layer as None.
+    monkeypatch.setattr(downloader, "_get", lambda *args, **kwargs: None)
+
+    with pytest.raises(Exception):
+        downloader.get_playlists()
+
+
+def synced(playlists, monkeypatch, answer=False, clock=None, listing=None):
+    """Run sync_playlists over one Jellyfin playlist, Bowie, and record what it did."""
+    import jellyfin_kodi.playlists as module
+
+    calls = {"deleted": [], "written": [], "notified": 0, "asked": 0}
+
+    def fake_dialog(kind, *args, **kwargs):
+        if kind == "notification":
+            calls["notified"] += 1
+
+            return None
+
+        calls["asked"] += 1
+
+        if clock:
+            clock.now += 60
+
+        return answer
+
+    monkeypatch.setattr(module, "settings", lambda *args, **kwargs: True)
+    monkeypatch.setattr(module, "translate", lambda *args: "{0}")
+    monkeypatch.setattr(module, "dialog", fake_dialog)
+    monkeypatch.setattr(
+        module.server,
+        "get_playlists",
+        listing or (lambda: [{"Id": "p1", "Name": "Bowie"}]),
+    )
+    monkeypatch.setattr(
+        module.server, "get_playlist_items", lambda *args, **kwargs: [song("s1", "One")]
+    )
+    playlists.delete_playlists = lambda keep=None: calls["deleted"].append(keep)
+    playlists.write_playlist = lambda path, content: calls["written"].append(path)
+
+    playlists.sync_playlists()
+
+    return calls
+
+
+def test_a_failed_listing_deletes_nothing(monkeypatch):
+    def unreachable():
+        raise ConnectionError("server unreachable")
+
+    calls = synced(make_playlists(), monkeypatch, listing=unreachable)
+
+    assert calls["deleted"] == []
+
+
+def test_a_new_refusal_is_notified(tmp_path, monkeypatch):
+    playlists = conflicted(tmp_path, monkeypatch)
+    calls = synced(playlists, monkeypatch, answer=False)
+
+    assert calls["asked"] == 1
+    assert calls["notified"] == 1
+    assert calls["written"] == []
+
+
+def test_a_remembered_refusal_is_not_notified(tmp_path, monkeypatch):
+    playlists = conflicted(
+        tmp_path, monkeypatch, body="#EXTM3U\n#JELLYFIN-SKIP-OVERWRITE\n/t.mp3\n"
+    )
+    playlists.remember_refused = True
+    calls = synced(playlists, monkeypatch)
+
+    assert calls["asked"] == 0
+    assert calls["notified"] == 0
+
+
+def test_a_skip_during_playback_is_not_notified(tmp_path, monkeypatch):
+    playlists = conflicted(tmp_path, monkeypatch)
+    playlists.player = FakePlayer(playing=True)
+    calls = synced(playlists, monkeypatch)
+
+    assert calls["asked"] == 0
+    assert calls["notified"] == 0
+
+
+class FakeClock(object):
+    now = 1000.0
+
+    def monotonic(self):
+        return self.now
+
+
+def test_an_unanswered_prompt_is_not_remembered(tmp_path, monkeypatch):
+    import jellyfin_kodi.playlists as module
+
+    clock = FakeClock()
+    monkeypatch.setattr(module, "time", clock)
+
+    playlists = conflicted(tmp_path, monkeypatch)
+    playlists.remember_refused = True
+
+    assert synced(playlists, monkeypatch, clock=clock)["asked"] == 1
+    assert "SKIP-OVERWRITE" not in (tmp_path / "Bowie.m3u").read_text(encoding="utf-8")
+
+    # So the next sync asks again.
+    playlists.conflicts = []
+
+    assert synced(playlists, monkeypatch, clock=clock)["asked"] == 1

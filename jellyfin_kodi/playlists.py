@@ -4,6 +4,7 @@
 
 import os
 import re
+import time
 from urllib.parse import urlencode
 
 import xbmc
@@ -63,6 +64,9 @@ class Playlists(object):
         self.remember_refused = settings("rememberRefusedOverwrites.bool")
         self.player = xbmc.Player()
         self.server_address = None
+        # Names of the playlists the user was asked about this run and that
+        # were left alone.
+        self.conflicts = []
 
     def sync_playlists(self):
         """Entry point. Never raises, a failed playlist sync must not abort a library sync."""
@@ -77,30 +81,20 @@ class Playlists(object):
                     self.server.auth.server_id
                 )["address"]
 
-            # get_playlists() pages in parallel, so drain it before walking any
-            # playlist rather than holding one of its threads.
-            playlists = []
-
-            for batch in server.get_playlists():
-                playlists.extend(batch["Items"])
-
             written = set()
-            skipped = []
 
-            for playlist in playlists:
+            for playlist in server.get_playlists():
 
                 path = self.add_playlist(playlist, written)
 
                 if path:
                     written.add(path)
-                else:
-                    skipped.append(playlist["Name"])
 
             self.delete_playlists(keep=written)
             LOG.info("--[ playlists/%s ]", len(written))
 
-            if skipped:
-                self.report_skipped(skipped)
+            if self.conflicts:
+                self.report_skipped(self.conflicts)
         except Exception as error:
             LOG.exception(error)
 
@@ -308,6 +302,8 @@ class Playlists(object):
 
             return False
 
+        asked = time.monotonic()
+
         if dialog(
             "yesno",
             "{jellyfin}",
@@ -318,7 +314,13 @@ class Playlists(object):
 
             return True
 
-        if self.remember_refused:
+        self.conflicts.append(playlist["Name"])
+
+        # Kodi reports a prompt that closed itself as a no. Nobody answered it,
+        # so ask again next time.
+        if time.monotonic() - asked >= PROMPT_TIMEOUT / 1000:
+            LOG.info("[ no answer about playlist ] %s", path)
+        elif self.remember_refused:
             self.mark_refused(path)
 
         return False
