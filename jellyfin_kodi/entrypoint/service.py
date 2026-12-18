@@ -197,6 +197,7 @@ class Service(xbmc.Monitor):
                 "UpdatePassword",
                 "AddLibrarySelection",
                 "RemoveLibrarySelection",
+                "WebSocketReconnected",
             ):
                 return
 
@@ -405,6 +406,17 @@ class Service(xbmc.Monitor):
                 self.connect.register()
             except Exception as error:
                 LOG.exception(error)
+
+        elif method == "WebSocketReconnected" and data.get("ServerId") is None:
+            # Changes made while the websocket was disconnected were never
+            # received; retrieve them the same way as on startup and wake.
+            if (
+                self.library_thread is not None
+                and settings("SyncInstallRunDone.bool")
+                and settings("kodiCompanion.bool")
+            ):
+                LOG.info("--<[ websocket reconnected ]")
+                self.library_thread.fast_sync()
 
         elif method == "GUI.OnScreensaverDeactivated":
 
