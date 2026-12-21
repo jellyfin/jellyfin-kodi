@@ -370,6 +370,8 @@ class TVShows(KodiDb):
                 # This item doesn't belong to a whitelisted library
                 return
 
+            # Save the ID so we don't have to look it up again for the plugin URL.
+            obj["LibraryId"] = library["Id"]
             obj["EpisodeId"] = self.create_entry_episode()
         else:
             if self.get_episode(*values(obj, QU.get_episode_obj)) is None:
@@ -545,9 +547,10 @@ class TVShows(KodiDb):
             obj["FullFilePath"] = obj["Path"] + obj["Filename"]
 
         else:
-            # We need LibraryId
-            library = self.library or find_library(self.server, obj)
-            obj["LibraryId"] = library["Id"]
+            # We already have the library ID for new episodes.
+            if "LibraryId" not in obj:
+                library = self.library or find_library(self.server, obj)
+                obj["LibraryId"] = library["Id"]
             obj["Path"] = "plugin://plugin.video.jellyfin/%s/%s/" % (
                 obj["LibraryId"],
                 obj["SeriesId"],
