@@ -38,7 +38,7 @@ jobs:
             *.zip
 
       - name: Upload to repo server
-        uses: burnett01/rsync-deployments@v9
+        uses: burnett01/rsync-deployments@v10
         with:
           switches: -vrptz
           path: "*.zip"
