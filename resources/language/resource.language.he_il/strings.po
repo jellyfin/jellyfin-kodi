@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-10-12 23:00+0000\n"
-"Last-Translator: MFride1 <maayanf2004@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 05:55+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Hebrew (Israel) <https://translate.jellyfin.org/projects/"
 "jellyfin/jellyfin-kodi/he_IL/>\n"
 "Language: he_il\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30157"
 msgid "Enable enhanced artwork (i.e. cover art)"
@@ -1153,3 +1153,91 @@ msgstr "320"
 msgctxt "#33245"
 msgid "384"
 msgstr "384"
+
+msgctxt "#30618"
+msgid "Quick Connect"
+msgstr "חיבור מהיר"
+
+msgctxt "#30619"
+msgid "Enter this code in the Jellyfin app or web interface:"
+msgstr "הזן קוד זה באפליקציית Jellyfin או בממשק האינטרנט:"
+
+msgctxt "#30620"
+msgid "Waiting for authorization..."
+msgstr "ממתין לאישור..."
+
+msgctxt "#30621"
+msgid "Quick Connect is not available on this server"
+msgstr "חיבור מהיר אינו זמין בשרת זה"
+
+msgctxt "#30622"
+msgid "Quick Connect timed out. Please try again."
+msgstr "פג הזמן לחיבור מהיר. נסה שוב."
+
+msgctxt "#33246"
+msgid "Segment Skipping"
+msgstr "דילוג על מקטעים"
+
+msgctxt "#33247"
+msgid "Enable segment skipping"
+msgstr "הפעל דילוג על מקטעים"
+
+msgctxt "#33248"
+msgid "Skip mode"
+msgstr "מצב דילוג"
+
+msgctxt "#33249"
+msgid "Auto skip"
+msgstr "דילוג אוטומטי"
+
+msgctxt "#33250"
+msgid "Show skip button"
+msgstr "הצג כפתור דילוג"
+
+msgctxt "#33251"
+msgid "Ask every time"
+msgstr "שאל בכל פעם"
+
+msgctxt "#33252"
+msgid "Introduction"
+msgstr "פתיחה"
+
+msgctxt "#33253"
+msgid "Credits"
+msgstr "קרדיטים"
+
+msgctxt "#33254"
+msgid "Recap"
+msgstr "תקציר"
+
+msgctxt "#33255"
+msgid "Preview"
+msgstr "תצוגה מקדימה"
+
+msgctxt "#33256"
+msgid "Skip"
+msgstr "דלג"
+
+msgctxt "#33259"
+msgid "Commercial"
+msgstr "פרסומת"
+
+msgctxt "#33261"
+msgid "Off"
+msgstr "כבוי"
+
+msgctxt "#33262"
+msgid "Dismiss"
+msgstr "סגור"
+
+msgctxt "#33264"
+msgid "{0}m {1}s"
+msgstr "{0} דק׳ {1} שנ׳"
+
+msgctxt "#33265"
+msgid "{0}s"
+msgstr "{0} שנ׳"
+
+msgctxt "#33269"
+msgid "Enable UpNext add-on integration"
+msgstr "הפעל שילוב תוסף UpNext"
