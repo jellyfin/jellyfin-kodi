@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-06-28 10:04+0000\n"
-"Last-Translator: Ricky Kimani <rkmacharia@outlook.com>\n"
+"PO-Revision-Date: 2026-12-25 05:55+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Swahili <https://translate.jellyfin.org/projects/jellyfin/"
 "jellyfin-kodi/sw/>\n"
 "Language: sw\n"
@@ -9,8 +9,1261 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30003"
 msgid "Login method"
 msgstr "Mbinu ya kuingia"
+
+msgctxt "#29999"
+msgid "Jellyfin for Kodi"
+msgstr "Jellyfin kwa Kodi"
+
+msgctxt "#30000"
+msgid "Server address"
+msgstr "Anwani ya seva"
+
+msgctxt "#30001"
+msgid "Server name"
+msgstr "Jina la seva"
+
+msgctxt "#30002"
+msgid "Force HTTP playback"
+msgstr "Lazimisha uchezaji wa HTTP"
+
+msgctxt "#30004"
+msgid "Log level"
+msgstr "Kiwango cha kumbukumbu"
+
+msgctxt "#30016"
+msgid "Device name"
+msgstr "Jina la kifaa"
+
+msgctxt "#30022"
+msgid "Advanced"
+msgstr "Juu"
+
+msgctxt "#30024"
+msgid "Username"
+msgstr "Jina la mtumiaji"
+
+msgctxt "#30091"
+msgid "Confirm file deletion"
+msgstr "Thibitisha ufutaji wa faili"
+
+msgctxt "#30114"
+msgid "Offer delete after playback"
+msgstr "Toa fursa ya kufuta baada ya uchezaji"
+
+msgctxt "#30115"
+msgid "For Episodes"
+msgstr "Kwa Vipindi"
+
+msgctxt "#30116"
+msgid "For Movies"
+msgstr "Kwa Filamu"
+
+msgctxt "#30157"
+msgid "Enable enhanced artwork (i.e. cover art)"
+msgstr "Washa picha za sanaa zilizoboreshwa (yaani picha ya jalada)"
+
+msgctxt "#30160"
+msgid "Max stream bitrate"
+msgstr "Kiwango cha juu cha biti za utiririshaji"
+
+msgctxt "#30161"
+msgid "Preferred video codec"
+msgstr "Kodeki ya video inayopendelewa"
+
+msgctxt "#30162"
+msgid "Preferred audio codec"
+msgstr "Kodeki ya sauti inayopendelewa"
+
+msgctxt "#30163"
+msgid "Audio bitrate"
+msgstr "Kiwango cha biti za sauti"
+
+msgctxt "#30164"
+msgid "Audio max channels"
+msgstr "Idadi ya juu ya njia za sauti"
+
+msgctxt "#30165"
+msgid "Allow burned subtitles"
+msgstr "Ruhusu manukuu yaliyochomwa"
+
+msgctxt "#30170"
+msgid "Recently Added TV Shows"
+msgstr "Vipindi vya Televisheni Vilivyoongezwa Hivi Karibuni"
+
+msgctxt "#30171"
+msgid "In Progress TV Shows"
+msgstr "Vipindi vya Televisheni Vinavyoendelea"
+
+msgctxt "#30174"
+msgid "Recently Added Movies"
+msgstr "Filamu Zilizoongezwa Hivi Karibuni"
+
+msgctxt "#30175"
+msgid "Recently Added Episodes"
+msgstr "Vipindi Vilivyoongezwa Hivi Karibuni"
+
+msgctxt "#30177"
+msgid "In Progress Movies"
+msgstr "Filamu Zinazoendelea"
+
+msgctxt "#30178"
+msgid "In Progress Episodes"
+msgstr "Vipindi Vinavyoendelea"
+
+msgctxt "#30179"
+msgid "Next Episodes"
+msgstr "Vipindi Vijavyo"
+
+msgctxt "#30180"
+msgid "Favorite Movies"
+msgstr "Filamu Pendwa"
+
+msgctxt "#30181"
+msgid "Favorite Shows"
+msgstr "Vipindi Pendwa"
+
+msgctxt "#30182"
+msgid "Favorite Episodes"
+msgstr "Vipindi Pendwa"
+
+msgctxt "#30185"
+msgid "Boxsets"
+msgstr "Seti za Sanduku"
+
+msgctxt "#30189"
+msgid "Unwatched Movies"
+msgstr "Filamu Zisizotazamwa"
+
+msgctxt "#30229"
+msgid "Random Items"
+msgstr "Vipengele Nasibu"
+
+msgctxt "#30230"
+msgid "Recommended Items"
+msgstr "Vipengele Vinavyopendekezwa"
+
+msgctxt "#30235"
+msgid "Interface"
+msgstr "Kiolesura"
+
+msgctxt "#30239"
+msgid "Reset local Kodi database"
+msgstr "Weka upya hifadhidata ya ndani ya Kodi"
+
+msgctxt "#30249"
+msgid "Enable welcome message"
+msgstr "Washa ujumbe wa kukaribisha"
+
+msgctxt "#30251"
+msgid "Recently added Home Videos"
+msgstr "Video za Nyumbani Zilizoongezwa Hivi Karibuni"
+
+msgctxt "#30252"
+msgid "Recently added Photos"
+msgstr "Picha Zilizoongezwa Hivi Karibuni"
+
+msgctxt "#30253"
+msgid "Favourite Home Videos"
+msgstr "Video za Nyumbani Pendwa"
+
+msgctxt "#30254"
+msgid "Favourite Photos"
+msgstr "Picha Pendwa"
+
+msgctxt "#30255"
+msgid "Favourite Albums"
+msgstr "Albamu Pendwa"
+
+msgctxt "#30256"
+msgid "Recently added Music videos"
+msgstr "Video za Muziki Zilizoongezwa Hivi Karibuni"
+
+msgctxt "#30257"
+msgid "In progress Music videos"
+msgstr "Video za Muziki Zinazoendelea"
+
+msgctxt "#30258"
+msgid "Unwatched Music videos"
+msgstr "Video za Muziki Zisizotazamwa"
+
+msgctxt "#30302"
+msgid "Movies"
+msgstr "Filamu"
+
+msgctxt "#30305"
+msgid "TV Shows"
+msgstr "Vipindi vya Televisheni"
+
+msgctxt "#30401"
+msgid "Jellyfin options"
+msgstr "Chaguo za Jellyfin"
+
+msgctxt "#30402"
+msgid "Jellyfin transcode"
+msgstr "Ubadilishaji wa Jellyfin"
+
+msgctxt "#30405"
+msgid "Add to favorites"
+msgstr "Ongeza kwenye pendwa"
+
+msgctxt "#30406"
+msgid "Remove from favorites"
+msgstr "Ondoa kwenye pendwa"
+
+msgctxt "#30408"
+msgid "Settings"
+msgstr "Mipangilio"
+
+msgctxt "#30409"
+msgid "Delete from Jellyfin"
+msgstr "Futa kutoka Jellyfin"
+
+msgctxt "#30410"
+msgid "Refresh this item"
+msgstr "Onyesha upya kipengele hiki"
+
+msgctxt "#30412"
+msgid "Transcode"
+msgstr "Badilisha msimbo"
+
+msgctxt "#30500"
+msgid "Verify connection"
+msgstr "Thibitisha muunganisho"
+
+msgctxt "#30504"
+msgid "Use alternate device name"
+msgstr "Tumia jina mbadala la kifaa"
+
+msgctxt "#30506"
+msgid "Sync"
+msgstr "Sawazisha"
+
+msgctxt "#30507"
+msgid "Enable notification if update count is greater than"
+msgstr "Washa arifa ikiwa idadi ya masasisho ni kubwa kuliko"
+
+msgctxt "#30509"
+msgid "Enable music library"
+msgstr "Washa maktaba ya muziki"
+
+msgctxt "#30511"
+msgid "Playback mode"
+msgstr "Hali ya uchezaji"
+
+msgctxt "#30512"
+msgid "Enable artwork caching"
+msgstr "Washa uhifadhi wa picha za sanaa"
+
+msgctxt "#30515"
+msgid "Paging - max items requested (default: 15)"
+msgstr "Ukurasa - idadi ya juu ya vipengele vinavyoombwa (chaguo-msingi: 15)"
+
+msgctxt "#30516"
+msgid "Playback"
+msgstr "Uchezaji"
+
+msgctxt "#30517"
+msgid "Network credentials"
+msgstr "Vitambulisho vya mtandao"
+
+msgctxt "#30518"
+msgid "Enable cinema mode"
+msgstr "Washa hali ya sinema"
+
+msgctxt "#30519"
+msgid "Ask to play trailers"
+msgstr "Uliza kucheza matangazo"
+
+msgctxt "#30520"
+msgid "Skip the delete confirmation (use at your own risk)"
+msgstr "Ruka uthibitisho wa ufutaji (tumia kwa hatari yako mwenyewe)"
+
+msgctxt "#30521"
+msgid "Jump back on resume (in seconds)"
+msgstr "Ruka nyuma unapoendelea (kwa sekunde)"
+
+msgctxt "#30522"
+msgid "Transcode H265/HEVC"
+msgstr "Badilisha msimbo wa H265/HEVC"
+
+msgctxt "#30523"
+msgid "Transcode MPEG2"
+msgstr "Badilisha msimbo wa MPEG2"
+
+msgctxt "#30524"
+msgid "Transcode VC-1"
+msgstr "Badilisha msimbo wa VC-1"
+
+msgctxt "#30525"
+msgid "Transcode VP9"
+msgstr "Badilisha msimbo wa VP9"
+
+msgctxt "#30526"
+msgid "Transcode AV1"
+msgstr "Badilisha msimbo wa AV1"
+
+msgctxt "#30527"
+msgid "Ignore specials in next episodes"
+msgstr "Puuza maalum katika vipindi vijavyo"
+
+msgctxt "#30528"
+msgid "Permanent users"
+msgstr "Watumiaji wa kudumu"
+
+msgctxt "#30529"
+msgid "Startup delay (in seconds)"
+msgstr "Ucheleweshaji wa kuanza (kwa sekunde)"
+
+msgctxt "#30530"
+msgid "Enable server restart message"
+msgstr "Washa ujumbe wa kuanzisha upya seva"
+
+msgctxt "#30531"
+msgid "Enable new content"
+msgstr "Washa maudhui mapya"
+
+msgctxt "#30532"
+msgid "Duration of the video library pop up"
+msgstr "Muda wa dirisha ibukizi la maktaba ya video"
+
+msgctxt "#30533"
+msgid "Duration of the music library pop up"
+msgstr "Muda wa dirisha ibukizi la maktaba ya muziki"
+
+msgctxt "#30534"
+msgid "Notifications (in seconds)"
+msgstr "Arifa (kwa sekunde)"
+
+msgctxt "#30535"
+msgid "Generate a new device Id"
+msgstr "Tengeneza kitambulisho kipya cha kifaa"
+
+msgctxt "#30536"
+msgid "Allow the screensaver during syncs"
+msgstr "Ruhusu skrini ya kuzima wakati wa usawazishaji"
+
+msgctxt "#30537"
+msgid "Transcode Hi10P"
+msgstr "Badilisha Hi10P"
+
+msgctxt "#30538"
+msgid "Max days in next episodes"
+msgstr "Siku za juu zaidi katika vipindi vijavyo"
+
+msgctxt "#30539"
+msgid "Login"
+msgstr "Ingia"
+
+msgctxt "#30540"
+msgid "Manual login"
+msgstr "Kuingia kwa mkono"
+
+msgctxt "#30543"
+msgid "Username or email"
+msgstr "Jina la mtumiaji au barua pepe"
+
+msgctxt "#30545"
+msgid "Enable server offline"
+msgstr "Washa seva nje ya mtandao"
+
+msgctxt "#30547"
+msgid "Display message"
+msgstr "Onyesha ujumbe"
+
+msgctxt "#30602"
+msgid "Password"
+msgstr "Nenosiri"
+
+msgctxt "#30605"
+msgid "Sign in"
+msgstr "Ingia"
+
+msgctxt "#30606"
+msgid "Cancel"
+msgstr "Ghairi"
+
+msgctxt "#30607"
+msgid "Select main server"
+msgstr "Chagua seva kuu"
+
+msgctxt "#30608"
+msgid "Username or password cannot be empty"
+msgstr "Jina la mtumiaji au nenosiri haliwezi kuwa tupu"
+
+msgctxt "#30609"
+msgid "Unable to connect to the selected server"
+msgstr "Imeshindwa kuunganisha kwenye seva iliyochaguliwa"
+
+msgctxt "#30610"
+msgid "Connect to"
+msgstr "Unganisha na"
+
+msgctxt "#30611"
+msgid "Manually add server"
+msgstr "Ongeza seva kwa mkono"
+
+msgctxt "#30612"
+msgid "Please sign in"
+msgstr "Tafadhali ingia"
+
+msgctxt "#30613"
+msgid "Change Jellyfin Connect user"
+msgstr "Badilisha mtumiaji wa Jellyfin Connect"
+
+msgctxt "#30614"
+msgid "Connect to server"
+msgstr "Unganisha na seva"
+
+msgctxt "#30615"
+msgid "Host"
+msgstr "Mwenyeji"
+
+msgctxt "#30616"
+msgid "Connect"
+msgstr "Unganisha"
+
+msgctxt "#30617"
+msgid "Server or port cannot be empty"
+msgstr "Seva au bandari haiwezi kuwa tupu"
+
+msgctxt "#30618"
+msgid "Quick Connect"
+msgstr "Muunganisho wa Haraka"
+
+msgctxt "#30619"
+msgid "Enter this code in the Jellyfin app or web interface:"
+msgstr "Weka msimbo huu kwenye programu ya Jellyfin au kiolesura cha wavuti:"
+
+msgctxt "#30620"
+msgid "Waiting for authorization..."
+msgstr "Inasubiri idhini..."
+
+msgctxt "#30621"
+msgid "Quick Connect is not available on this server"
+msgstr "Muunganisho wa Haraka haupatikani kwenye seva hii"
+
+msgctxt "#30622"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Muunganisho wa Haraka umeisha muda. Tafadhali jaribu tena."
+
+msgctxt "#33000"
+msgid "Welcome"
+msgstr "Karibu"
+
+msgctxt "#33006"
+msgid "Server is restarting"
+msgstr "Seva inaanza upya"
+
+msgctxt "#33009"
+msgid "Invalid username or password"
+msgstr "Jina la mtumiaji au nenosiri si sahihi"
+
+msgctxt "#33013"
+msgid "Choose the audio stream"
+msgstr "Chagua mkondo wa sauti"
+
+msgctxt "#33014"
+msgid "Choose the subtitles stream"
+msgstr "Chagua mkondo wa manukuu"
+
+msgctxt "#33015"
+msgid "Delete file from Jellyfin?"
+msgstr "Futa faili kutoka Jellyfin?"
+
+msgctxt "#33016"
+msgid "Play trailers?"
+msgstr "Cheza matangazo?"
+
+msgctxt "#33018"
+msgid "Gathering boxsets"
+msgstr "Inakusanya seti za sanduku"
+
+msgctxt "#33021"
+msgid "Gathering:"
+msgstr "Inakusanya:"
+
+msgctxt "#33025"
+msgid "Completed in:"
+msgstr "Imekamilika kwa:"
+
+msgctxt "#33033"
+msgid "A new device Id has been generated. Kodi will now restart."
+msgstr "Kitambulisho kipya cha kifaa kimetengenezwa. Kodi itaanza upya sasa."
+
+msgctxt "#33035"
+msgid "Caution! If you choose Native mode, certain Jellyfin features will be missing, such as: Jellyfin cinema mode, direct stream/transcode options and parental access schedule."
+msgstr ""
+"Tahadhari! Ukichagua hali ya Asili, vipengele vingine vya Jellyfin "
+"vitakosekana, kama vile: hali ya sinema ya Jellyfin, chaguo za kutiririsha "
+"moja kwa moja/kubadilisha, na ratiba ya ufikiaji ya wazazi."
+
+msgctxt "#33036"
+msgid "Add-on (default)"
+msgstr "Kiongezi (chaguo-msingi)"
+
+msgctxt "#33037"
+msgid "Native (direct paths)"
+msgstr "Asili (njia za moja kwa moja)"
+
+msgctxt "#33039"
+msgid "Enable music library?"
+msgstr "Washa maktaba ya muziki?"
+
+msgctxt "#33047"
+msgid "Kodi can't locate file:"
+msgstr "Kodi haiwezi kupata faili:"
+
+msgctxt "#33048"
+msgid "You may need to verify your network credentials in the add-on settings or use the Jellyfin path substitution to format your path correctly (Jellyfin dashboard > library). Stop syncing?"
+msgstr ""
+"Unaweza kuhitaji kuthibitisha vitambulisho vyako vya mtandao katika "
+"mipangilio ya kiongezi au tumia uingizwaji wa njia ya Jellyfin ili kupanga "
+"njia yako ipasavyo (dashibodi ya Jellyfin > maktaba). Acha kusawazisha?"
+
+msgctxt "#33049"
+msgid "New"
+msgstr "Mpya"
+
+msgctxt "#33054"
+msgid "Add user to session"
+msgstr "Ongeza mtumiaji kwenye kipindi"
+
+msgctxt "#33058"
+msgid "Perform local database reset"
+msgstr "Fanya upya hifadhidata ya ndani"
+
+msgctxt "#33060"
+msgid "Sync theme media"
+msgstr "Sawazisha media ya mandhari"
+
+msgctxt "#33061"
+msgid "Add/Remove user from the session"
+msgstr "Ongeza/Ondoa mtumiaji kutoka kwenye kipindi"
+
+msgctxt "#33062"
+msgid "Add user"
+msgstr "Ongeza mtumiaji"
+
+msgctxt "#33063"
+msgid "Remove user"
+msgstr "Ondoa mtumiaji"
+
+msgctxt "#33064"
+msgid "Remove user from the session"
+msgstr "Ondoa mtumiaji kutoka kwenye kipindi"
+
+msgctxt "#33074"
+msgid "Are you sure you want to reset your local Kodi database?"
+msgstr "Una uhakika unataka kufanya upya hifadhidata yako ya ndani ya Kodi?"
+
+msgctxt "#33086"
+msgid "Remove all cached artwork?"
+msgstr "Ondoa michoro yote iliyohifadhiwa?"
+
+msgctxt "#33087"
+msgid "Reset all Jellyfin add-on settings?"
+msgstr "Fanya upya mipangilio yote ya kiongezi cha Jellyfin?"
+
+msgctxt "#33088"
+msgid "Database reset has completed, Kodi will now restart to apply the changes."
+msgstr ""
+"Upyaji wa hifadhidata umekamilika, Kodi itaanza upya sasa ili kutumia "
+"mabadiliko."
+
+msgctxt "#33089"
+msgid "Enter folder name for backup"
+msgstr "Weka jina la folda kwa nakala rudufu"
+
+msgctxt "#33090"
+msgid "Replace existing backup?"
+msgstr "Badilisha nakala rudufu iliyopo?"
+
+msgctxt "#33091"
+msgid "Created backup at:"
+msgstr "Nakala rudufu imeundwa katika:"
+
+msgctxt "#33092"
+msgid "Create a backup"
+msgstr "Unda nakala rudufu"
+
+msgctxt "#33093"
+msgid "Backup folder"
+msgstr "Folda ya nakala rudufu"
+
+msgctxt "#33097"
+msgid "Important, cleanonupdate was removed in your advanced settings to prevent conflict with Jellyfin for Kodi. Kodi will restart now."
+msgstr ""
+"Muhimu, cleanonupdate imeondolewa katika mipangilio yako ya hali ya juu ili "
+"kuzuia mgongano na Jellyfin for Kodi. Kodi itaanza upya sasa."
+
+msgctxt "#33098"
+msgid "Refresh boxsets"
+msgstr "Onyesha upya seti za sanduku"
+
+msgctxt "#33099"
+msgid "Install the server plugin Kodi Sync Queue to automatically apply Jellyfin library updates at startup. This setting can be found in the add-on settings > sync options > Enable Kodi Sync Queue."
+msgstr ""
+"Sakinisha programu-jalizi ya seva Kodi Sync Queue ili kutumia kiotomatiki "
+"masasisho ya maktaba ya Jellyfin wakati wa kuanza. Mpangilio huu unaweza "
+"kupatikana katika mipangilio ya kiongezi > chaguo za usawazishaji > Washa "
+"Kodi Sync Queue."
+
+msgctxt "#33101"
+msgid "Since you are using native playback mode with music enabled, do you want to import music rating from files?"
+msgstr ""
+"Kwa kuwa unatumia hali ya uchezaji asili na muziki umewashwa, unataka "
+"kuagiza ukadiriaji wa muziki kutoka kwa faili?"
+
+msgctxt "#33102"
+msgid "Resume the previous sync?"
+msgstr "Endelea na usawazishaji uliopita?"
+
+msgctxt "#33104"
+msgid "Find more info in the github wiki/Create-and-restore-from-backup."
+msgstr ""
+"Pata maelezo zaidi katika wiki ya github/Create-and-restore-from-backup."
+
+msgctxt "#33105"
+msgid "Enable the context menu"
+msgstr "Washa menyu ya muktadha"
+
+msgctxt "#33106"
+msgid "Enable the option to transcode"
+msgstr "Washa chaguo la kubadilisha"
+
+msgctxt "#33107"
+msgid "Users added to the session (no space between users). (eg username,username2)"
+msgstr ""
+"Watumiaji walioongezwa kwenye kipindi (hakuna nafasi kati ya watumiaji). "
+"(mfano jina_la_mtumiaji,jina_la_mtumiaji2)"
+
+msgctxt "#33108"
+msgid "Notifications are delayed during video playback (except live tv)."
+msgstr ""
+"Arifa hucheleweshwa wakati wa uchezaji wa video (isipokuwa tv ya moja kwa "
+"moja)."
+
+msgctxt "#33109"
+msgid "Plugin"
+msgstr "Programu-jalizi"
+
+msgctxt "#33110"
+msgid "Restart Kodi to take effect."
+msgstr "Anzisha upya Kodi ili kuanza kutumika."
+
+msgctxt "#33111"
+msgid "Reset the local database to apply the playback mode change."
+msgstr ""
+"Fanya upya hifadhidata ya ndani ili kutumia mabadiliko ya hali ya uchezaji."
+
+msgctxt "#33112"
+msgid "Applies to Native and Add-on playback mode"
+msgstr "Inatumika kwa hali ya uchezaji Asili na Kiongezi"
+
+msgctxt "#33113"
+msgid "Applies to Add-on playback mode only"
+msgstr "Inatumika kwa hali ya uchezaji ya Kiongezi pekee"
+
+msgctxt "#33114"
+msgid "Enable external subtitles"
+msgstr "Washa manukuu ya nje"
+
+msgctxt "#33115"
+msgid "Transcode options"
+msgstr "Chaguo za kubadilisha"
+
+msgctxt "#33116"
+msgid "Compress artwork (reduces quality)"
+msgstr "Bana picha za sanaa (hupunguza ubora)"
+
+msgctxt "#33118"
+msgid "You've changed the playback mode. Kodi needs to be reset to apply the change, would you like to do this now?"
+msgstr ""
+"Umebadilisha hali ya uchezaji. Kodi inahitaji kuanzishwa upya ili kutumia "
+"mabadiliko, ungependa kufanya hivi sasa?"
+
+msgctxt "#33119"
+msgid "Something went wrong during the sync. You'll be able to restore progress when restarting Kodi. If the problem persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"Hitilafu imetokea wakati wa usawazishaji. Utaweza kurejesha maendeleo "
+"unapoanzisha Kodi upya. Ikiwa tatizo linaendelea, tafadhali ripoti kwenye "
+"vikao vya Jellyfin for Kodi, pamoja na kumbukumbu yako ya Kodi."
+
+msgctxt "#33120"
+msgid "Select the libraries to add"
+msgstr "Chagua maktaba za kuongeza"
+
+msgctxt "#33121"
+msgid "All"
+msgstr "Zote"
+
+msgctxt "#33122"
+msgid "Restart Kodi to resume where you left off."
+msgstr "Anzisha Kodi upya ili kuendelea mahali ulipoishia."
+
+msgctxt "#33123"
+msgid "Sync library to Kodi"
+msgstr "Sawazisha maktaba na Kodi"
+
+msgctxt "#33124"
+msgid "Include people (slow)"
+msgstr "Jumuisha watu (polepole)"
+
+msgctxt "#33125"
+msgid "Enable remote control"
+msgstr "Washa udhibiti wa mbali"
+
+msgctxt "#33128"
+msgid "Failed to retrieve latest content updates. No content updates will be applied until Kodi is restarted. If this issue persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"Imeshindwa kupata masasisho ya hivi karibuni ya maudhui. Hakuna masasisho ya "
+"maudhui yatakayotumika hadi Kodi ianzishwe upya. Ikiwa tatizo hili "
+"linaendelea, tafadhali ripoti kwenye vikao vya Jellyfin for Kodi, pamoja na "
+"kumbukumbu yako ya Kodi."
+
+msgctxt "#33129"
+msgid "You can sync libraries by launching the Jellyfin add-on > Add libraries."
+msgstr ""
+"Unaweza kusawazisha maktaba kwa kuzindua kiongezi cha Jellyfin > Ongeza "
+"maktaba."
+
+msgctxt "#33130"
+msgid "Select the source"
+msgstr "Chagua chanzo"
+
+msgctxt "#33131"
+msgid "Refreshing boxsets"
+msgstr "Inasasisha masanduku ya seti"
+
+msgctxt "#33132"
+msgid "Repair library"
+msgstr "Rekebisha maktaba"
+
+msgctxt "#33133"
+msgid "Remove library from Kodi"
+msgstr "Ondoa maktaba kutoka Kodi"
+
+msgctxt "#33134"
+msgid "Add server"
+msgstr "Ongeza seva"
+
+msgctxt "#33135"
+msgid "Kodi will now restart to apply a small patch for your Kodi version."
+msgstr ""
+"Kodi sasa itaanzishwa upya ili kutumia kiraka kidogo cha toleo lako la Kodi."
+
+msgctxt "#33136"
+msgid "Update library"
+msgstr "Sasisha maktaba"
+
+msgctxt "#33137"
+msgid "Enable Kodi Sync Queue"
+msgstr "Washa Foleni ya Usawazishaji ya Kodi"
+
+msgctxt "#33138"
+msgid "You can update your library manually rather than rely on the server plugin Kodi Sync Queue. Launch the add-on and update libraries (or per library). To remove content, you'll need to repair the library."
+msgstr ""
+"Unaweza kusasisha maktaba yako mwenyewe badala ya kutegemea programu-jalizi "
+"ya seva Foleni ya Usawazishaji ya Kodi. Zindua kiongezi na sasisha maktaba "
+"(au kwa kila maktaba). Ili kuondoa maudhui, utahitaji kurekebisha maktaba."
+
+msgctxt "#33139"
+msgid "Update libraries"
+msgstr "Sasisha maktaba"
+
+msgctxt "#33140"
+msgid "Repair libraries"
+msgstr "Rekebisha maktaba"
+
+msgctxt "#33141"
+msgid "Remove server"
+msgstr "Ondoa seva"
+
+msgctxt "#33142"
+msgid "Something went wrong. Try again later."
+msgstr "Hitilafu imetokea. Jaribu tena baadaye."
+
+msgctxt "#33143"
+msgid "Enable the option to delete"
+msgstr "Washa chaguo la kufuta"
+
+msgctxt "#33144"
+msgid "Removing library"
+msgstr "Inaondoa maktaba"
+
+msgctxt "#33145"
+msgid "Please make sure your Samba (smb) share of your Jellyfin server is accessible to your Kodi installation and that you have path substitution configured on your server. Otherwise, Kodi may fail to locate your files."
+msgstr ""
+"Tafadhali hakikisha kuwa sehemu yako ya Samba (smb) ya seva yako ya Jellyfin "
+"inafikiwa na usakinishaji wako wa Kodi na kwamba umesanidi uingizwaji wa "
+"njia kwenye seva yako. Vinginevyo, Kodi inaweza kushindwa kupata faili zako."
+
+msgctxt "#33146"
+msgid "Unable to connect to Jellyfin."
+msgstr "Imeshindwa kuunganisha na Jellyfin."
+
+msgctxt "#33147"
+msgid "Your access to Jellyfin is restricted."
+msgstr "Ufikiaji wako kwa Jellyfin umezuiliwa."
+
+msgctxt "#33148"
+msgid "Your access to this server is restricted."
+msgstr "Ufikiaji wako kwa seva hii umezuiliwa."
+
+msgctxt "#33149"
+msgid "Unable to connect to this server."
+msgstr "Imeshindwa kuunganisha na seva hii."
+
+msgctxt "#33150"
+msgid "Update server information"
+msgstr "Sasisha taarifa za seva"
+
+msgctxt "#33151"
+msgid "Reconnect to the same server that was previously loaded. If you want to use a different server, reset your local database, including your user information."
+msgstr ""
+"Unganisha tena na seva ile ile iliyopakiwa awali. Ikiwa unataka kutumia seva "
+"tofauti, weka upya hifadhidata yako ya ndani, pamoja na taarifa zako za "
+"mtumiaji."
+
+msgctxt "#33152"
+msgid "Unable to locate TV Tunes in Kodi."
+msgstr "Imeshindwa kupata TV Tunes katika Kodi."
+
+msgctxt "#33153"
+msgid "Your Jellyfin theme media has been synced to Kodi"
+msgstr "Maudhui ya mandhari yako ya Jellyfin yamesawazishwa na Kodi"
+
+msgctxt "#33154"
+msgid "Add libraries"
+msgstr "Ongeza maktaba"
+
+msgctxt "#33155"
+msgid "The currently applied patch for Jellyfin for Kodi is corrupted! Please post to the Jellyfin for Kodi forums if this issue persists. This will need to be fixed as soon as possible."
+msgstr ""
+"Kiraka kinachotumika sasa cha Jellyfin for Kodi kimeharibika! Tafadhali "
+"chapisha kwenye vikao vya Jellyfin for Kodi ikiwa tatizo hili linaendelea. "
+"Hili litahitaji kurekebishwa haraka iwezekanavyo."
+
+msgctxt "#33156"
+msgid "A patch has been applied!"
+msgstr "Kiraka kimetumika!"
+
+msgctxt "#33157"
+msgid "Audio only"
+msgstr "Sauti pekee"
+
+msgctxt "#33158"
+msgid "Subtitles only"
+msgstr "Manukuu pekee"
+
+msgctxt "#33159"
+msgid "Enable audio/subtitles selection"
+msgstr "Washa uteuzi wa sauti/manukuu"
+
+msgctxt "#33163"
+msgid "Disabled/Media default"
+msgstr "Imezimwa/Chaguo-msingi la midia"
+
+msgctxt "#33160"
+msgid "To avoid errors, please update Jellyfin for Kodi to version: "
+msgstr "Ili kuepuka makosa, tafadhali sasisha Jellyfin for Kodi hadi toleo: "
+
+msgctxt "#33161"
+msgid "Update password"
+msgstr "Sasisha nenosiri"
+
+msgctxt "#33162"
+msgid "Reset the music library?"
+msgstr "Weka upya maktaba ya muziki?"
+
+msgctxt "#33164"
+msgid "Mask sensitive information in log (does not apply to kodi logging)"
+msgstr ""
+"Ficha taarifa nyeti kwenye kumbukumbu (haitumiki kwa uandikaji wa kumbukumbu "
+"wa kodi)"
+
+msgctxt "#33165"
+msgid "Failed to create backup"
+msgstr "Imeshindwa kuunda nakala rudufu"
+
+msgctxt "#33166"
+msgid "(dynamic)"
+msgstr "(inayobadilika)"
+
+msgctxt "#33167"
+msgid "Recently added"
+msgstr "Imeongezwa hivi karibuni"
+
+msgctxt "#33168"
+msgid "Favourites"
+msgstr "Vipendwa"
+
+msgctxt "#33169"
+msgid "In Progress"
+msgstr "Inaendelea"
+
+msgctxt "#33170"
+msgid "Unwatched"
+msgstr "Haijatazamwa"
+
+msgctxt "#33171"
+msgid "By first letter"
+msgstr "Kwa herufi ya kwanza"
+
+msgctxt "#33172"
+msgid "You have {number} updates pending. This may take a little while before seeing new content. It might be faster to update your libraries via launching the Jellyfin add-on > update libraries. Proceed anyway?"
+msgstr ""
+"Una masasisho {number} yanayosubiri. Hii inaweza kuchukua muda kabla ya "
+"kuona maudhui mapya. Inaweza kuwa haraka kusasisha maktaba zako kwa kuzindua "
+"kiongezi cha Jellyfin > sasisha maktaba. Endelea hata hivyo?"
+
+msgctxt "#33173"
+msgid "Forget about the previous sync? This is not recommended."
+msgstr "Sahau kuhusu usawazishaji uliopita? Hii haipendekezwi."
+
+msgctxt "#33174"
+msgid "Paging - download threads (default: 3)"
+msgstr "Ukurasa - nyuzi za kupakua (chaguo-msingi: 3)"
+
+msgctxt "#33175"
+msgid "Paging tip: Each download thread requests your max items value from Jellyfin at the same time."
+msgstr ""
+"Kidokezo cha ukurasa: Kila uzi wa kupakua huomba thamani yako ya vitu vya "
+"juu kutoka Jellyfin kwa wakati mmoja."
+
+msgctxt "#33176"
+msgid "Update or repair your libraries to apply the changes below."
+msgstr "Sasisha au rekebisha maktaba zako ili kutumia mabadiliko hapa chini."
+
+msgctxt "#33177"
+msgid "Display the progress bar if update count greater than"
+msgstr "Onyesha upau wa maendeleo ikiwa idadi ya masasisho ni kubwa kuliko"
+
+msgctxt "#33178"
+msgid "Processing updates"
+msgstr "Inachakata masasisho"
+
+msgctxt "#33179"
+msgid "Force transcode"
+msgstr "Lazimisha ubadilishaji"
+
+msgctxt "#33180"
+msgid "Restart Jellyfin for Kodi"
+msgstr "Anzisha upya Jellyfin for Kodi"
+
+msgctxt "#33181"
+msgid "Restarting to apply the patch"
+msgstr "Inaanzisha upya ili kutumia kiraka"
+
+msgctxt "#33182"
+msgid "Play with cinema mode"
+msgstr "Cheza na hali ya sinema"
+
+msgctxt "#33183"
+msgid "Enable the option to play with cinema mode"
+msgstr "Washa chaguo la kucheza na hali ya sinema"
+
+msgctxt "#33184"
+msgid "Remove libraries"
+msgstr "Ondoa maktaba"
+
+msgctxt "#33185"
+msgid "Enable sync during playback (may cause some lag)"
+msgstr ""
+"Washa usawazishaji wakati wa uchezaji (inaweza kusababisha ucheleweshaji)"
+
+msgctxt "#33186"
+msgid "The Kodi Sync Queue speeds up the start up sync. Other syncs are triggered by server events."
+msgstr ""
+"Foleni ya Usawazishaji ya Kodi huharakisha usawazishaji wa kuanza. "
+"Usawazishaji mwingine huchochewa na matukio ya seva."
+
+msgctxt "#33191"
+msgid "Restart Jellyfin for Kodi to apply this change?"
+msgstr "Anzisha upya Jellyfin for Kodi ili kutumia mabadiliko haya?"
+
+msgctxt "#33193"
+msgid "Restarting..."
+msgstr "Inaanzisha upya…"
+
+msgctxt "#33194"
+msgid "Manage libraries"
+msgstr "Dhibiti maktaba"
+
+msgctxt "#33195"
+msgid "Enable Jellyfin for Kodi"
+msgstr "Washa Jellyfin for Kodi"
+
+msgctxt "#33196"
+msgid "Advanced options"
+msgstr "Chaguo za hali ya juu"
+
+msgctxt "#33197"
+msgid "A sync is already running, please wait until it completes and try again."
+msgstr ""
+"Usawazishaji tayari unaendelea, tafadhali subiri ukamilike na ujaribu tena."
+
+msgctxt "#33198"
+msgid "Select the libraries to update"
+msgstr "Chagua maktaba za kusasisha"
+
+msgctxt "#33199"
+msgid "Select the libraries to repair"
+msgstr "Chagua maktaba za kurekebisha"
+
+msgctxt "#33200"
+msgid "Select the libraries to remove"
+msgstr "Chagua maktaba za kuondoa"
+
+msgctxt "#33201"
+msgid "Max artwork resolution"
+msgstr "Azimio la juu la picha za sanaa"
+
+msgctxt "#33202"
+msgid "Transcode H265/HEVC RExt"
+msgstr "Badilisha H265/HEVC RExt"
+
+msgctxt "#33203"
+msgid "Manage path replacements"
+msgstr "Dhibiti uingizwaji wa njia"
+
+msgctxt "#33204"
+msgid "Finish"
+msgstr "Maliza"
+
+msgctxt "#33205"
+msgid "New Path Replacement"
+msgstr "Njia Mpya ya Kubadilisha"
+
+msgctxt "#33206"
+msgid "Remote Path"
+msgstr "Njia ya Mbali"
+
+msgctxt "#33207"
+msgid "Local Path"
+msgstr "Njia ya Ndani"
+
+msgctxt "#33208"
+msgid "360"
+msgstr "360"
+
+msgctxt "#33209"
+msgid "480"
+msgstr "480"
+
+msgctxt "#33210"
+msgid "600"
+msgstr "600"
+
+msgctxt "#33211"
+msgid "720"
+msgstr "720"
+
+msgctxt "#33212"
+msgid "1080"
+msgstr "1080"
+
+msgctxt "#33213"
+msgid "Unlimited [default]"
+msgstr "Bila kikomo [chaguo-msingi]"
+
+msgctxt "#33214"
+msgid "0.5 Mbps"
+msgstr "0.5 Mbps"
+
+msgctxt "#33215"
+msgid "1.0 Mbps"
+msgstr "1.0 Mbps"
+
+msgctxt "#33216"
+msgid "1.5 Mbps"
+msgstr "1.5 Mbps"
+
+msgctxt "#33217"
+msgid "2.0 Mbps"
+msgstr "2.0 Mbps"
+
+msgctxt "#33218"
+msgid "2.5 Mbps"
+msgstr "2.5 Mbps"
+
+msgctxt "#33219"
+msgid "3.0 Mbps"
+msgstr "3.0 Mbps"
+
+msgctxt "#33220"
+msgid "4.0 Mbps"
+msgstr "4.0 Mbps"
+
+msgctxt "#33221"
+msgid "5.0 Mbps"
+msgstr "5.0 Mbps"
+
+msgctxt "#33222"
+msgid "6.0 Mbps"
+msgstr "6.0 Mbps"
+
+msgctxt "#33223"
+msgid "7.0 Mbps"
+msgstr "7.0 Mbps"
+
+msgctxt "#33224"
+msgid "8.0 Mbps"
+msgstr "8.0 Mbps"
+
+msgctxt "#33225"
+msgid "9.0 Mbps"
+msgstr "9.0 Mbps"
+
+msgctxt "#33226"
+msgid "10.0 Mbps"
+msgstr "10.0 Mbps"
+
+msgctxt "#33227"
+msgid "12.0 Mbps"
+msgstr "12.0 Mbps"
+
+msgctxt "#33228"
+msgid "14.0 Mbps"
+msgstr "14.0 Mbps"
+
+msgctxt "#33229"
+msgid "16.0 Mbps"
+msgstr "16.0 Mbps"
+
+msgctxt "#33230"
+msgid "18.0 Mbps"
+msgstr "18.0 Mbps"
+
+msgctxt "#33231"
+msgid "20.0 Mbps"
+msgstr "20.0 Mbps"
+
+msgctxt "#33232"
+msgid "25.0 Mbps"
+msgstr "25.0 Mbps"
+
+msgctxt "#33233"
+msgid "30.0 Mbps"
+msgstr "30.0 Mbps"
+
+msgctxt "#33234"
+msgid "35.0 Mbps"
+msgstr "35.0 Mbps"
+
+msgctxt "#33235"
+msgid "40.0 Mbps"
+msgstr "40.0 Mbps"
+
+msgctxt "#33236"
+msgid "100.0 Mbps"
+msgstr "100.0 Mbps"
+
+msgctxt "#33237"
+msgid "1000.0 Mbps [default]"
+msgstr "1000.0 Mbps [chaguo-msingi]"
+
+msgctxt "#33238"
+msgid "Maximum"
+msgstr "Kiwango cha juu"
+
+msgctxt "#33239"
+msgid "96"
+msgstr "96"
+
+msgctxt "#33240"
+msgid "128"
+msgstr "128"
+
+msgctxt "#33241"
+msgid "160"
+msgstr "160"
+
+msgctxt "#33242"
+msgid "192"
+msgstr "192"
+
+msgctxt "#33243"
+msgid "256"
+msgstr "256"
+
+msgctxt "#33244"
+msgid "320"
+msgstr "320"
+
+msgctxt "#33245"
+msgid "384"
+msgstr "384"
+
+msgctxt "#33246"
+msgid "Segment Skipping"
+msgstr "Kuruka Sehemu"
+
+msgctxt "#33247"
+msgid "Enable segment skipping"
+msgstr "Washa kuruka sehemu"
+
+msgctxt "#33248"
+msgid "Skip mode"
+msgstr "Hali ya kuruka"
+
+msgctxt "#33249"
+msgid "Auto skip"
+msgstr "Kuruka kiotomatiki"
+
+msgctxt "#33250"
+msgid "Show skip button"
+msgstr "Onyesha kitufe cha kuruka"
+
+msgctxt "#33251"
+msgid "Ask every time"
+msgstr "Uliza kila mara"
+
+msgctxt "#33252"
+msgid "Introduction"
+msgstr "Utangulizi"
+
+msgctxt "#33253"
+msgid "Credits"
+msgstr "Mikopo"
+
+msgctxt "#33254"
+msgid "Recap"
+msgstr "Muhtasari"
+
+msgctxt "#33255"
+msgid "Preview"
+msgstr "Onyesho la awali"
+
+msgctxt "#33256"
+msgid "Skip"
+msgstr "Ruka"
+
+msgctxt "#33259"
+msgid "Commercial"
+msgstr "Tangazo"
+
+msgctxt "#33261"
+msgid "Off"
+msgstr "Zima"
+
+msgctxt "#33262"
+msgid "Dismiss"
+msgstr "Ondoa"
+
+msgctxt "#33264"
+msgid "{0}m {1}s"
+msgstr "{0}m {1}s"
+
+msgctxt "#33265"
+msgid "{0}s"
+msgstr "{0}s"
+
+msgctxt "#33269"
+msgid "Enable UpNext add-on integration"
+msgstr "Washa ujumuishaji wa nyongeza ya UpNext"
