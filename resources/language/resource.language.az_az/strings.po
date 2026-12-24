@@ -1,2 +1,1274 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2026.12.2\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-25 05:55+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
+"Language-Team: Azerbaijani <https://translate.jellyfin.org/projects/jellyfin/"
+"jellyfin-kodi/az/>\n"
+"Language: az_az\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgctxt "#29999"
+msgid "Jellyfin for Kodi"
+msgstr "Kodi üçün Jellyfin"
+
+msgctxt "#30000"
+msgid "Server address"
+msgstr "Server ünvanı"
+
+msgctxt "#30001"
+msgid "Server name"
+msgstr "Server adı"
+
+msgctxt "#30002"
+msgid "Force HTTP playback"
+msgstr "HTTP oxutmanı məcbur et"
+
+msgctxt "#30003"
+msgid "Login method"
+msgstr "Giriş metodu"
+
+msgctxt "#30004"
+msgid "Log level"
+msgstr "Jurnal səviyyəsi"
+
+msgctxt "#30016"
+msgid "Device name"
+msgstr "Cihaz adı"
+
+msgctxt "#30022"
+msgid "Advanced"
+msgstr "Qabaqcıl"
+
+msgctxt "#30024"
+msgid "Username"
+msgstr "İstifadəçi adı"
+
+msgctxt "#30091"
+msgid "Confirm file deletion"
+msgstr "Faylın silinməsini təsdiqlə"
+
+msgctxt "#30114"
+msgid "Offer delete after playback"
+msgstr "Oxutmadan sonra silməyi təklif et"
+
+msgctxt "#30115"
+msgid "For Episodes"
+msgstr "Epizodlar üçün"
+
+msgctxt "#30116"
+msgid "For Movies"
+msgstr "Filmlər üçün"
+
+msgctxt "#30157"
+msgid "Enable enhanced artwork (i.e. cover art)"
+msgstr "Təkmilləşdirilmiş rəsm əsərlərini aktivləşdir (yəni üz qabığı)"
+
+msgctxt "#30160"
+msgid "Max stream bitrate"
+msgstr "Maksimum yayım bitreyti"
+
+msgctxt "#30161"
+msgid "Preferred video codec"
+msgstr "Üstünlük verilən video kodek"
+
+msgctxt "#30162"
+msgid "Preferred audio codec"
+msgstr "Üstünlük verilən audio kodek"
+
+msgctxt "#30163"
+msgid "Audio bitrate"
+msgstr "Audio bitreyti"
+
+msgctxt "#30164"
+msgid "Audio max channels"
+msgstr "Maksimum audio kanalları"
+
+msgctxt "#30165"
+msgid "Allow burned subtitles"
+msgstr "Yandırılmış altyazılara icazə ver"
+
+msgctxt "#30170"
+msgid "Recently Added TV Shows"
+msgstr "Son əlavə edilmiş TV şouları"
+
+msgctxt "#30171"
+msgid "In Progress TV Shows"
+msgstr "Davam edən TV şouları"
+
+msgctxt "#30174"
+msgid "Recently Added Movies"
+msgstr "Son əlavə edilmiş filmlər"
+
+msgctxt "#30175"
+msgid "Recently Added Episodes"
+msgstr "Son əlavə edilmiş epizodlar"
+
+msgctxt "#30177"
+msgid "In Progress Movies"
+msgstr "Davam edən filmlər"
+
+msgctxt "#30178"
+msgid "In Progress Episodes"
+msgstr "Davam edən epizodlar"
+
+msgctxt "#30179"
+msgid "Next Episodes"
+msgstr "Növbəti epizodlar"
+
+msgctxt "#30180"
+msgid "Favorite Movies"
+msgstr "Sevimli filmlər"
+
+msgctxt "#30181"
+msgid "Favorite Shows"
+msgstr "Sevimli şoular"
+
+msgctxt "#30182"
+msgid "Favorite Episodes"
+msgstr "Sevimli epizodlar"
+
+msgctxt "#30185"
+msgid "Boxsets"
+msgstr "Boxsets"
+
+msgctxt "#30189"
+msgid "Unwatched Movies"
+msgstr "Baxılmamış filmlər"
+
+msgctxt "#30229"
+msgid "Random Items"
+msgstr "Təsadüfi elementlər"
+
+msgctxt "#30230"
+msgid "Recommended Items"
+msgstr "Tövsiyə olunan elementlər"
+
+msgctxt "#30235"
+msgid "Interface"
+msgstr "İnterfeys"
+
+msgctxt "#30239"
+msgid "Reset local Kodi database"
+msgstr "Yerli Kodi verilənlər bazasını sıfırla"
+
+msgctxt "#30249"
+msgid "Enable welcome message"
+msgstr "Xoş gəlmisiniz mesajını aktivləşdir"
+
+msgctxt "#30251"
+msgid "Recently added Home Videos"
+msgstr "Son əlavə edilmiş ev videoları"
+
+msgctxt "#30252"
+msgid "Recently added Photos"
+msgstr "Son əlavə edilmiş fotolar"
+
+msgctxt "#30253"
+msgid "Favourite Home Videos"
+msgstr "Sevimli ev videoları"
+
+msgctxt "#30254"
+msgid "Favourite Photos"
+msgstr "Sevimli fotolar"
+
+msgctxt "#30255"
+msgid "Favourite Albums"
+msgstr "Sevimli albomlar"
+
+msgctxt "#30256"
+msgid "Recently added Music videos"
+msgstr "Son əlavə edilmiş musiqi videoları"
+
+msgctxt "#30257"
+msgid "In progress Music videos"
+msgstr "Davam edən musiqi videoları"
+
+msgctxt "#30258"
+msgid "Unwatched Music videos"
+msgstr "Baxılmamış musiqi videoları"
+
+msgctxt "#30302"
+msgid "Movies"
+msgstr "Filmlər"
+
+msgctxt "#30305"
+msgid "TV Shows"
+msgstr "TV şouları"
+
+msgctxt "#30401"
+msgid "Jellyfin options"
+msgstr "Jellyfin seçimləri"
+
+msgctxt "#30402"
+msgid "Jellyfin transcode"
+msgstr "Jellyfin transkodlaşdırma"
+
+msgctxt "#30405"
+msgid "Add to favorites"
+msgstr "Sevimlilərə əlavə et"
+
+msgctxt "#30406"
+msgid "Remove from favorites"
+msgstr "Sevimlilərdən çıxar"
+
+msgctxt "#30408"
+msgid "Settings"
+msgstr "Parametrlər"
+
+msgctxt "#30409"
+msgid "Delete from Jellyfin"
+msgstr "Jellyfin-dən sil"
+
+msgctxt "#30410"
+msgid "Refresh this item"
+msgstr "Bu elementi yenilə"
+
+msgctxt "#30412"
+msgid "Transcode"
+msgstr "Transkodlaşdır"
+
+msgctxt "#30500"
+msgid "Verify connection"
+msgstr "Bağlantını yoxla"
+
+msgctxt "#30504"
+msgid "Use alternate device name"
+msgstr "Alternativ cihaz adı istifadə et"
+
+msgctxt "#30506"
+msgid "Sync"
+msgstr "Sinxronlaşdır"
+
+msgctxt "#30507"
+msgid "Enable notification if update count is greater than"
+msgstr "Yeniləmə sayı bundan böyük olduqda bildirişi aktivləşdir"
+
+msgctxt "#30509"
+msgid "Enable music library"
+msgstr "Musiqi kitabxanasını aktivləşdir"
+
+msgctxt "#30511"
+msgid "Playback mode"
+msgstr "Oxutma rejimi"
+
+msgctxt "#30512"
+msgid "Enable artwork caching"
+msgstr "Rəsm əsərlərinin keşlənməsini aktivləşdir"
+
+msgctxt "#30515"
+msgid "Paging - max items requested (default: 15)"
+msgstr "Səhifələmə - maksimum tələb olunan elementlər (standart: 15)"
+
+msgctxt "#30516"
+msgid "Playback"
+msgstr "Oxutma"
+
+msgctxt "#30517"
+msgid "Network credentials"
+msgstr "Şəbəkə etimadnamələri"
+
+msgctxt "#30518"
+msgid "Enable cinema mode"
+msgstr "Kino rejimini aktivləşdir"
+
+msgctxt "#30519"
+msgid "Ask to play trailers"
+msgstr "Treylerləri oxutmağı soruş"
+
+msgctxt "#30520"
+msgid "Skip the delete confirmation (use at your own risk)"
+msgstr "Silmə təsdiqini ötür (öz riskinizlə istifadə edin)"
+
+msgctxt "#30521"
+msgid "Jump back on resume (in seconds)"
+msgstr "Davam etdirmədə geri qayıt (saniyə ilə)"
+
+msgctxt "#30522"
+msgid "Transcode H265/HEVC"
+msgstr "H265/HEVC transkodlaşdır"
+
+msgctxt "#30523"
+msgid "Transcode MPEG2"
+msgstr "MPEG2 transkodlaşdır"
+
+msgctxt "#30524"
+msgid "Transcode VC-1"
+msgstr "VC-1 transkodlaşdır"
+
+msgctxt "#30525"
+msgid "Transcode VP9"
+msgstr "VP9 transkodlaşdır"
+
+msgctxt "#30526"
+msgid "Transcode AV1"
+msgstr "AV1 transkodlaşdır"
+
+msgctxt "#30527"
+msgid "Ignore specials in next episodes"
+msgstr "Növbəti epizodlarda xüsusi epizodları nəzərə alma"
+
+msgctxt "#30528"
+msgid "Permanent users"
+msgstr "Daimi istifadəçilər"
+
+msgctxt "#30529"
+msgid "Startup delay (in seconds)"
+msgstr "Başlama gecikməsi (saniyə ilə)"
+
+msgctxt "#30530"
+msgid "Enable server restart message"
+msgstr "Serverin yenidən başladılması mesajını aktivləşdir"
+
+msgctxt "#30531"
+msgid "Enable new content"
+msgstr "Yeni məzmunu aktivləşdir"
+
+msgctxt "#30532"
+msgid "Duration of the video library pop up"
+msgstr "Video kitabxanası açılan pəncərəsinin müddəti"
+
+msgctxt "#30533"
+msgid "Duration of the music library pop up"
+msgstr "Musiqi kitabxanası açılan pəncərəsinin müddəti"
+
+msgctxt "#30534"
+msgid "Notifications (in seconds)"
+msgstr "Bildirişlər (saniyə ilə)"
+
+msgctxt "#30535"
+msgid "Generate a new device Id"
+msgstr "Yeni cihaz ID-si yarat"
+
+msgctxt "#30536"
+msgid "Allow the screensaver during syncs"
+msgstr "Sinxronizasiya zamanı ekran qoruyucusuna icazə ver"
+
+msgctxt "#30537"
+msgid "Transcode Hi10P"
+msgstr "Hi10P transkodlaşdır"
+
+msgctxt "#30538"
+msgid "Max days in next episodes"
+msgstr "Növbəti epizodlarda maksimum gün sayı"
+
+msgctxt "#30539"
+msgid "Login"
+msgstr "Daxil ol"
+
+msgctxt "#30540"
+msgid "Manual login"
+msgstr "Əl ilə daxil ol"
+
+msgctxt "#30543"
+msgid "Username or email"
+msgstr "İstifadəçi adı və ya e-poçt"
+
+msgctxt "#30545"
+msgid "Enable server offline"
+msgstr "Serverin oflayn olmasına icazə ver"
+
+msgctxt "#30547"
+msgid "Display message"
+msgstr "Mesajı göstər"
+
+msgctxt "#30602"
+msgid "Password"
+msgstr "Şifrə"
+
+msgctxt "#30605"
+msgid "Sign in"
+msgstr "Daxil ol"
+
+msgctxt "#30606"
+msgid "Cancel"
+msgstr "Ləğv et"
+
+msgctxt "#30607"
+msgid "Select main server"
+msgstr "Əsas serveri seç"
+
+msgctxt "#30608"
+msgid "Username or password cannot be empty"
+msgstr "İstifadəçi adı və ya şifrə boş ola bilməz"
+
+msgctxt "#30609"
+msgid "Unable to connect to the selected server"
+msgstr "Seçilmiş serverə qoşulmaq mümkün deyil"
+
+msgctxt "#30610"
+msgid "Connect to"
+msgstr "Qoşul:"
+
+msgctxt "#30611"
+msgid "Manually add server"
+msgstr "Serveri əl ilə əlavə et"
+
+msgctxt "#30612"
+msgid "Please sign in"
+msgstr "Zəhmət olmasa daxil olun"
+
+msgctxt "#30613"
+msgid "Change Jellyfin Connect user"
+msgstr "Jellyfin Connect istifadəçisini dəyiş"
+
+msgctxt "#30614"
+msgid "Connect to server"
+msgstr "Serverə qoşul"
+
+msgctxt "#30615"
+msgid "Host"
+msgstr "Host"
+
+msgctxt "#30616"
+msgid "Connect"
+msgstr "Qoşul"
+
+msgctxt "#30617"
+msgid "Server or port cannot be empty"
+msgstr "Server və ya port boş ola bilməz"
+
+msgctxt "#30618"
+msgid "Quick Connect"
+msgstr "Sürətli Qoşulma"
+
+msgctxt "#30619"
+msgid "Enter this code in the Jellyfin app or web interface:"
+msgstr "Bu kodu Jellyfin tətbiqində və ya veb interfeysdə daxil edin:"
+
+msgctxt "#30620"
+msgid "Waiting for authorization..."
+msgstr "Avtorizasiya gözlənilir..."
+
+msgctxt "#30621"
+msgid "Quick Connect is not available on this server"
+msgstr "Sürətli Qoşulma bu serverdə mövcud deyil"
+
+msgctxt "#30622"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Sürətli Qoşulma vaxtı bitdi. Zəhmət olmasa yenidən cəhd edin."
+
+msgctxt "#33000"
+msgid "Welcome"
+msgstr "Xoş gəlmisiniz"
+
+msgctxt "#33006"
+msgid "Server is restarting"
+msgstr "Server yenidən başladılır"
+
+msgctxt "#33009"
+msgid "Invalid username or password"
+msgstr "Yanlış istifadəçi adı və ya şifrə"
+
+msgctxt "#33013"
+msgid "Choose the audio stream"
+msgstr "Audio axını seçin"
+
+msgctxt "#33014"
+msgid "Choose the subtitles stream"
+msgstr "Altyazı axını seçin"
+
+msgctxt "#33015"
+msgid "Delete file from Jellyfin?"
+msgstr "Fayl Jellyfin-dən silinsin?"
+
+msgctxt "#33016"
+msgid "Play trailers?"
+msgstr "Treylerlər oynadılsın?"
+
+msgctxt "#33018"
+msgid "Gathering boxsets"
+msgstr "Boxsetlər toplanır"
+
+msgctxt "#33021"
+msgid "Gathering:"
+msgstr "Toplanır:"
+
+msgctxt "#33025"
+msgid "Completed in:"
+msgstr "Tamamlanma vaxtı:"
+
+msgctxt "#33033"
+msgid "A new device Id has been generated. Kodi will now restart."
+msgstr "Yeni cihaz ID-si yaradıldı. Kodi indi yenidən başladılacaq."
+
+msgctxt "#33035"
+msgid "Caution! If you choose Native mode, certain Jellyfin features will be missing, such as: Jellyfin cinema mode, direct stream/transcode options and parental access schedule."
+msgstr ""
+"Diqqət! Native rejimi seçsəniz, bəzi Jellyfin funksiyaları olmayacaq, "
+"məsələn: Jellyfin kino rejimi, birbaşa axın/transkodlaşdırma seçimləri və "
+"valideyn nəzarəti cədvəli."
+
+msgctxt "#33036"
+msgid "Add-on (default)"
+msgstr "Əlavə (standart)"
+
+msgctxt "#33037"
+msgid "Native (direct paths)"
+msgstr "Native (birbaşa yollar)"
+
+msgctxt "#33039"
+msgid "Enable music library?"
+msgstr "Musiqi kitabxanası aktivləşdirilsin?"
+
+msgctxt "#33047"
+msgid "Kodi can't locate file:"
+msgstr "Kodi faylı tapa bilmir:"
+
+msgctxt "#33048"
+msgid "You may need to verify your network credentials in the add-on settings or use the Jellyfin path substitution to format your path correctly (Jellyfin dashboard > library). Stop syncing?"
+msgstr ""
+"Şəbəkə etimadnamələrinizi əlavə parametrlərində yoxlamalı və ya yolunuzu "
+"düzgün formatlamaq üçün Jellyfin yol əvəzləməsindən istifadə etməlisiniz "
+"(Jellyfin idarə paneli > kitabxana). Sinxronizasiya dayandırılsın?"
+
+msgctxt "#33049"
+msgid "New"
+msgstr "Yeni"
+
+msgctxt "#33054"
+msgid "Add user to session"
+msgstr "İstifadəçini sessiyaya əlavə et"
+
+msgctxt "#33058"
+msgid "Perform local database reset"
+msgstr "Yerli verilənlər bazasının sıfırlanmasını həyata keçir"
+
+msgctxt "#33060"
+msgid "Sync theme media"
+msgstr "Tema mediasını sinxronlaşdır"
+
+msgctxt "#33061"
+msgid "Add/Remove user from the session"
+msgstr "İstifadəçini sessiyaya əlavə et/silik"
+
+msgctxt "#33062"
+msgid "Add user"
+msgstr "İstifadəçi əlavə et"
+
+msgctxt "#33063"
+msgid "Remove user"
+msgstr "İstifadəçini sil"
+
+msgctxt "#33064"
+msgid "Remove user from the session"
+msgstr "İstifadəçini sessiyadan sil"
+
+msgctxt "#33074"
+msgid "Are you sure you want to reset your local Kodi database?"
+msgstr "Yerli Kodi verilənlər bazasını sıfırlamaq istədiyinizə əminsiniz?"
+
+msgctxt "#33086"
+msgid "Remove all cached artwork?"
+msgstr "Bütün keşlənmiş şəkillər silinsin?"
+
+msgctxt "#33087"
+msgid "Reset all Jellyfin add-on settings?"
+msgstr "Bütün Jellyfin əlavə parametrləri sıfırlansın?"
+
+msgctxt "#33088"
+msgid "Database reset has completed, Kodi will now restart to apply the changes."
+msgstr ""
+"Verilənlər bazasının sıfırlanması tamamlandı, dəyişiklikləri tətbiq etmək "
+"üçün Kodi indi yenidən başladılacaq."
+
+msgctxt "#33089"
+msgid "Enter folder name for backup"
+msgstr "Ehtiyat nüsxə üçün qovluq adını daxil edin"
+
+msgctxt "#33090"
+msgid "Replace existing backup?"
+msgstr "Mövcud ehtiyat nüsxə əvəz edilsin?"
+
+msgctxt "#33091"
+msgid "Created backup at:"
+msgstr "Ehtiyat nüsxə yaradıldı:"
+
+msgctxt "#33092"
+msgid "Create a backup"
+msgstr "Ehtiyat nüsxə yarat"
+
+msgctxt "#33093"
+msgid "Backup folder"
+msgstr "Ehtiyat nüsxə qovluğu"
+
+msgctxt "#33097"
+msgid "Important, cleanonupdate was removed in your advanced settings to prevent conflict with Jellyfin for Kodi. Kodi will restart now."
+msgstr ""
+"Vacibdir, Jellyfin for Kodi ilə konfliktin qarşısını almaq üçün qabaqcıl "
+"parametrlərinizdən cleanonupdate silindi. Kodi indi yenidən başladılacaq."
+
+msgctxt "#33098"
+msgid "Refresh boxsets"
+msgstr "Boxsetləri yenilə"
+
+msgctxt "#33099"
+msgid "Install the server plugin Kodi Sync Queue to automatically apply Jellyfin library updates at startup. This setting can be found in the add-on settings > sync options > Enable Kodi Sync Queue."
+msgstr ""
+"Başlanğıcda Jellyfin kitabxana yeniləmələrini avtomatik tətbiq etmək üçün "
+"Kodi Sync Queue server plaginini quraşdırın. Bu parametr əlavə "
+"parametrləri > sinxronizasiya seçimləri > Kodi Sync Queue-nu aktivləşdir "
+"bölməsində tapıla bilər."
+
+msgctxt "#33101"
+msgid "Since you are using native playback mode with music enabled, do you want to import music rating from files?"
+msgstr ""
+"Musiqi aktiv olan native oxutma rejimindən istifadə etdiyiniz üçün "
+"fayllardan musiqi reytinqini idxal etmək istəyirsiniz?"
+
+msgctxt "#33102"
+msgid "Resume the previous sync?"
+msgstr "Əvvəlki sinxronizasiya davam etdirilsin?"
+
+msgctxt "#33104"
+msgid "Find more info in the github wiki/Create-and-restore-from-backup."
+msgstr ""
+"Daha çox məlumatı github wiki/Create-and-restore-from-backup səhifəsində "
+"tapın."
+
+msgctxt "#33105"
+msgid "Enable the context menu"
+msgstr "Kontekst menyusunu aktivləşdir"
+
+msgctxt "#33106"
+msgid "Enable the option to transcode"
+msgstr "Transkodlaşdırma seçimini aktivləşdir"
+
+msgctxt "#33107"
+msgid "Users added to the session (no space between users). (eg username,username2)"
+msgstr ""
+"Sessiyaya əlavə edilmiş istifadəçilər (istifadəçilər arasında boşluq olmadan)"
+". (məs. username,username2)"
+
+msgctxt "#33108"
+msgid "Notifications are delayed during video playback (except live tv)."
+msgstr ""
+"Video oxutma zamanı bildirişlər gecikdirilir (canlı TV istisna olmaqla)."
+
+msgctxt "#33109"
+msgid "Plugin"
+msgstr "Plagin"
+
+msgctxt "#33110"
+msgid "Restart Kodi to take effect."
+msgstr "Qüvvəyə minməsi üçün Kodini yenidən başladın."
+
+msgctxt "#33111"
+msgid "Reset the local database to apply the playback mode change."
+msgstr ""
+"Oxutma rejimi dəyişikliyini tətbiq etmək üçün yerli verilənlər bazasını "
+"sıfırlayın."
+
+msgctxt "#33112"
+msgid "Applies to Native and Add-on playback mode"
+msgstr "Native və Əlavə oxutma rejimlərinə aiddir"
+
+msgctxt "#33113"
+msgid "Applies to Add-on playback mode only"
+msgstr "Yalnız Əlavə oxutma rejiminə aiddir"
+
+msgctxt "#33114"
+msgid "Enable external subtitles"
+msgstr "Xarici altyazıları aktivləşdir"
+
+msgctxt "#33115"
+msgid "Transcode options"
+msgstr "Transkodlaşdırma seçimləri"
+
+msgctxt "#33116"
+msgid "Compress artwork (reduces quality)"
+msgstr "Şəkilləri sıxışdır (keyfiyyəti azaldır)"
+
+msgctxt "#33118"
+msgid "You've changed the playback mode. Kodi needs to be reset to apply the change, would you like to do this now?"
+msgstr ""
+"Oxutma rejimini dəyişdiniz. Dəyişikliyi tətbiq etmək üçün Kodi-nin yenidən "
+"başladılması lazımdır, bunu indi etmək istəyirsiniz?"
+
+msgctxt "#33119"
+msgid "Something went wrong during the sync. You'll be able to restore progress when restarting Kodi. If the problem persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"Sinxronizasiya zamanı xəta baş verdi. Kodi-ni yenidən başlatdıqda "
+"irəliləyişinizi bərpa edə biləcəksiniz. Problem davam edərsə, Kodi "
+"jurnalınızla birlikdə Jellyfin for Kodi forumlarında bildirin."
+
+msgctxt "#33120"
+msgid "Select the libraries to add"
+msgstr "Əlavə ediləcək kitabxanaları seçin"
+
+msgctxt "#33121"
+msgid "All"
+msgstr "Hamısı"
+
+msgctxt "#33122"
+msgid "Restart Kodi to resume where you left off."
+msgstr "Qaldığınız yerdən davam etmək üçün Kodi-ni yenidən başladın."
+
+msgctxt "#33123"
+msgid "Sync library to Kodi"
+msgstr "Kitabxananı Kodi ilə sinxronlaşdır"
+
+msgctxt "#33124"
+msgid "Include people (slow)"
+msgstr "Şəxsləri daxil et (yavaş)"
+
+msgctxt "#33125"
+msgid "Enable remote control"
+msgstr "Uzaqdan idarəetməni aktivləşdir"
+
+msgctxt "#33128"
+msgid "Failed to retrieve latest content updates. No content updates will be applied until Kodi is restarted. If this issue persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"Ən son məzmun yeniləmələrini əldə etmək alınmadı. Kodi yenidən başladılana "
+"qədər heç bir məzmun yeniləməsi tətbiq olunmayacaq. Bu problem davam edərsə, "
+"Kodi jurnalınızla birlikdə Jellyfin for Kodi forumlarında bildirin."
+
+msgctxt "#33129"
+msgid "You can sync libraries by launching the Jellyfin add-on > Add libraries."
+msgstr ""
+"Kitabxanaları Jellyfin əlavəsini işə salıb > Kitabxanalar əlavə et "
+"vasitəsilə sinxronlaşdıra bilərsiniz."
+
+msgctxt "#33130"
+msgid "Select the source"
+msgstr "Mənbəni seçin"
+
+msgctxt "#33131"
+msgid "Refreshing boxsets"
+msgstr "Boks dəstləri yenilənir"
+
+msgctxt "#33132"
+msgid "Repair library"
+msgstr "Kitabxananı təmir et"
+
+msgctxt "#33133"
+msgid "Remove library from Kodi"
+msgstr "Kitabxananı Kodi-dən sil"
+
+msgctxt "#33134"
+msgid "Add server"
+msgstr "Server əlavə et"
+
+msgctxt "#33135"
+msgid "Kodi will now restart to apply a small patch for your Kodi version."
+msgstr ""
+"Kodi indi Kodi versiyanız üçün kiçik bir yamaq tətbiq etmək üçün yenidən "
+"başladılacaq."
+
+msgctxt "#33136"
+msgid "Update library"
+msgstr "Kitabxananı yenilə"
+
+msgctxt "#33137"
+msgid "Enable Kodi Sync Queue"
+msgstr "Kodi Sync Queue-nu aktivləşdir"
+
+msgctxt "#33138"
+msgid "You can update your library manually rather than rely on the server plugin Kodi Sync Queue. Launch the add-on and update libraries (or per library). To remove content, you'll need to repair the library."
+msgstr ""
+"Kitabxananızı server plaqini Kodi Sync Queue-ya güvənmək əvəzinə əl ilə "
+"yeniləyə bilərsiniz. Əlavəni işə salın və kitabxanaları (və ya hər "
+"kitabxananı) yeniləyin. Məzmunu silmək üçün kitabxananı təmir etməlisiniz."
+
+msgctxt "#33139"
+msgid "Update libraries"
+msgstr "Kitabxanaları yenilə"
+
+msgctxt "#33140"
+msgid "Repair libraries"
+msgstr "Kitabxanaları təmir et"
+
+msgctxt "#33141"
+msgid "Remove server"
+msgstr "Serveri sil"
+
+msgctxt "#33142"
+msgid "Something went wrong. Try again later."
+msgstr "Xəta baş verdi. Sonra yenidən cəhd edin."
+
+msgctxt "#33143"
+msgid "Enable the option to delete"
+msgstr "Silmə seçimini aktivləşdir"
+
+msgctxt "#33144"
+msgid "Removing library"
+msgstr "Kitabxana silinir"
+
+msgctxt "#33145"
+msgid "Please make sure your Samba (smb) share of your Jellyfin server is accessible to your Kodi installation and that you have path substitution configured on your server. Otherwise, Kodi may fail to locate your files."
+msgstr ""
+"Zəhmət olmasa Jellyfin serverinizin Samba (smb) paylaşımının Kodi "
+"quraşdırmanız üçün əlçatan olduğundan və serverinizdə yol əvəzlənməsinin "
+"konfiqurasiya edildiyindən əmin olun. Əks halda Kodi fayllarınızı tapa "
+"bilməyə bilər."
+
+msgctxt "#33146"
+msgid "Unable to connect to Jellyfin."
+msgstr "Jellyfin-ə qoşulmaq alınmadı."
+
+msgctxt "#33147"
+msgid "Your access to Jellyfin is restricted."
+msgstr "Jellyfin-ə girişiniz məhdudlaşdırılıb."
+
+msgctxt "#33148"
+msgid "Your access to this server is restricted."
+msgstr "Bu serverə girişiniz məhdudlaşdırılıb."
+
+msgctxt "#33149"
+msgid "Unable to connect to this server."
+msgstr "Bu serverə qoşulmaq alınmadı."
+
+msgctxt "#33150"
+msgid "Update server information"
+msgstr "Server məlumatını yenilə"
+
+msgctxt "#33151"
+msgid "Reconnect to the same server that was previously loaded. If you want to use a different server, reset your local database, including your user information."
+msgstr ""
+"Əvvəllər yüklənmiş eyni serverə yenidən qoşulun. Fərqli server istifadə "
+"etmək istəyirsinizsə, istifadəçi məlumatlarınız daxil olmaqla yerli "
+"verilənlər bazanızı sıfırlayın."
+
+msgctxt "#33152"
+msgid "Unable to locate TV Tunes in Kodi."
+msgstr "Kodi-də TV Tunes tapılmadı."
+
+msgctxt "#33153"
+msgid "Your Jellyfin theme media has been synced to Kodi"
+msgstr "Jellyfin tema mediyanız Kodi ilə sinxronlaşdırıldı"
+
+msgctxt "#33154"
+msgid "Add libraries"
+msgstr "Kitabxanalar əlavə et"
+
+msgctxt "#33155"
+msgid "The currently applied patch for Jellyfin for Kodi is corrupted! Please post to the Jellyfin for Kodi forums if this issue persists. This will need to be fixed as soon as possible."
+msgstr ""
+"Jellyfin for Kodi üçün hazırda tətbiq edilmiş yamaq zədələnib! Bu problem "
+"davam edərsə, Jellyfin for Kodi forumlarında yazın. Bu, mümkün qədər tez "
+"düzəldilməlidir."
+
+msgctxt "#33156"
+msgid "A patch has been applied!"
+msgstr "Yamaq tətbiq edildi!"
+
+msgctxt "#33157"
+msgid "Audio only"
+msgstr "Yalnız audio"
+
+msgctxt "#33158"
+msgid "Subtitles only"
+msgstr "Yalnız altyazılar"
+
+msgctxt "#33159"
+msgid "Enable audio/subtitles selection"
+msgstr "Audio/altyazı seçimini aktivləşdir"
+
+msgctxt "#33163"
+msgid "Disabled/Media default"
+msgstr "Deaktiv/Media standartı"
+
+msgctxt "#33160"
+msgid "To avoid errors, please update Jellyfin for Kodi to version: "
+msgstr ""
+"Xətaların qarşısını almaq üçün Jellyfin for Kodi-ni bu versiyaya yeniləyin: "
+
+msgctxt "#33161"
+msgid "Update password"
+msgstr "Parolu yenilə"
+
+msgctxt "#33162"
+msgid "Reset the music library?"
+msgstr "Musiqi kitabxanası sıfırlansın?"
+
+msgctxt "#33164"
+msgid "Mask sensitive information in log (does not apply to kodi logging)"
+msgstr "Jurnaldakı həssas məlumatı maskala (Kodi jurnalına aid deyil)"
+
+msgctxt "#33165"
+msgid "Failed to create backup"
+msgstr "Ehtiyat nüsxə yaratmaq alınmadı"
+
+msgctxt "#33166"
+msgid "(dynamic)"
+msgstr "(dinamik)"
+
+msgctxt "#33167"
+msgid "Recently added"
+msgstr "Son əlavə edilənlər"
+
+msgctxt "#33168"
+msgid "Favourites"
+msgstr "Sevimlilər"
+
+msgctxt "#33169"
+msgid "In Progress"
+msgstr "Davam edir"
+
+msgctxt "#33170"
+msgid "Unwatched"
+msgstr "Baxılmamış"
+
+msgctxt "#33171"
+msgid "By first letter"
+msgstr "İlk hərfə görə"
+
+msgctxt "#33172"
+msgid "You have {number} updates pending. This may take a little while before seeing new content. It might be faster to update your libraries via launching the Jellyfin add-on > update libraries. Proceed anyway?"
+msgstr ""
+"{number} yeniləməniz gözləyir. Yeni məzmunu görmək bir az vaxt ala bilər. "
+"Kitabxanalarınızı Jellyfin əlavəsini işə salıb > kitabxanaları yenilə "
+"vasitəsilə yeniləmək daha sürətli ola bilər. Yenə də davam edilsin?"
+
+msgctxt "#33173"
+msgid "Forget about the previous sync? This is not recommended."
+msgstr "Əvvəlki sinxronizasiya unudulsun? Bu tövsiyə edilmir."
+
+msgctxt "#33174"
+msgid "Paging - download threads (default: 3)"
+msgstr "Səhifələmə - yükləmə axınları (standart: 3)"
+
+msgctxt "#33175"
+msgid "Paging tip: Each download thread requests your max items value from Jellyfin at the same time."
+msgstr ""
+"Səhifələmə məsləhəti: Hər yükləmə axını eyni vaxtda Jellyfin-dən maksimum "
+"element dəyərinizi sorğulayır."
+
+msgctxt "#33176"
+msgid "Update or repair your libraries to apply the changes below."
+msgstr ""
+"Aşağıdakı dəyişiklikləri tətbiq etmək üçün kitabxanalarınızı yeniləyin və ya "
+"təmir edin."
+
+msgctxt "#33177"
+msgid "Display the progress bar if update count greater than"
+msgstr "Yeniləmə sayı bundan çox olduqda irəliləyiş çubuğunu göstər"
+
+msgctxt "#33178"
+msgid "Processing updates"
+msgstr "Yeniləmələr emal olunur"
+
+msgctxt "#33179"
+msgid "Force transcode"
+msgstr "Transkodlaşdırmaya məcbur et"
+
+msgctxt "#33180"
+msgid "Restart Jellyfin for Kodi"
+msgstr "Jellyfin for Kodi-ni yenidən başlat"
+
+msgctxt "#33181"
+msgid "Restarting to apply the patch"
+msgstr "Yamağı tətbiq etmək üçün yenidən başladılır"
+
+msgctxt "#33182"
+msgid "Play with cinema mode"
+msgstr "Kinoteatr rejimi ilə oxut"
+
+msgctxt "#33183"
+msgid "Enable the option to play with cinema mode"
+msgstr "Kinoteatr rejimi ilə oxutma seçimini aktivləşdir"
+
+msgctxt "#33184"
+msgid "Remove libraries"
+msgstr "Kitabxanaları sil"
+
+msgctxt "#33185"
+msgid "Enable sync during playback (may cause some lag)"
+msgstr ""
+"Oxutma zamanı sinxronizasiyanı aktivləşdir (bir qədər gecikməyə səbəb ola "
+"bilər)"
+
+msgctxt "#33186"
+msgid "The Kodi Sync Queue speeds up the start up sync. Other syncs are triggered by server events."
+msgstr ""
+"Kodi Sync Queue başlanğıc sinxronizasiyasını sürətləndirir. Digər "
+"sinxronizasiyalar server hadisələri ilə tetiklənir."
+
+msgctxt "#33191"
+msgid "Restart Jellyfin for Kodi to apply this change?"
+msgstr "Bu dəyişikliyi tətbiq etmək üçün Jellyfin for Kodi yenidən başladılsın?"
+
+msgctxt "#33193"
+msgid "Restarting..."
+msgstr "Yenidən başladılır…"
+
+msgctxt "#33194"
+msgid "Manage libraries"
+msgstr "Kitabxanaları idarə et"
+
+msgctxt "#33195"
+msgid "Enable Jellyfin for Kodi"
+msgstr "Jellyfin for Kodi-ni aktivləşdir"
+
+msgctxt "#33196"
+msgid "Advanced options"
+msgstr "Qabaqcıl seçimlər"
+
+msgctxt "#33197"
+msgid "A sync is already running, please wait until it completes and try again."
+msgstr ""
+"Sinxronizasiya artıq işləyir, tamamlanana qədər gözləyin və yenidən cəhd "
+"edin."
+
+msgctxt "#33198"
+msgid "Select the libraries to update"
+msgstr "Yenilənəcək kitabxanaları seçin"
+
+msgctxt "#33199"
+msgid "Select the libraries to repair"
+msgstr "Təmir ediləcək kitabxanaları seçin"
+
+msgctxt "#33200"
+msgid "Select the libraries to remove"
+msgstr "Silinəcək kitabxanaları seçin"
+
+msgctxt "#33201"
+msgid "Max artwork resolution"
+msgstr "Maksimum şəkil keyfiyyəti"
+
+msgctxt "#33202"
+msgid "Transcode H265/HEVC RExt"
+msgstr "H265/HEVC RExt transkodlaşdır"
+
+msgctxt "#33203"
+msgid "Manage path replacements"
+msgstr "Yol əvəzləmələrini idarə et"
+
+msgctxt "#33204"
+msgid "Finish"
+msgstr "Bitir"
+
+msgctxt "#33205"
+msgid "New Path Replacement"
+msgstr "Yeni yol əvəzləməsi"
+
+msgctxt "#33206"
+msgid "Remote Path"
+msgstr "Uzaq yol"
+
+msgctxt "#33207"
+msgid "Local Path"
+msgstr "Yerli yol"
+
+msgctxt "#33208"
+msgid "360"
+msgstr "360"
+
+msgctxt "#33209"
+msgid "480"
+msgstr "480"
+
+msgctxt "#33210"
+msgid "600"
+msgstr "600"
+
+msgctxt "#33211"
+msgid "720"
+msgstr "720"
+
+msgctxt "#33212"
+msgid "1080"
+msgstr "1080"
+
+msgctxt "#33213"
+msgid "Unlimited [default]"
+msgstr "Limitsiz [standart]"
+
+msgctxt "#33214"
+msgid "0.5 Mbps"
+msgstr "0.5 Mbps"
+
+msgctxt "#33215"
+msgid "1.0 Mbps"
+msgstr "1.0 Mbps"
+
+msgctxt "#33216"
+msgid "1.5 Mbps"
+msgstr "1.5 Mbps"
+
+msgctxt "#33217"
+msgid "2.0 Mbps"
+msgstr "2.0 Mbps"
+
+msgctxt "#33218"
+msgid "2.5 Mbps"
+msgstr "2.5 Mbps"
+
+msgctxt "#33219"
+msgid "3.0 Mbps"
+msgstr "3.0 Mbps"
+
+msgctxt "#33220"
+msgid "4.0 Mbps"
+msgstr "4.0 Mbps"
+
+msgctxt "#33221"
+msgid "5.0 Mbps"
+msgstr "5.0 Mbps"
+
+msgctxt "#33222"
+msgid "6.0 Mbps"
+msgstr "6.0 Mbps"
+
+msgctxt "#33223"
+msgid "7.0 Mbps"
+msgstr "7.0 Mbps"
+
+msgctxt "#33224"
+msgid "8.0 Mbps"
+msgstr "8.0 Mbps"
+
+msgctxt "#33225"
+msgid "9.0 Mbps"
+msgstr "9.0 Mbps"
+
+msgctxt "#33226"
+msgid "10.0 Mbps"
+msgstr "10.0 Mbps"
+
+msgctxt "#33227"
+msgid "12.0 Mbps"
+msgstr "12.0 Mbps"
+
+msgctxt "#33228"
+msgid "14.0 Mbps"
+msgstr "14.0 Mbps"
+
+msgctxt "#33229"
+msgid "16.0 Mbps"
+msgstr "16.0 Mbps"
+
+msgctxt "#33230"
+msgid "18.0 Mbps"
+msgstr "18.0 Mbps"
+
+msgctxt "#33231"
+msgid "20.0 Mbps"
+msgstr "20.0 Mbps"
+
+msgctxt "#33232"
+msgid "25.0 Mbps"
+msgstr "25.0 Mbps"
+
+msgctxt "#33233"
+msgid "30.0 Mbps"
+msgstr "30.0 Mbps"
+
+msgctxt "#33234"
+msgid "35.0 Mbps"
+msgstr "35.0 Mbps"
+
+msgctxt "#33235"
+msgid "40.0 Mbps"
+msgstr "40.0 Mbps"
+
+msgctxt "#33236"
+msgid "100.0 Mbps"
+msgstr "100.0 Mbps"
+
+msgctxt "#33237"
+msgid "1000.0 Mbps [default]"
+msgstr "1000.0 Mbps [standart]"
+
+msgctxt "#33238"
+msgid "Maximum"
+msgstr "Maksimum"
+
+msgctxt "#33239"
+msgid "96"
+msgstr "96"
+
+msgctxt "#33240"
+msgid "128"
+msgstr "128"
+
+msgctxt "#33241"
+msgid "160"
+msgstr "160"
+
+msgctxt "#33242"
+msgid "192"
+msgstr "192"
+
+msgctxt "#33243"
+msgid "256"
+msgstr "256"
+
+msgctxt "#33244"
+msgid "320"
+msgstr "320"
+
+msgctxt "#33245"
+msgid "384"
+msgstr "384"
+
+msgctxt "#33246"
+msgid "Segment Skipping"
+msgstr "Seqment atlama"
+
+msgctxt "#33247"
+msgid "Enable segment skipping"
+msgstr "Seqment atlamanı aktivləşdir"
+
+msgctxt "#33248"
+msgid "Skip mode"
+msgstr "Atlama rejimi"
+
+msgctxt "#33249"
+msgid "Auto skip"
+msgstr "Avtomatik atla"
+
+msgctxt "#33250"
+msgid "Show skip button"
+msgstr "Atla düyməsini göstər"
+
+msgctxt "#33251"
+msgid "Ask every time"
+msgstr "Hər dəfə soruş"
+
+msgctxt "#33252"
+msgid "Introduction"
+msgstr "Giriş"
+
+msgctxt "#33253"
+msgid "Credits"
+msgstr "Titrlər"
+
+msgctxt "#33254"
+msgid "Recap"
+msgstr "Xülasə"
+
+msgctxt "#33255"
+msgid "Preview"
+msgstr "Önizləmə"
+
+msgctxt "#33256"
+msgid "Skip"
+msgstr "Atla"
+
+msgctxt "#33259"
+msgid "Commercial"
+msgstr "Reklam"
+
+msgctxt "#33261"
+msgid "Off"
+msgstr "Söndürülüb"
+
+msgctxt "#33262"
+msgid "Dismiss"
+msgstr "Bağla"
+
+msgctxt "#33264"
+msgid "{0}m {1}s"
+msgstr "{0}d {1}s"
+
+msgctxt "#33265"
+msgid "{0}s"
+msgstr "{0}s"
+
+msgctxt "#33269"
+msgid "Enable UpNext add-on integration"
+msgstr "UpNext əlavə inteqrasiyasını aktivləşdir"
