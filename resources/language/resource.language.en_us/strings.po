@@ -6,15 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Jellyfin for Kodi\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-12 20:26+0000\n"
-"Last-Translator: Joshua Boniface <joshua@boniface.me>\n"
+"PO-Revision-Date: 2026-12-25 05:53+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: English (United States) <https://translate.jellyfin.org/"
 "projects/jellyfin/jellyfin-kodi/en_US/>\n"
 "Language: en_us\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#29999"
@@ -1192,3 +1192,79 @@ msgstr "Enter this code in the Jellyfin app or web interface:"
 msgctxt "#30620"
 msgid "Waiting for authorization..."
 msgstr "Waiting for authorization..."
+
+msgctxt "#30621"
+msgid "Quick Connect is not available on this server"
+msgstr "Quick Connect is not available on this server"
+
+msgctxt "#30622"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Quick Connect timed out. Please try again."
+
+msgctxt "#33246"
+msgid "Segment Skipping"
+msgstr "Segment Skipping"
+
+msgctxt "#33247"
+msgid "Enable segment skipping"
+msgstr "Enable segment skipping"
+
+msgctxt "#33248"
+msgid "Skip mode"
+msgstr "Skip mode"
+
+msgctxt "#33249"
+msgid "Auto skip"
+msgstr "Auto skip"
+
+msgctxt "#33250"
+msgid "Show skip button"
+msgstr "Show skip button"
+
+msgctxt "#33251"
+msgid "Ask every time"
+msgstr "Ask every time"
+
+msgctxt "#33252"
+msgid "Introduction"
+msgstr "Introduction"
+
+msgctxt "#33253"
+msgid "Credits"
+msgstr "Credits"
+
+msgctxt "#33254"
+msgid "Recap"
+msgstr "Recap"
+
+msgctxt "#33255"
+msgid "Preview"
+msgstr "Preview"
+
+msgctxt "#33256"
+msgid "Skip"
+msgstr "Skip"
+
+msgctxt "#33259"
+msgid "Commercial"
+msgstr "Commercial"
+
+msgctxt "#33261"
+msgid "Off"
+msgstr "Off"
+
+msgctxt "#33262"
+msgid "Dismiss"
+msgstr "Dismiss"
+
+msgctxt "#33264"
+msgid "{0}m {1}s"
+msgstr "{0}m {1}s"
+
+msgctxt "#33265"
+msgid "{0}s"
+msgstr "{0}s"
+
+msgctxt "#33269"
+msgid "Enable UpNext add-on integration"
+msgstr "Enable UpNext add-on integration"
