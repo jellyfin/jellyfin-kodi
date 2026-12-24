@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-08-06 16:35+0000\n"
-"Last-Translator: Kliment <kliment.lambevski@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 05:54+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Macedonian <https://translate.jellyfin.org/projects/jellyfin/"
 "jellyfin-kodi/mk/>\n"
 "Language: mk_mk\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30022"
 msgid "Advanced"
@@ -222,3 +222,1058 @@ msgstr "Телевизиски Серии"
 msgctxt "#30409"
 msgid "Delete from Jellyfin"
 msgstr "Избриши од Jellyfin"
+
+msgctxt "#30410"
+msgid "Refresh this item"
+msgstr "Освежи ја оваа ставка"
+
+msgctxt "#30412"
+msgid "Transcode"
+msgstr "Транскодирај"
+
+msgctxt "#30500"
+msgid "Verify connection"
+msgstr "Провери врска"
+
+msgctxt "#30504"
+msgid "Use alternate device name"
+msgstr "Користи алтернативно име на уред"
+
+msgctxt "#30506"
+msgid "Sync"
+msgstr "Синхронизирај"
+
+msgctxt "#30507"
+msgid "Enable notification if update count is greater than"
+msgstr "Овозможи известување ако бројот на ажурирања е поголем од"
+
+msgctxt "#30509"
+msgid "Enable music library"
+msgstr "Овозможи музичка библиотека"
+
+msgctxt "#30511"
+msgid "Playback mode"
+msgstr "Режим на репродукција"
+
+msgctxt "#30512"
+msgid "Enable artwork caching"
+msgstr "Овозможи кеширање на слики"
+
+msgctxt "#30515"
+msgid "Paging - max items requested (default: 15)"
+msgstr "Страничење - максимален број на барани ставки (стандардно: 15)"
+
+msgctxt "#30516"
+msgid "Playback"
+msgstr "Репродукција"
+
+msgctxt "#30517"
+msgid "Network credentials"
+msgstr "Мрежни акредитиви"
+
+msgctxt "#30518"
+msgid "Enable cinema mode"
+msgstr "Овозможи кино режим"
+
+msgctxt "#30519"
+msgid "Ask to play trailers"
+msgstr "Прашај за репродукција на трејлери"
+
+msgctxt "#30520"
+msgid "Skip the delete confirmation (use at your own risk)"
+msgstr "Прескокни ја потврдата за бришење (користи на сопствена одговорност)"
+
+msgctxt "#30521"
+msgid "Jump back on resume (in seconds)"
+msgstr "Скокни назад при продолжување (во секунди)"
+
+msgctxt "#30522"
+msgid "Transcode H265/HEVC"
+msgstr "Транскодирај H265/HEVC"
+
+msgctxt "#30523"
+msgid "Transcode MPEG2"
+msgstr "Транскодирај MPEG2"
+
+msgctxt "#30524"
+msgid "Transcode VC-1"
+msgstr "Транскодирај VC-1"
+
+msgctxt "#30525"
+msgid "Transcode VP9"
+msgstr "Транскодирај VP9"
+
+msgctxt "#30526"
+msgid "Transcode AV1"
+msgstr "Транскодирај AV1"
+
+msgctxt "#30527"
+msgid "Ignore specials in next episodes"
+msgstr "Игнорирај специјални епизоди во следните епизоди"
+
+msgctxt "#30528"
+msgid "Permanent users"
+msgstr "Постојани корисници"
+
+msgctxt "#30529"
+msgid "Startup delay (in seconds)"
+msgstr "Одложување при стартување (во секунди)"
+
+msgctxt "#30530"
+msgid "Enable server restart message"
+msgstr "Овозможи порака за рестартирање на серверот"
+
+msgctxt "#30531"
+msgid "Enable new content"
+msgstr "Овозможи нова содржина"
+
+msgctxt "#30532"
+msgid "Duration of the video library pop up"
+msgstr "Времетраење на скок-прозорецот за видео библиотека"
+
+msgctxt "#30533"
+msgid "Duration of the music library pop up"
+msgstr "Времетраење на скок-прозорецот за музичка библиотека"
+
+msgctxt "#30534"
+msgid "Notifications (in seconds)"
+msgstr "Известувања (во секунди)"
+
+msgctxt "#30535"
+msgid "Generate a new device Id"
+msgstr "Генерирај нов ID на уред"
+
+msgctxt "#30536"
+msgid "Allow the screensaver during syncs"
+msgstr "Дозволи заштитник на екран за време на синхронизации"
+
+msgctxt "#30537"
+msgid "Transcode Hi10P"
+msgstr "Транскодирај Hi10P"
+
+msgctxt "#30538"
+msgid "Max days in next episodes"
+msgstr "Максимален број денови во следните епизоди"
+
+msgctxt "#30539"
+msgid "Login"
+msgstr "Најава"
+
+msgctxt "#30540"
+msgid "Manual login"
+msgstr "Рачна најава"
+
+msgctxt "#30543"
+msgid "Username or email"
+msgstr "Корисничко име или е-пошта"
+
+msgctxt "#30545"
+msgid "Enable server offline"
+msgstr "Овозможи серверот да биде офлајн"
+
+msgctxt "#30547"
+msgid "Display message"
+msgstr "Прикажи порака"
+
+msgctxt "#30602"
+msgid "Password"
+msgstr "Лозинка"
+
+msgctxt "#30605"
+msgid "Sign in"
+msgstr "Најави се"
+
+msgctxt "#30606"
+msgid "Cancel"
+msgstr "Откажи"
+
+msgctxt "#30607"
+msgid "Select main server"
+msgstr "Избери главен сервер"
+
+msgctxt "#30608"
+msgid "Username or password cannot be empty"
+msgstr "Корисничкото име или лозинката не можат да бидат празни"
+
+msgctxt "#30609"
+msgid "Unable to connect to the selected server"
+msgstr "Не може да се поврзе со избраниот сервер"
+
+msgctxt "#30610"
+msgid "Connect to"
+msgstr "Поврзи се со"
+
+msgctxt "#30611"
+msgid "Manually add server"
+msgstr "Рачно додај сервер"
+
+msgctxt "#30612"
+msgid "Please sign in"
+msgstr "Ве молиме најавете се"
+
+msgctxt "#30613"
+msgid "Change Jellyfin Connect user"
+msgstr "Промени корисник на Jellyfin Connect"
+
+msgctxt "#30614"
+msgid "Connect to server"
+msgstr "Поврзи се со сервер"
+
+msgctxt "#30615"
+msgid "Host"
+msgstr "Хост"
+
+msgctxt "#30616"
+msgid "Connect"
+msgstr "Поврзи се"
+
+msgctxt "#30617"
+msgid "Server or port cannot be empty"
+msgstr "Серверот или портата не можат да бидат празни"
+
+msgctxt "#30618"
+msgid "Quick Connect"
+msgstr "Брзо поврзување"
+
+msgctxt "#30619"
+msgid "Enter this code in the Jellyfin app or web interface:"
+msgstr "Внесете го овој код во апликацијата Jellyfin или веб интерфејсот:"
+
+msgctxt "#30620"
+msgid "Waiting for authorization..."
+msgstr "Се чека авторизација..."
+
+msgctxt "#30621"
+msgid "Quick Connect is not available on this server"
+msgstr "Брзото поврзување не е достапно на овој сервер"
+
+msgctxt "#30622"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Брзото поврзување истече. Ве молиме обидете се повторно."
+
+msgctxt "#33000"
+msgid "Welcome"
+msgstr "Добредојдовте"
+
+msgctxt "#33006"
+msgid "Server is restarting"
+msgstr "Серверот се рестартира"
+
+msgctxt "#33009"
+msgid "Invalid username or password"
+msgstr "Невалидно корисничко име или лозинка"
+
+msgctxt "#33013"
+msgid "Choose the audio stream"
+msgstr "Избери аудио стрим"
+
+msgctxt "#33014"
+msgid "Choose the subtitles stream"
+msgstr "Избери стрим за титлови"
+
+msgctxt "#33015"
+msgid "Delete file from Jellyfin?"
+msgstr "Да се избрише датотеката од Jellyfin?"
+
+msgctxt "#33016"
+msgid "Play trailers?"
+msgstr "Да се репродуцираат трејлери?"
+
+msgctxt "#33018"
+msgid "Gathering boxsets"
+msgstr "Собирање на сетови"
+
+msgctxt "#33021"
+msgid "Gathering:"
+msgstr "Собирање:"
+
+msgctxt "#33025"
+msgid "Completed in:"
+msgstr "Завршено за:"
+
+msgctxt "#33033"
+msgid "A new device Id has been generated. Kodi will now restart."
+msgstr "Генериран е нов ID на уред. Kodi сега ќе се рестартира."
+
+msgctxt "#33035"
+msgid "Caution! If you choose Native mode, certain Jellyfin features will be missing, such as: Jellyfin cinema mode, direct stream/transcode options and parental access schedule."
+msgstr ""
+"Внимание! Ако изберете Native режим, некои функции на Jellyfin ќе "
+"недостасуваат, како: Jellyfin кино режим, опции за директно стримување/"
+"транскодирање и распоред за родителски пристап."
+
+msgctxt "#33036"
+msgid "Add-on (default)"
+msgstr "Додаток (стандардно)"
+
+msgctxt "#33037"
+msgid "Native (direct paths)"
+msgstr "Native (директни патеки)"
+
+msgctxt "#33039"
+msgid "Enable music library?"
+msgstr "Да се овозможи музичка библиотека?"
+
+msgctxt "#33047"
+msgid "Kodi can't locate file:"
+msgstr "Kodi не може да ја најде датотеката:"
+
+msgctxt "#33048"
+msgid "You may need to verify your network credentials in the add-on settings or use the Jellyfin path substitution to format your path correctly (Jellyfin dashboard > library). Stop syncing?"
+msgstr ""
+"Можеби ќе треба да ги проверите вашите мрежни акредитиви во опциите на "
+"додатокот или да ја користите замената на патеки на Jellyfin за правилно "
+"форматирање на вашата патека (Jellyfin контролна табла > библиотека). Да се "
+"запре синхронизацијата?"
+
+msgctxt "#33049"
+msgid "New"
+msgstr "Ново"
+
+msgctxt "#33054"
+msgid "Add user to session"
+msgstr "Додај корисник во сесијата"
+
+msgctxt "#33058"
+msgid "Perform local database reset"
+msgstr "Изврши локално ресетирање на базата на податоци"
+
+msgctxt "#33060"
+msgid "Sync theme media"
+msgstr "Синхронизирај тематски медиуми"
+
+msgctxt "#33061"
+msgid "Add/Remove user from the session"
+msgstr "Додај/Отстрани корисник од сесијата"
+
+msgctxt "#33062"
+msgid "Add user"
+msgstr "Додај корисник"
+
+msgctxt "#33063"
+msgid "Remove user"
+msgstr "Отстрани корисник"
+
+msgctxt "#33064"
+msgid "Remove user from the session"
+msgstr "Отстрани корисник од сесијата"
+
+msgctxt "#33074"
+msgid "Are you sure you want to reset your local Kodi database?"
+msgstr ""
+"Дали сте сигурни дека сакате да ја ресетирате вашата локална Kodi база на "
+"податоци?"
+
+msgctxt "#33086"
+msgid "Remove all cached artwork?"
+msgstr "Отстрани ги сите кеширани слики?"
+
+msgctxt "#33087"
+msgid "Reset all Jellyfin add-on settings?"
+msgstr "Ресетирај ги сите поставки на додатокот Jellyfin?"
+
+msgctxt "#33088"
+msgid "Database reset has completed, Kodi will now restart to apply the changes."
+msgstr ""
+"Ресетирањето на базата на податоци е завршено, Kodi сега ќе се рестартира за "
+"да ги примени промените."
+
+msgctxt "#33089"
+msgid "Enter folder name for backup"
+msgstr "Внесете име на папка за резервна копија"
+
+msgctxt "#33090"
+msgid "Replace existing backup?"
+msgstr "Замени постоечка резервна копија?"
+
+msgctxt "#33091"
+msgid "Created backup at:"
+msgstr "Создадена резервна копија на:"
+
+msgctxt "#33092"
+msgid "Create a backup"
+msgstr "Создај резервна копија"
+
+msgctxt "#33093"
+msgid "Backup folder"
+msgstr "Папка за резервни копии"
+
+msgctxt "#33097"
+msgid "Important, cleanonupdate was removed in your advanced settings to prevent conflict with Jellyfin for Kodi. Kodi will restart now."
+msgstr ""
+"Важно, cleanonupdate е отстранет од вашите напредни поставки за да се спречи "
+"конфликт со Jellyfin за Kodi. Kodi сега ќе се рестартира."
+
+msgctxt "#33098"
+msgid "Refresh boxsets"
+msgstr "Освежи сетови"
+
+msgctxt "#33099"
+msgid "Install the server plugin Kodi Sync Queue to automatically apply Jellyfin library updates at startup. This setting can be found in the add-on settings > sync options > Enable Kodi Sync Queue."
+msgstr ""
+"Инсталирајте го серверскиот додаток Kodi Sync Queue за автоматско "
+"применување на ажурирањата на библиотеката на Jellyfin при стартување. Оваа "
+"поставка се наоѓа во поставките на додатокот > опции за синхронизација > "
+"Овозможи Kodi Sync Queue."
+
+msgctxt "#33101"
+msgid "Since you are using native playback mode with music enabled, do you want to import music rating from files?"
+msgstr ""
+"Бидејќи користите режим на нативно репродукција со овозможена музика, дали "
+"сакате да увезете оценки за музика од датотеки?"
+
+msgctxt "#33102"
+msgid "Resume the previous sync?"
+msgstr "Продолжи ја претходната синхронизација?"
+
+msgctxt "#33104"
+msgid "Find more info in the github wiki/Create-and-restore-from-backup."
+msgstr ""
+"Најдете повеќе информации во github wiki/Create-and-restore-from-backup."
+
+msgctxt "#33105"
+msgid "Enable the context menu"
+msgstr "Овозможи контекстно мени"
+
+msgctxt "#33106"
+msgid "Enable the option to transcode"
+msgstr "Овозможи опција за транскодирање"
+
+msgctxt "#33107"
+msgid "Users added to the session (no space between users). (eg username,username2)"
+msgstr ""
+"Корисници додадени во сесијата (без празно место помеѓу корисниците). (на "
+"пр. username,username2)"
+
+msgctxt "#33108"
+msgid "Notifications are delayed during video playback (except live tv)."
+msgstr ""
+"Известувањата се одложени за време на репродукција на видео (освен live tv)."
+
+msgctxt "#33109"
+msgid "Plugin"
+msgstr "Додаток"
+
+msgctxt "#33110"
+msgid "Restart Kodi to take effect."
+msgstr "Рестартирајте го Kodi за да стапи на сила."
+
+msgctxt "#33111"
+msgid "Reset the local database to apply the playback mode change."
+msgstr ""
+"Ресетирајте ја локалната база на податоци за да ја примените промената на "
+"режимот на репродукција."
+
+msgctxt "#33112"
+msgid "Applies to Native and Add-on playback mode"
+msgstr "Се однесува на нативен и режим на репродукција преку додаток"
+
+msgctxt "#33113"
+msgid "Applies to Add-on playback mode only"
+msgstr "Се однесува само на режим на репродукција преку додаток"
+
+msgctxt "#33114"
+msgid "Enable external subtitles"
+msgstr "Овозможи надворешни преводи"
+
+msgctxt "#33115"
+msgid "Transcode options"
+msgstr "Опции за транскодирање"
+
+msgctxt "#33116"
+msgid "Compress artwork (reduces quality)"
+msgstr "Компресирај слики (ја намалува квалитетот)"
+
+msgctxt "#33118"
+msgid "You've changed the playback mode. Kodi needs to be reset to apply the change, would you like to do this now?"
+msgstr ""
+"Го променивте режимот на репродукција. Kodi треба да се ресетира за да ја "
+"примени промената, дали сакате да го направите тоа сега?"
+
+msgctxt "#33119"
+msgid "Something went wrong during the sync. You'll be able to restore progress when restarting Kodi. If the problem persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"Нешто тргна наопаку за време на синхронизацијата. Ќе можете да го вратите "
+"напредокот при рестартирање на Kodi. Ако проблемот опстојува, ве молиме "
+"пријавете на форумите на Jellyfin за Kodi, со вашиот Kodi лог."
+
+msgctxt "#33120"
+msgid "Select the libraries to add"
+msgstr "Изберете ги библиотеките за додавање"
+
+msgctxt "#33121"
+msgid "All"
+msgstr "Сите"
+
+msgctxt "#33122"
+msgid "Restart Kodi to resume where you left off."
+msgstr "Рестартирајте го Kodi за да продолжите каде што застанавте."
+
+msgctxt "#33123"
+msgid "Sync library to Kodi"
+msgstr "Синхронизирај библиотека со Kodi"
+
+msgctxt "#33124"
+msgid "Include people (slow)"
+msgstr "Вклучи луѓе (бавно)"
+
+msgctxt "#33125"
+msgid "Enable remote control"
+msgstr "Овозможи далечинско управување"
+
+msgctxt "#33128"
+msgid "Failed to retrieve latest content updates. No content updates will be applied until Kodi is restarted. If this issue persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"Не успеа да се преземат најновите ажурирања на содржината. Ниту едно "
+"ажурирање на содржината нема да се примени додека Kodi не се рестартира. Ако "
+"овој проблем опстојува, ве молиме пријавете на форумите на Jellyfin за Kodi, "
+"со вашиот Kodi лог."
+
+msgctxt "#33129"
+msgid "You can sync libraries by launching the Jellyfin add-on > Add libraries."
+msgstr ""
+"Можете да синхронизирате библиотеки со стартување на додатокот Jellyfin > "
+"Додај библиотеки."
+
+msgctxt "#33130"
+msgid "Select the source"
+msgstr "Изберете го изворот"
+
+msgctxt "#33131"
+msgid "Refreshing boxsets"
+msgstr "Освежување на сетови"
+
+msgctxt "#33132"
+msgid "Repair library"
+msgstr "Поправи библиотека"
+
+msgctxt "#33133"
+msgid "Remove library from Kodi"
+msgstr "Отстрани библиотека од Kodi"
+
+msgctxt "#33134"
+msgid "Add server"
+msgstr "Додај сервер"
+
+msgctxt "#33135"
+msgid "Kodi will now restart to apply a small patch for your Kodi version."
+msgstr ""
+"Kodi сега ќе се рестартира за да примени мала закрпа за вашата верзија на "
+"Kodi."
+
+msgctxt "#33136"
+msgid "Update library"
+msgstr "Ажурирај библиотека"
+
+msgctxt "#33137"
+msgid "Enable Kodi Sync Queue"
+msgstr "Овозможи Kodi Sync Queue"
+
+msgctxt "#33138"
+msgid "You can update your library manually rather than rely on the server plugin Kodi Sync Queue. Launch the add-on and update libraries (or per library). To remove content, you'll need to repair the library."
+msgstr ""
+"Можете рачно да ја ажурирате вашата библиотека наместо да се потпирате на "
+"серверскиот додаток Kodi Sync Queue. Стартувајте го додатокот и ажурирајте "
+"ги библиотеките (или поединечно). За да отстраните содржина, ќе треба да ја "
+"поправите библиотеката."
+
+msgctxt "#33139"
+msgid "Update libraries"
+msgstr "Ажурирај библиотеки"
+
+msgctxt "#33140"
+msgid "Repair libraries"
+msgstr "Поправи библиотеки"
+
+msgctxt "#33141"
+msgid "Remove server"
+msgstr "Отстрани сервер"
+
+msgctxt "#33142"
+msgid "Something went wrong. Try again later."
+msgstr "Нешто тргна наопаку. Обидете се подоцна."
+
+msgctxt "#33143"
+msgid "Enable the option to delete"
+msgstr "Овозможи опција за бришење"
+
+msgctxt "#33144"
+msgid "Removing library"
+msgstr "Отстранување на библиотека"
+
+msgctxt "#33145"
+msgid "Please make sure your Samba (smb) share of your Jellyfin server is accessible to your Kodi installation and that you have path substitution configured on your server. Otherwise, Kodi may fail to locate your files."
+msgstr ""
+"Ве молиме проверете дали вашиот Samba (smb) споделен ресурс на вашиот "
+"Jellyfin сервер е достапен за вашата Kodi инсталација и дали имате "
+"конфигурирана замена на патека на вашиот сервер. Во спротивно, Kodi може да "
+"не ги најде вашите датотеки."
+
+msgctxt "#33146"
+msgid "Unable to connect to Jellyfin."
+msgstr "Не може да се поврзе со Jellyfin."
+
+msgctxt "#33147"
+msgid "Your access to Jellyfin is restricted."
+msgstr "Вашиот пристап до Jellyfin е ограничен."
+
+msgctxt "#33148"
+msgid "Your access to this server is restricted."
+msgstr "Вашиот пристап до овој сервер е ограничен."
+
+msgctxt "#33149"
+msgid "Unable to connect to this server."
+msgstr "Не може да се поврзе со овој сервер."
+
+msgctxt "#33150"
+msgid "Update server information"
+msgstr "Ажурирај информации за серверот"
+
+msgctxt "#33151"
+msgid "Reconnect to the same server that was previously loaded. If you want to use a different server, reset your local database, including your user information."
+msgstr ""
+"Поврзете се повторно со истиот сервер што беше претходно вчитан. Ако сакате "
+"да користите различен сервер, ресетирајте ја вашата локална база на "
+"податоци, вклучувајќи ги вашите кориснички информации."
+
+msgctxt "#33152"
+msgid "Unable to locate TV Tunes in Kodi."
+msgstr "Не може да се најде TV Tunes во Kodi."
+
+msgctxt "#33153"
+msgid "Your Jellyfin theme media has been synced to Kodi"
+msgstr "Вашата тематска медиумска содржина од Jellyfin е синхронизирана со Kodi"
+
+msgctxt "#33154"
+msgid "Add libraries"
+msgstr "Додај библиотеки"
+
+msgctxt "#33155"
+msgid "The currently applied patch for Jellyfin for Kodi is corrupted! Please post to the Jellyfin for Kodi forums if this issue persists. This will need to be fixed as soon as possible."
+msgstr ""
+"Моментално применетата закрпа за Jellyfin за Kodi е оштетена! Ве молиме "
+"објавете на форумите на Jellyfin за Kodi ако овој проблем опстојува. Ова "
+"треба да се поправи што е можно поскоро."
+
+msgctxt "#33156"
+msgid "A patch has been applied!"
+msgstr "Закрпата е применета!"
+
+msgctxt "#33157"
+msgid "Audio only"
+msgstr "Само аудио"
+
+msgctxt "#33158"
+msgid "Subtitles only"
+msgstr "Само преводи"
+
+msgctxt "#33159"
+msgid "Enable audio/subtitles selection"
+msgstr "Овозможи избор на аудио/преводи"
+
+msgctxt "#33163"
+msgid "Disabled/Media default"
+msgstr "Оневозможено/Стандардно за медиум"
+
+msgctxt "#33160"
+msgid "To avoid errors, please update Jellyfin for Kodi to version: "
+msgstr ""
+"За да избегнете грешки, ве молиме ажурирајте Jellyfin за Kodi на верзија: "
+
+msgctxt "#33161"
+msgid "Update password"
+msgstr "Ажурирај лозинка"
+
+msgctxt "#33162"
+msgid "Reset the music library?"
+msgstr "Ресетирај ја музичката библиотека?"
+
+msgctxt "#33164"
+msgid "Mask sensitive information in log (does not apply to kodi logging)"
+msgstr "Маскирај чувствителни информации во лог (не се однесува на Kodi лог)"
+
+msgctxt "#33165"
+msgid "Failed to create backup"
+msgstr "Не успеа да се создаде резервна копија"
+
+msgctxt "#33166"
+msgid "(dynamic)"
+msgstr "(динамично)"
+
+msgctxt "#33167"
+msgid "Recently added"
+msgstr "Неодамна додадено"
+
+msgctxt "#33168"
+msgid "Favourites"
+msgstr "Омилени"
+
+msgctxt "#33169"
+msgid "In Progress"
+msgstr "Во тек"
+
+msgctxt "#33170"
+msgid "Unwatched"
+msgstr "Негледано"
+
+msgctxt "#33171"
+msgid "By first letter"
+msgstr "По прва буква"
+
+msgctxt "#33172"
+msgid "You have {number} updates pending. This may take a little while before seeing new content. It might be faster to update your libraries via launching the Jellyfin add-on > update libraries. Proceed anyway?"
+msgstr ""
+"Имате {number} ажурирања на чекање. Ова може да потрае малку пред да се "
+"прикаже новата содржина. Може да биде побрзо да ги ажурирате вашите "
+"библиотеки преку стартување на додатокот Jellyfin > ажурирај библиотеки. "
+"Сепак да продолжите?"
+
+msgctxt "#33173"
+msgid "Forget about the previous sync? This is not recommended."
+msgstr "Да се заборави претходната синхронизација? Ова не се препорачува."
+
+msgctxt "#33174"
+msgid "Paging - download threads (default: 3)"
+msgstr "Страничење - нишки за преземање (стандардно: 3)"
+
+msgctxt "#33175"
+msgid "Paging tip: Each download thread requests your max items value from Jellyfin at the same time."
+msgstr ""
+"Совет за страничење: Секоја нишка за преземање ја бара вашата максимална "
+"вредност за ставки од Jellyfin во исто време."
+
+msgctxt "#33176"
+msgid "Update or repair your libraries to apply the changes below."
+msgstr ""
+"Ажурирајте или поправете ги вашите библиотеки за да ги примените промените "
+"подолу."
+
+msgctxt "#33177"
+msgid "Display the progress bar if update count greater than"
+msgstr "Прикажи ја лентата за напредок ако бројот на ажурирања е поголем од"
+
+msgctxt "#33178"
+msgid "Processing updates"
+msgstr "Обработка на ажурирања"
+
+msgctxt "#33179"
+msgid "Force transcode"
+msgstr "Присили транскодирање"
+
+msgctxt "#33180"
+msgid "Restart Jellyfin for Kodi"
+msgstr "Рестартирај Jellyfin за Kodi"
+
+msgctxt "#33181"
+msgid "Restarting to apply the patch"
+msgstr "Рестартирање за примена на закрпата"
+
+msgctxt "#33182"
+msgid "Play with cinema mode"
+msgstr "Репродуцирај со кино режим"
+
+msgctxt "#33183"
+msgid "Enable the option to play with cinema mode"
+msgstr "Овозможи опција за репродукција со кино режим"
+
+msgctxt "#33184"
+msgid "Remove libraries"
+msgstr "Отстрани библиотеки"
+
+msgctxt "#33185"
+msgid "Enable sync during playback (may cause some lag)"
+msgstr ""
+"Овозможи синхронизација за време на репродукција (може да предизвика мало "
+"забавување)"
+
+msgctxt "#33186"
+msgid "The Kodi Sync Queue speeds up the start up sync. Other syncs are triggered by server events."
+msgstr ""
+"Kodi Sync Queue го забрзува почетното синхронизирање. Другите синхронизации "
+"се активираат од настани на серверот."
+
+msgctxt "#33191"
+msgid "Restart Jellyfin for Kodi to apply this change?"
+msgstr "Да се рестартира Jellyfin за Kodi за да се примени оваа промена?"
+
+msgctxt "#33193"
+msgid "Restarting..."
+msgstr "Рестартирање…"
+
+msgctxt "#33194"
+msgid "Manage libraries"
+msgstr "Управувај со библиотеки"
+
+msgctxt "#33195"
+msgid "Enable Jellyfin for Kodi"
+msgstr "Овозможи Jellyfin за Kodi"
+
+msgctxt "#33196"
+msgid "Advanced options"
+msgstr "Напредни опции"
+
+msgctxt "#33197"
+msgid "A sync is already running, please wait until it completes and try again."
+msgstr ""
+"Синхронизацијата веќе е во тек, ве молиме почекајте да заврши и обидете се "
+"повторно."
+
+msgctxt "#33198"
+msgid "Select the libraries to update"
+msgstr "Изберете ги библиотеките за ажурирање"
+
+msgctxt "#33199"
+msgid "Select the libraries to repair"
+msgstr "Изберете ги библиотеките за поправка"
+
+msgctxt "#33200"
+msgid "Select the libraries to remove"
+msgstr "Изберете ги библиотеките за отстранување"
+
+msgctxt "#33201"
+msgid "Max artwork resolution"
+msgstr "Максимална резолуција на слики"
+
+msgctxt "#33202"
+msgid "Transcode H265/HEVC RExt"
+msgstr "Транскодирај H265/HEVC RExt"
+
+msgctxt "#33203"
+msgid "Manage path replacements"
+msgstr "Управувај со замени на патеки"
+
+msgctxt "#33204"
+msgid "Finish"
+msgstr "Заврши"
+
+msgctxt "#33205"
+msgid "New Path Replacement"
+msgstr "Нова замена на патека"
+
+msgctxt "#33206"
+msgid "Remote Path"
+msgstr "Далечинска патека"
+
+msgctxt "#33207"
+msgid "Local Path"
+msgstr "Локална патека"
+
+msgctxt "#33208"
+msgid "360"
+msgstr "360"
+
+msgctxt "#33209"
+msgid "480"
+msgstr "480"
+
+msgctxt "#33210"
+msgid "600"
+msgstr "600"
+
+msgctxt "#33211"
+msgid "720"
+msgstr "720"
+
+msgctxt "#33212"
+msgid "1080"
+msgstr "1080"
+
+msgctxt "#33213"
+msgid "Unlimited [default]"
+msgstr "Неограничено [стандардно]"
+
+msgctxt "#33214"
+msgid "0.5 Mbps"
+msgstr "0.5 Mbps"
+
+msgctxt "#33215"
+msgid "1.0 Mbps"
+msgstr "1.0 Mbps"
+
+msgctxt "#33216"
+msgid "1.5 Mbps"
+msgstr "1.5 Mbps"
+
+msgctxt "#33217"
+msgid "2.0 Mbps"
+msgstr "2.0 Mbps"
+
+msgctxt "#33218"
+msgid "2.5 Mbps"
+msgstr "2.5 Mbps"
+
+msgctxt "#33219"
+msgid "3.0 Mbps"
+msgstr "3.0 Mbps"
+
+msgctxt "#33220"
+msgid "4.0 Mbps"
+msgstr "4.0 Mbps"
+
+msgctxt "#33221"
+msgid "5.0 Mbps"
+msgstr "5.0 Mbps"
+
+msgctxt "#33222"
+msgid "6.0 Mbps"
+msgstr "6.0 Mbps"
+
+msgctxt "#33223"
+msgid "7.0 Mbps"
+msgstr "7.0 Mbps"
+
+msgctxt "#33224"
+msgid "8.0 Mbps"
+msgstr "8.0 Mbps"
+
+msgctxt "#33225"
+msgid "9.0 Mbps"
+msgstr "9.0 Mbps"
+
+msgctxt "#33226"
+msgid "10.0 Mbps"
+msgstr "10.0 Mbps"
+
+msgctxt "#33227"
+msgid "12.0 Mbps"
+msgstr "12.0 Mbps"
+
+msgctxt "#33228"
+msgid "14.0 Mbps"
+msgstr "14.0 Mbps"
+
+msgctxt "#33229"
+msgid "16.0 Mbps"
+msgstr "16.0 Mbps"
+
+msgctxt "#33230"
+msgid "18.0 Mbps"
+msgstr "18.0 Mbps"
+
+msgctxt "#33231"
+msgid "20.0 Mbps"
+msgstr "20.0 Mbps"
+
+msgctxt "#33232"
+msgid "25.0 Mbps"
+msgstr "25.0 Mbps"
+
+msgctxt "#33233"
+msgid "30.0 Mbps"
+msgstr "30.0 Mbps"
+
+msgctxt "#33234"
+msgid "35.0 Mbps"
+msgstr "35.0 Mbps"
+
+msgctxt "#33235"
+msgid "40.0 Mbps"
+msgstr "40.0 Mbps"
+
+msgctxt "#33236"
+msgid "100.0 Mbps"
+msgstr "100.0 Mbps"
+
+msgctxt "#33237"
+msgid "1000.0 Mbps [default]"
+msgstr "1000.0 Mbps [стандардно]"
+
+msgctxt "#33238"
+msgid "Maximum"
+msgstr "Максимум"
+
+msgctxt "#33239"
+msgid "96"
+msgstr "96"
+
+msgctxt "#33240"
+msgid "128"
+msgstr "128"
+
+msgctxt "#33241"
+msgid "160"
+msgstr "160"
+
+msgctxt "#33242"
+msgid "192"
+msgstr "192"
+
+msgctxt "#33243"
+msgid "256"
+msgstr "256"
+
+msgctxt "#33244"
+msgid "320"
+msgstr "320"
+
+msgctxt "#33245"
+msgid "384"
+msgstr "384"
+
+msgctxt "#33246"
+msgid "Segment Skipping"
+msgstr "Прескокнување на сегменти"
+
+msgctxt "#33247"
+msgid "Enable segment skipping"
+msgstr "Овозможи прескокнување на сегменти"
+
+msgctxt "#33248"
+msgid "Skip mode"
+msgstr "Режим на прескокнување"
+
+msgctxt "#33249"
+msgid "Auto skip"
+msgstr "Автоматско прескокнување"
+
+msgctxt "#33250"
+msgid "Show skip button"
+msgstr "Прикажи копче за прескокнување"
+
+msgctxt "#33251"
+msgid "Ask every time"
+msgstr "Прашај секој пат"
+
+msgctxt "#33252"
+msgid "Introduction"
+msgstr "Вовед"
+
+msgctxt "#33253"
+msgid "Credits"
+msgstr "Завршни титли"
+
+msgctxt "#33254"
+msgid "Recap"
+msgstr "Резиме"
+
+msgctxt "#33255"
+msgid "Preview"
+msgstr "Преглед"
+
+msgctxt "#33256"
+msgid "Skip"
+msgstr "Прескокни"
+
+msgctxt "#33259"
+msgid "Commercial"
+msgstr "Реклама"
+
+msgctxt "#33261"
+msgid "Off"
+msgstr "Исклучено"
+
+msgctxt "#33262"
+msgid "Dismiss"
+msgstr "Отфрли"
+
+msgctxt "#33264"
+msgid "{0}m {1}s"
+msgstr "{0}м {1}с"
+
+msgctxt "#33265"
+msgid "{0}s"
+msgstr "{0}с"
+
+msgctxt "#33269"
+msgid "Enable UpNext add-on integration"
+msgstr "Овозможи интеграција со додатокот UpNext"
