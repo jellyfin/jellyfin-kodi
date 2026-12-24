@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-04-08 15:01+0000\n"
-"Last-Translator: Canopus <sohilj23@yahoo.com>\n"
+"PO-Revision-Date: 2026-12-25 05:54+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Persian <https://translate.jellyfin.org/projects/jellyfin/"
 "jellyfin-kodi/fa/>\n"
 "Language: fa_ir\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#30016"
 msgid "Device name"
@@ -1018,3 +1018,247 @@ msgstr "تنظیمات پیشرفته"
 msgctxt "#33198"
 msgid "Select the libraries to update"
 msgstr "کتابخانه های مورد نظر برای آپدیت را انتخاب کنید"
+
+msgctxt "#30538"
+msgid "Max days in next episodes"
+msgstr "حداکثر روزها در قسمت‌های بعدی"
+
+msgctxt "#30618"
+msgid "Quick Connect"
+msgstr "اتصال سریع"
+
+msgctxt "#30619"
+msgid "Enter this code in the Jellyfin app or web interface:"
+msgstr "این کد را در برنامه Jellyfin یا رابط وب وارد کنید:"
+
+msgctxt "#30620"
+msgid "Waiting for authorization..."
+msgstr "در انتظار مجوز..."
+
+msgctxt "#30621"
+msgid "Quick Connect is not available on this server"
+msgstr "اتصال سریع در این سرور در دسترس نیست"
+
+msgctxt "#30622"
+msgid "Quick Connect timed out. Please try again."
+msgstr "اتصال سریع منقضی شد. لطفاً دوباره تلاش کنید."
+
+msgctxt "#33208"
+msgid "360"
+msgstr "360"
+
+msgctxt "#33209"
+msgid "480"
+msgstr "480"
+
+msgctxt "#33210"
+msgid "600"
+msgstr "600"
+
+msgctxt "#33211"
+msgid "720"
+msgstr "720"
+
+msgctxt "#33212"
+msgid "1080"
+msgstr "1080"
+
+msgctxt "#33213"
+msgid "Unlimited [default]"
+msgstr "نامحدود [پیش‌فرض]"
+
+msgctxt "#33214"
+msgid "0.5 Mbps"
+msgstr "0.5 Mbps"
+
+msgctxt "#33215"
+msgid "1.0 Mbps"
+msgstr "1.0 Mbps"
+
+msgctxt "#33216"
+msgid "1.5 Mbps"
+msgstr "1.5 Mbps"
+
+msgctxt "#33217"
+msgid "2.0 Mbps"
+msgstr "2.0 Mbps"
+
+msgctxt "#33218"
+msgid "2.5 Mbps"
+msgstr "2.5 Mbps"
+
+msgctxt "#33219"
+msgid "3.0 Mbps"
+msgstr "3.0 Mbps"
+
+msgctxt "#33220"
+msgid "4.0 Mbps"
+msgstr "4.0 Mbps"
+
+msgctxt "#33221"
+msgid "5.0 Mbps"
+msgstr "5.0 Mbps"
+
+msgctxt "#33222"
+msgid "6.0 Mbps"
+msgstr "6.0 Mbps"
+
+msgctxt "#33223"
+msgid "7.0 Mbps"
+msgstr "7.0 Mbps"
+
+msgctxt "#33224"
+msgid "8.0 Mbps"
+msgstr "8.0 Mbps"
+
+msgctxt "#33225"
+msgid "9.0 Mbps"
+msgstr "9.0 Mbps"
+
+msgctxt "#33226"
+msgid "10.0 Mbps"
+msgstr "10.0 Mbps"
+
+msgctxt "#33227"
+msgid "12.0 Mbps"
+msgstr "12.0 Mbps"
+
+msgctxt "#33228"
+msgid "14.0 Mbps"
+msgstr "14.0 Mbps"
+
+msgctxt "#33229"
+msgid "16.0 Mbps"
+msgstr "16.0 Mbps"
+
+msgctxt "#33230"
+msgid "18.0 Mbps"
+msgstr "18.0 Mbps"
+
+msgctxt "#33231"
+msgid "20.0 Mbps"
+msgstr "20.0 Mbps"
+
+msgctxt "#33232"
+msgid "25.0 Mbps"
+msgstr "25.0 Mbps"
+
+msgctxt "#33233"
+msgid "30.0 Mbps"
+msgstr "30.0 Mbps"
+
+msgctxt "#33234"
+msgid "35.0 Mbps"
+msgstr "35.0 Mbps"
+
+msgctxt "#33235"
+msgid "40.0 Mbps"
+msgstr "40.0 Mbps"
+
+msgctxt "#33236"
+msgid "100.0 Mbps"
+msgstr "100.0 Mbps"
+
+msgctxt "#33237"
+msgid "1000.0 Mbps [default]"
+msgstr "1000.0 Mbps [پیش‌فرض]"
+
+msgctxt "#33238"
+msgid "Maximum"
+msgstr "حداکثر"
+
+msgctxt "#33239"
+msgid "96"
+msgstr "96"
+
+msgctxt "#33240"
+msgid "128"
+msgstr "128"
+
+msgctxt "#33241"
+msgid "160"
+msgstr "160"
+
+msgctxt "#33242"
+msgid "192"
+msgstr "192"
+
+msgctxt "#33243"
+msgid "256"
+msgstr "256"
+
+msgctxt "#33244"
+msgid "320"
+msgstr "320"
+
+msgctxt "#33245"
+msgid "384"
+msgstr "384"
+
+msgctxt "#33246"
+msgid "Segment Skipping"
+msgstr "پرش از بخش"
+
+msgctxt "#33247"
+msgid "Enable segment skipping"
+msgstr "فعال‌سازی پرش از بخش"
+
+msgctxt "#33248"
+msgid "Skip mode"
+msgstr "حالت پرش"
+
+msgctxt "#33249"
+msgid "Auto skip"
+msgstr "پرش خودکار"
+
+msgctxt "#33250"
+msgid "Show skip button"
+msgstr "نمایش دکمه پرش"
+
+msgctxt "#33251"
+msgid "Ask every time"
+msgstr "هر بار بپرس"
+
+msgctxt "#33252"
+msgid "Introduction"
+msgstr "مقدمه"
+
+msgctxt "#33253"
+msgid "Credits"
+msgstr "عناوین پایانی"
+
+msgctxt "#33254"
+msgid "Recap"
+msgstr "خلاصه"
+
+msgctxt "#33255"
+msgid "Preview"
+msgstr "پیش‌نمایش"
+
+msgctxt "#33256"
+msgid "Skip"
+msgstr "پرش"
+
+msgctxt "#33259"
+msgid "Commercial"
+msgstr "تبلیغات"
+
+msgctxt "#33261"
+msgid "Off"
+msgstr "خاموش"
+
+msgctxt "#33262"
+msgid "Dismiss"
+msgstr "رد کردن"
+
+msgctxt "#33264"
+msgid "{0}m {1}s"
+msgstr "{0}د {1}ث"
+
+msgctxt "#33265"
+msgid "{0}s"
+msgstr "{0}ث"
+
+msgctxt "#33269"
+msgid "Enable UpNext add-on integration"
+msgstr "فعال‌سازی یکپارچه‌سازی افزونه UpNext"
