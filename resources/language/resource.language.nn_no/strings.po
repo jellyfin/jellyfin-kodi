@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2021-11-30 06:05+0000\n"
-"Last-Translator: WWWesten <wwwesten@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 05:54+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.jellyfin.org/projects/"
 "jellyfin/jellyfin-kodi/nn/>\n"
 "Language: nn_no\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.5.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#33167"
 msgid "Recently added"
@@ -86,3 +86,1179 @@ msgstr "Filmar"
 msgctxt "#30022"
 msgid "Advanced"
 msgstr "Avansert"
+
+msgctxt "#29999"
+msgid "Jellyfin for Kodi"
+msgstr "Jellyfin for Kodi"
+
+msgctxt "#30001"
+msgid "Server name"
+msgstr "Tenarnamn"
+
+msgctxt "#30002"
+msgid "Force HTTP playback"
+msgstr "Tving HTTP-avspeling"
+
+msgctxt "#30003"
+msgid "Login method"
+msgstr "Innloggingsmetode"
+
+msgctxt "#30004"
+msgid "Log level"
+msgstr "Loggnivå"
+
+msgctxt "#30016"
+msgid "Device name"
+msgstr "Einingnamn"
+
+msgctxt "#30024"
+msgid "Username"
+msgstr "Brukarnamn"
+
+msgctxt "#30091"
+msgid "Confirm file deletion"
+msgstr "Stadfest filletting"
+
+msgctxt "#30114"
+msgid "Offer delete after playback"
+msgstr "Tilby sletting etter avspeling"
+
+msgctxt "#30115"
+msgid "For Episodes"
+msgstr "For episodar"
+
+msgctxt "#30116"
+msgid "For Movies"
+msgstr "For filmar"
+
+msgctxt "#30157"
+msgid "Enable enhanced artwork (i.e. cover art)"
+msgstr "Aktiver utvida kunstverk (t.d. omslagskunst)"
+
+msgctxt "#30160"
+msgid "Max stream bitrate"
+msgstr "Maks straumoverføringsrateg"
+
+msgctxt "#30161"
+msgid "Preferred video codec"
+msgstr "Føretrekt videokodek"
+
+msgctxt "#30162"
+msgid "Preferred audio codec"
+msgstr "Føretrekt lydkodek"
+
+msgctxt "#30163"
+msgid "Audio bitrate"
+msgstr "Lydrateg"
+
+msgctxt "#30164"
+msgid "Audio max channels"
+msgstr "Maks lydkanalar"
+
+msgctxt "#30165"
+msgid "Allow burned subtitles"
+msgstr "Tillat innbrente undertekstar"
+
+msgctxt "#30170"
+msgid "Recently Added TV Shows"
+msgstr "Nyleg lagde TV-seriar"
+
+msgctxt "#30171"
+msgid "In Progress TV Shows"
+msgstr "TV-seriar i gang"
+
+msgctxt "#30174"
+msgid "Recently Added Movies"
+msgstr "Nyleg lagde filmar"
+
+msgctxt "#30175"
+msgid "Recently Added Episodes"
+msgstr "Nyleg lagde episodar"
+
+msgctxt "#30177"
+msgid "In Progress Movies"
+msgstr "Filmar i gang"
+
+msgctxt "#30178"
+msgid "In Progress Episodes"
+msgstr "Episodar i gang"
+
+msgctxt "#30179"
+msgid "Next Episodes"
+msgstr "Neste episodar"
+
+msgctxt "#30180"
+msgid "Favorite Movies"
+msgstr "Favorittfilmar"
+
+msgctxt "#30181"
+msgid "Favorite Shows"
+msgstr "Favorittseriar"
+
+msgctxt "#30182"
+msgid "Favorite Episodes"
+msgstr "Favorittepisodar"
+
+msgctxt "#30185"
+msgid "Boxsets"
+msgstr "Boksar"
+
+msgctxt "#30189"
+msgid "Unwatched Movies"
+msgstr "Usedde filmar"
+
+msgctxt "#30229"
+msgid "Random Items"
+msgstr "Tilfeldige element"
+
+msgctxt "#30230"
+msgid "Recommended Items"
+msgstr "Tilrådde element"
+
+msgctxt "#30235"
+msgid "Interface"
+msgstr "Grensesnitt"
+
+msgctxt "#30239"
+msgid "Reset local Kodi database"
+msgstr "Nullstill lokal Kodi-database"
+
+msgctxt "#30249"
+msgid "Enable welcome message"
+msgstr "Aktiver velkomstmelding"
+
+msgctxt "#30251"
+msgid "Recently added Home Videos"
+msgstr "Nyleg lagde heimevideoar"
+
+msgctxt "#30252"
+msgid "Recently added Photos"
+msgstr "Nyleg lagde foto"
+
+msgctxt "#30253"
+msgid "Favourite Home Videos"
+msgstr "Favorittheimevideoar"
+
+msgctxt "#30254"
+msgid "Favourite Photos"
+msgstr "Favorittfoto"
+
+msgctxt "#30255"
+msgid "Favourite Albums"
+msgstr "Favorittalbum"
+
+msgctxt "#30256"
+msgid "Recently added Music videos"
+msgstr "Nyleg lagde musikkvideoar"
+
+msgctxt "#30257"
+msgid "In progress Music videos"
+msgstr "Musikkvideoar i gang"
+
+msgctxt "#30258"
+msgid "Unwatched Music videos"
+msgstr "Usedde musikkvideoar"
+
+msgctxt "#30401"
+msgid "Jellyfin options"
+msgstr "Jellyfin-val"
+
+msgctxt "#30402"
+msgid "Jellyfin transcode"
+msgstr "Jellyfin-transkoding"
+
+msgctxt "#30405"
+msgid "Add to favorites"
+msgstr "Legg til i favorittar"
+
+msgctxt "#30406"
+msgid "Remove from favorites"
+msgstr "Fjern frå favorittar"
+
+msgctxt "#30409"
+msgid "Delete from Jellyfin"
+msgstr "Slett frå Jellyfin"
+
+msgctxt "#30410"
+msgid "Refresh this item"
+msgstr "Oppdater dette elementet"
+
+msgctxt "#30412"
+msgid "Transcode"
+msgstr "Transkod"
+
+msgctxt "#30500"
+msgid "Verify connection"
+msgstr "Stadfest tilkopling"
+
+msgctxt "#30504"
+msgid "Use alternate device name"
+msgstr "Bruk alternativt einingnamn"
+
+msgctxt "#30507"
+msgid "Enable notification if update count is greater than"
+msgstr "Aktiver varsel dersom talet på oppdateringar er større enn"
+
+msgctxt "#30509"
+msgid "Enable music library"
+msgstr "Aktiver musikkbibliotek"
+
+msgctxt "#30511"
+msgid "Playback mode"
+msgstr "Avspelingsmodus"
+
+msgctxt "#30512"
+msgid "Enable artwork caching"
+msgstr "Aktiver mellomlagring av kunstverk"
+
+msgctxt "#30515"
+msgid "Paging - max items requested (default: 15)"
+msgstr "Sideskifte – maks element førespurt (standard: 15)"
+
+msgctxt "#30517"
+msgid "Network credentials"
+msgstr "Nettverkslegitimasjon"
+
+msgctxt "#30518"
+msgid "Enable cinema mode"
+msgstr "Aktiver kinomodus"
+
+msgctxt "#30519"
+msgid "Ask to play trailers"
+msgstr "Spør om å spele av trailere"
+
+msgctxt "#30520"
+msgid "Skip the delete confirmation (use at your own risk)"
+msgstr "Hopp over slettebekreftinga (bruk på eige ansvar)"
+
+msgctxt "#30521"
+msgid "Jump back on resume (in seconds)"
+msgstr "Hopp tilbake ved gjenopptaking (i sekund)"
+
+msgctxt "#30522"
+msgid "Transcode H265/HEVC"
+msgstr "Transkod H265/HEVC"
+
+msgctxt "#30523"
+msgid "Transcode MPEG2"
+msgstr "Transkod MPEG2"
+
+msgctxt "#30524"
+msgid "Transcode VC-1"
+msgstr "Transkod VC-1"
+
+msgctxt "#30525"
+msgid "Transcode VP9"
+msgstr "Transkod VP9"
+
+msgctxt "#30526"
+msgid "Transcode AV1"
+msgstr "Transkod AV1"
+
+msgctxt "#30527"
+msgid "Ignore specials in next episodes"
+msgstr "Ignorer spesialepisodar i neste episodar"
+
+msgctxt "#30528"
+msgid "Permanent users"
+msgstr "Faste brukarar"
+
+msgctxt "#30529"
+msgid "Startup delay (in seconds)"
+msgstr "Oppstartsforsinking (i sekund)"
+
+msgctxt "#30530"
+msgid "Enable server restart message"
+msgstr "Aktiver melding om tenaromstart"
+
+msgctxt "#30531"
+msgid "Enable new content"
+msgstr "Aktiver nytt innhald"
+
+msgctxt "#30532"
+msgid "Duration of the video library pop up"
+msgstr "Varigheit for videobibliotek-popup"
+
+msgctxt "#30533"
+msgid "Duration of the music library pop up"
+msgstr "Varigheit for musikkbibliotek-popup"
+
+msgctxt "#30534"
+msgid "Notifications (in seconds)"
+msgstr "Varsel (i sekund)"
+
+msgctxt "#30535"
+msgid "Generate a new device Id"
+msgstr "Generer ny eining-ID"
+
+msgctxt "#30536"
+msgid "Allow the screensaver during syncs"
+msgstr "Tillat skjermsparar under synkroniseringar"
+
+msgctxt "#30537"
+msgid "Transcode Hi10P"
+msgstr "Transkod Hi10P"
+
+msgctxt "#30538"
+msgid "Max days in next episodes"
+msgstr "Maks dagar i neste episodar"
+
+msgctxt "#30543"
+msgid "Username or email"
+msgstr "Brukarnamn eller e-post"
+
+msgctxt "#30545"
+msgid "Enable server offline"
+msgstr "Aktiver tenar offline"
+
+msgctxt "#30547"
+msgid "Display message"
+msgstr "Vis melding"
+
+msgctxt "#30607"
+msgid "Select main server"
+msgstr "Vel hovudtenar"
+
+msgctxt "#30608"
+msgid "Username or password cannot be empty"
+msgstr "Brukarnamn eller passord kan ikkje vere tomt"
+
+msgctxt "#30609"
+msgid "Unable to connect to the selected server"
+msgstr "Kunne ikkje kople til vald tenar"
+
+msgctxt "#30610"
+msgid "Connect to"
+msgstr "Kople til"
+
+msgctxt "#30611"
+msgid "Manually add server"
+msgstr "Legg til tenar manuelt"
+
+msgctxt "#30612"
+msgid "Please sign in"
+msgstr "Logg inn"
+
+msgctxt "#30613"
+msgid "Change Jellyfin Connect user"
+msgstr "Endre Jellyfin Connect-brukar"
+
+msgctxt "#30614"
+msgid "Connect to server"
+msgstr "Kople til tenar"
+
+msgctxt "#30615"
+msgid "Host"
+msgstr "Vert"
+
+msgctxt "#30617"
+msgid "Server or port cannot be empty"
+msgstr "Tenar eller port kan ikkje vere tomt"
+
+msgctxt "#30618"
+msgid "Quick Connect"
+msgstr "Quick Connect"
+
+msgctxt "#30619"
+msgid "Enter this code in the Jellyfin app or web interface:"
+msgstr "Skriv inn denne koden i Jellyfin-appen eller nettgrensesnittet:"
+
+msgctxt "#30620"
+msgid "Waiting for authorization..."
+msgstr "Ventar på godkjenning..."
+
+msgctxt "#30621"
+msgid "Quick Connect is not available on this server"
+msgstr "Quick Connect er ikkje tilgjengeleg på denne tenaren"
+
+msgctxt "#30622"
+msgid "Quick Connect timed out. Please try again."
+msgstr "Quick Connect fekk tidsavbrot. Prøv igjen."
+
+msgctxt "#33000"
+msgid "Welcome"
+msgstr "Velkomen"
+
+msgctxt "#33006"
+msgid "Server is restarting"
+msgstr "Tenaren startar på nytt"
+
+msgctxt "#33009"
+msgid "Invalid username or password"
+msgstr "Ugyldig brukarnamn eller passord"
+
+msgctxt "#33013"
+msgid "Choose the audio stream"
+msgstr "Vel lydstraum"
+
+msgctxt "#33014"
+msgid "Choose the subtitles stream"
+msgstr "Vel undertekststraum"
+
+msgctxt "#33015"
+msgid "Delete file from Jellyfin?"
+msgstr "Vil du slette fila frå Jellyfin?"
+
+msgctxt "#33016"
+msgid "Play trailers?"
+msgstr "Vil du spele av trailere?"
+
+msgctxt "#33018"
+msgid "Gathering boxsets"
+msgstr "Hentar boksar"
+
+msgctxt "#33021"
+msgid "Gathering:"
+msgstr "Hentar:"
+
+msgctxt "#33025"
+msgid "Completed in:"
+msgstr "Fullført på:"
+
+msgctxt "#33033"
+msgid "A new device Id has been generated. Kodi will now restart."
+msgstr "Ein ny eining-ID er generert. Kodi startar no på nytt."
+
+msgctxt "#33035"
+msgid "Caution! If you choose Native mode, certain Jellyfin features will be missing, such as: Jellyfin cinema mode, direct stream/transcode options and parental access schedule."
+msgstr ""
+"Åtvaring! Viss du vel Native-modus, vil visse Jellyfin-funksjonar mangle, "
+"som: Jellyfin kino-modus, direkteavspeling/transkodingsval og "
+"foreldreåtkomstplan."
+
+msgctxt "#33036"
+msgid "Add-on (default)"
+msgstr "Tillegg (standard)"
+
+msgctxt "#33037"
+msgid "Native (direct paths)"
+msgstr "Native (direkte stiar)"
+
+msgctxt "#33039"
+msgid "Enable music library?"
+msgstr "Aktiver musikkbibliotek?"
+
+msgctxt "#33047"
+msgid "Kodi can't locate file:"
+msgstr "Kodi finn ikkje fila:"
+
+msgctxt "#33048"
+msgid "You may need to verify your network credentials in the add-on settings or use the Jellyfin path substitution to format your path correctly (Jellyfin dashboard > library). Stop syncing?"
+msgstr ""
+"Du må kanskje stadfeste nettverkslegitimasjonen din i tilleggsinnstillingane "
+"eller bruke Jellyfin-stierstatting for å formatere stien riktig (Jellyfin-"
+"dashbord > bibliotek). Vil du stoppe synkroniseringa?"
+
+msgctxt "#33054"
+msgid "Add user to session"
+msgstr "Legg til brukar i økta"
+
+msgctxt "#33058"
+msgid "Perform local database reset"
+msgstr "Utfør lokal databasereset"
+
+msgctxt "#33060"
+msgid "Sync theme media"
+msgstr "Synkroniser temamedia"
+
+msgctxt "#33061"
+msgid "Add/Remove user from the session"
+msgstr "Legg til/fjern brukar frå økta"
+
+msgctxt "#33063"
+msgid "Remove user"
+msgstr "Fjern brukar"
+
+msgctxt "#33064"
+msgid "Remove user from the session"
+msgstr "Fjern brukar frå økta"
+
+msgctxt "#33074"
+msgid "Are you sure you want to reset your local Kodi database?"
+msgstr "Er du sikker på at du vil nullstille den lokale Kodi-databasen?"
+
+msgctxt "#33086"
+msgid "Remove all cached artwork?"
+msgstr "Vil du fjerne all mellomlagra kunst?"
+
+msgctxt "#33087"
+msgid "Reset all Jellyfin add-on settings?"
+msgstr "Vil du nullstille alle Jellyfin-tilleggsinnstillingar?"
+
+msgctxt "#33088"
+msgid "Database reset has completed, Kodi will now restart to apply the changes."
+msgstr ""
+"Databasereseten er fullført, og Kodi startar no på nytt for å bruke "
+"endringane."
+
+msgctxt "#33089"
+msgid "Enter folder name for backup"
+msgstr "Skriv inn mappenamn for sikkerheitskopi"
+
+msgctxt "#33090"
+msgid "Replace existing backup?"
+msgstr "Vil du erstatte eksisterande sikkerheitskopi?"
+
+msgctxt "#33091"
+msgid "Created backup at:"
+msgstr "Sikkerheitskopi oppretta i:"
+
+msgctxt "#33092"
+msgid "Create a backup"
+msgstr "Lag ein sikkerheitskopi"
+
+msgctxt "#33093"
+msgid "Backup folder"
+msgstr "Sikkerheitskopimappe"
+
+msgctxt "#33097"
+msgid "Important, cleanonupdate was removed in your advanced settings to prevent conflict with Jellyfin for Kodi. Kodi will restart now."
+msgstr ""
+"Viktig: cleanonupdate vart fjerna frå avanserte innstillingar for å unngå "
+"konflikt med Jellyfin for Kodi. Kodi startar no på nytt."
+
+msgctxt "#33098"
+msgid "Refresh boxsets"
+msgstr "Oppdater boksar"
+
+msgctxt "#33099"
+msgid "Install the server plugin Kodi Sync Queue to automatically apply Jellyfin library updates at startup. This setting can be found in the add-on settings > sync options > Enable Kodi Sync Queue."
+msgstr ""
+"Installer tenarprogramvaretillegget Kodi Sync Queue for automatisk å bruke "
+"Jellyfin-bibliotekoppdateringar ved oppstart. Denne innstillinga finst i "
+"tilleggsinnstillingar > synkroniseringsval > Aktiver Kodi Sync Queue."
+
+msgctxt "#33101"
+msgid "Since you are using native playback mode with music enabled, do you want to import music rating from files?"
+msgstr ""
+"Sidan du brukar native avspelingsmodus med musikk aktivert, vil du importere "
+"musikkvurderingar frå filer?"
+
+msgctxt "#33102"
+msgid "Resume the previous sync?"
+msgstr "Vil du halde fram den førre synkroniseringa?"
+
+msgctxt "#33104"
+msgid "Find more info in the github wiki/Create-and-restore-from-backup."
+msgstr "Finn meir informasjon i github-wikien/Create-and-restore-from-backup."
+
+msgctxt "#33105"
+msgid "Enable the context menu"
+msgstr "Aktiver kontekstmenyen"
+
+msgctxt "#33106"
+msgid "Enable the option to transcode"
+msgstr "Aktiver valet for transkoding"
+
+msgctxt "#33107"
+msgid "Users added to the session (no space between users). (eg username,username2)"
+msgstr ""
+"Brukarar lagde til i økta (utan mellomrom mellom brukarar). (t.d. "
+"brukarnamn,brukarnamn2)"
+
+msgctxt "#33108"
+msgid "Notifications are delayed during video playback (except live tv)."
+msgstr "Varsel er forseinka under videoavspeling (unntatt direktesendt TV)."
+
+msgctxt "#33110"
+msgid "Restart Kodi to take effect."
+msgstr "Start Kodi på nytt for at endringa skal tre i kraft."
+
+msgctxt "#33111"
+msgid "Reset the local database to apply the playback mode change."
+msgstr "Nullstill den lokale databasen for å bruke endringa av avspelingsmodus."
+
+msgctxt "#33112"
+msgid "Applies to Native and Add-on playback mode"
+msgstr "Gjeld for Native- og tilleggsavspelingsmodus"
+
+msgctxt "#33113"
+msgid "Applies to Add-on playback mode only"
+msgstr "Gjeld berre for tilleggsavspelingsmodus"
+
+msgctxt "#33114"
+msgid "Enable external subtitles"
+msgstr "Aktiver eksterne undertekstar"
+
+msgctxt "#33115"
+msgid "Transcode options"
+msgstr "Transkodingsval"
+
+msgctxt "#33116"
+msgid "Compress artwork (reduces quality)"
+msgstr "Komprimer kunst (reduserer kvaliteten)"
+
+msgctxt "#33118"
+msgid "You've changed the playback mode. Kodi needs to be reset to apply the change, would you like to do this now?"
+msgstr ""
+"Du har endra avspelingsmodus. Kodi må nullstillast for å bruke endringa. Vil "
+"du gjere dette no?"
+
+msgctxt "#33119"
+msgid "Something went wrong during the sync. You'll be able to restore progress when restarting Kodi. If the problem persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"Noko gjekk gale under synkroniseringa. Du kan gjenopprette framdrifta når du "
+"startar Kodi på nytt. Viss problemet held fram, rapporter det på Jellyfin "
+"for Kodi-foruma med Kodi-loggen din."
+
+msgctxt "#33120"
+msgid "Select the libraries to add"
+msgstr "Vel biblioteka som skal leggjast til"
+
+msgctxt "#33122"
+msgid "Restart Kodi to resume where you left off."
+msgstr "Start Kodi på nytt for å halde fram der du slutta."
+
+msgctxt "#33123"
+msgid "Sync library to Kodi"
+msgstr "Synkroniser bibliotek til Kodi"
+
+msgctxt "#33124"
+msgid "Include people (slow)"
+msgstr "Ta med personar (tregt)"
+
+msgctxt "#33125"
+msgid "Enable remote control"
+msgstr "Aktiver fjernkontroll"
+
+msgctxt "#33128"
+msgid "Failed to retrieve latest content updates. No content updates will be applied until Kodi is restarted. If this issue persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"Kunne ikkje hente dei nyaste innhaldsoppdateringane. Ingen "
+"innhaldsoppdateringar blir brukte før Kodi blir starta på nytt. Viss "
+"problemet held fram, rapporter det på Jellyfin for Kodi-foruma med Kodi-"
+"loggen din."
+
+msgctxt "#33129"
+msgid "You can sync libraries by launching the Jellyfin add-on > Add libraries."
+msgstr ""
+"Du kan synkronisere bibliotek ved å starte Jellyfin-tillegget > Legg til "
+"bibliotek."
+
+msgctxt "#33130"
+msgid "Select the source"
+msgstr "Vel kjelda"
+
+msgctxt "#33131"
+msgid "Refreshing boxsets"
+msgstr "Oppdaterer boksar"
+
+msgctxt "#33132"
+msgid "Repair library"
+msgstr "Reparer bibliotek"
+
+msgctxt "#33133"
+msgid "Remove library from Kodi"
+msgstr "Fjern bibliotek frå Kodi"
+
+msgctxt "#33135"
+msgid "Kodi will now restart to apply a small patch for your Kodi version."
+msgstr ""
+"Kodi startar no på nytt for å bruke ein liten patch for Kodi-versjonen din."
+
+msgctxt "#33136"
+msgid "Update library"
+msgstr "Oppdater bibliotek"
+
+msgctxt "#33137"
+msgid "Enable Kodi Sync Queue"
+msgstr "Aktiver Kodi Sync Queue"
+
+msgctxt "#33138"
+msgid "You can update your library manually rather than rely on the server plugin Kodi Sync Queue. Launch the add-on and update libraries (or per library). To remove content, you'll need to repair the library."
+msgstr ""
+"Du kan oppdatere biblioteket ditt manuelt i staden for å stole på "
+"tenarprogramvaretillegget Kodi Sync Queue. Start tillegget og oppdater "
+"bibliotek (eller per bibliotek). For å fjerne innhald må du reparere "
+"biblioteket."
+
+msgctxt "#33139"
+msgid "Update libraries"
+msgstr "Oppdater bibliotek"
+
+msgctxt "#33140"
+msgid "Repair libraries"
+msgstr "Reparer bibliotek"
+
+msgctxt "#33141"
+msgid "Remove server"
+msgstr "Fjern tenar"
+
+msgctxt "#33142"
+msgid "Something went wrong. Try again later."
+msgstr "Noko gjekk gale. Prøv igjen seinare."
+
+msgctxt "#33143"
+msgid "Enable the option to delete"
+msgstr "Aktiver valet for å slette"
+
+msgctxt "#33144"
+msgid "Removing library"
+msgstr "Fjernar bibliotek"
+
+msgctxt "#33145"
+msgid "Please make sure your Samba (smb) share of your Jellyfin server is accessible to your Kodi installation and that you have path substitution configured on your server. Otherwise, Kodi may fail to locate your files."
+msgstr ""
+"Ver sikker på at Samba-delinga (smb) av Jellyfin-tenaren din er tilgjengeleg "
+"for Kodi-installasjonen din, og at du har konfigurert stadoppslag på tenaren "
+"din. Elles kan Kodi mislykkast med å finne filene dine."
+
+msgctxt "#33146"
+msgid "Unable to connect to Jellyfin."
+msgstr "Kan ikkje kople til Jellyfin."
+
+msgctxt "#33147"
+msgid "Your access to Jellyfin is restricted."
+msgstr "Tilgangen din til Jellyfin er avgrensa."
+
+msgctxt "#33148"
+msgid "Your access to this server is restricted."
+msgstr "Tilgangen din til denne tenaren er avgrensa."
+
+msgctxt "#33149"
+msgid "Unable to connect to this server."
+msgstr "Kan ikkje kople til denne tenaren."
+
+msgctxt "#33150"
+msgid "Update server information"
+msgstr "Oppdater tenarinformasjon"
+
+msgctxt "#33151"
+msgid "Reconnect to the same server that was previously loaded. If you want to use a different server, reset your local database, including your user information."
+msgstr ""
+"Kople til same tenar som vart lasta inn tidlegare. Viss du vil bruke ein "
+"annan tenar, må du nullstille den lokale databasen din, inkludert "
+"brukarinformasjonen din."
+
+msgctxt "#33152"
+msgid "Unable to locate TV Tunes in Kodi."
+msgstr "Kan ikkje finne TV Tunes i Kodi."
+
+msgctxt "#33153"
+msgid "Your Jellyfin theme media has been synced to Kodi"
+msgstr "Temamediet ditt frå Jellyfin er synkronisert til Kodi"
+
+msgctxt "#33154"
+msgid "Add libraries"
+msgstr "Legg til bibliotek"
+
+msgctxt "#33155"
+msgid "The currently applied patch for Jellyfin for Kodi is corrupted! Please post to the Jellyfin for Kodi forums if this issue persists. This will need to be fixed as soon as possible."
+msgstr ""
+"Den gjeldande lappen for Jellyfin for Kodi er øydelagd! Ver venleg og skriv "
+"på Jellyfin for Kodi-foruma viss dette problemet held fram. Dette må rettast "
+"så snart som mogleg."
+
+msgctxt "#33156"
+msgid "A patch has been applied!"
+msgstr "Ein lapp er lagt til!"
+
+msgctxt "#33157"
+msgid "Audio only"
+msgstr "Berre lyd"
+
+msgctxt "#33158"
+msgid "Subtitles only"
+msgstr "Berre undertekstar"
+
+msgctxt "#33159"
+msgid "Enable audio/subtitles selection"
+msgstr "Aktiver val av lyd/undertekstar"
+
+msgctxt "#33163"
+msgid "Disabled/Media default"
+msgstr "Deaktivert/mediestandard"
+
+msgctxt "#33160"
+msgid "To avoid errors, please update Jellyfin for Kodi to version: "
+msgstr ""
+"For å unngå feil, ver venleg og oppdater Jellyfin for Kodi til versjon: "
+
+msgctxt "#33161"
+msgid "Update password"
+msgstr "Oppdater passord"
+
+msgctxt "#33162"
+msgid "Reset the music library?"
+msgstr "Nullstille musikkbiblioteket?"
+
+msgctxt "#33164"
+msgid "Mask sensitive information in log (does not apply to kodi logging)"
+msgstr "Masker sensitive opplysningar i loggen (gjeld ikkje Kodi-logging)"
+
+msgctxt "#33165"
+msgid "Failed to create backup"
+msgstr "Kunne ikkje lage sikkerheitskopi"
+
+msgctxt "#33166"
+msgid "(dynamic)"
+msgstr "(dynamisk)"
+
+msgctxt "#33168"
+msgid "Favourites"
+msgstr "Favorittar"
+
+msgctxt "#33169"
+msgid "In Progress"
+msgstr "Pågår"
+
+msgctxt "#33170"
+msgid "Unwatched"
+msgstr "Ikkje sett"
+
+msgctxt "#33171"
+msgid "By first letter"
+msgstr "Etter første bokstav"
+
+msgctxt "#33172"
+msgid "You have {number} updates pending. This may take a little while before seeing new content. It might be faster to update your libraries via launching the Jellyfin add-on > update libraries. Proceed anyway?"
+msgstr ""
+"Du har {number} oppdateringar som ventar. Det kan ta litt tid før du ser "
+"nytt innhald. Det kan vere raskare å oppdatere biblioteka dine ved å starte "
+"Jellyfin-tillegget > oppdater bibliotek. Vil du halde fram likevel?"
+
+msgctxt "#33173"
+msgid "Forget about the previous sync? This is not recommended."
+msgstr "Gløyme den førre synkroniseringa? Dette er ikkje tilrådd."
+
+msgctxt "#33174"
+msgid "Paging - download threads (default: 3)"
+msgstr "Sideoppdeling - nedlastingsstråmar (standard: 3)"
+
+msgctxt "#33175"
+msgid "Paging tip: Each download thread requests your max items value from Jellyfin at the same time."
+msgstr ""
+"Tips for sideoppdeling: Kvar nedlastingsstråm ber om maksverdien din for "
+"element frå Jellyfin samstundes."
+
+msgctxt "#33176"
+msgid "Update or repair your libraries to apply the changes below."
+msgstr "Oppdater eller reparer biblioteka dine for å bruke endringane nedanfor."
+
+msgctxt "#33177"
+msgid "Display the progress bar if update count greater than"
+msgstr "Vis framdriftslinja viss talet på oppdateringar er større enn"
+
+msgctxt "#33178"
+msgid "Processing updates"
+msgstr "Handsamar oppdateringar"
+
+msgctxt "#33179"
+msgid "Force transcode"
+msgstr "Tving transkoding"
+
+msgctxt "#33180"
+msgid "Restart Jellyfin for Kodi"
+msgstr "Start Jellyfin for Kodi på nytt"
+
+msgctxt "#33181"
+msgid "Restarting to apply the patch"
+msgstr "Startar på nytt for å bruke lappen"
+
+msgctxt "#33182"
+msgid "Play with cinema mode"
+msgstr "Spel av med kinomodus"
+
+msgctxt "#33183"
+msgid "Enable the option to play with cinema mode"
+msgstr "Aktiver valet for å spele av med kinomodus"
+
+msgctxt "#33184"
+msgid "Remove libraries"
+msgstr "Fjern bibliotek"
+
+msgctxt "#33185"
+msgid "Enable sync during playback (may cause some lag)"
+msgstr "Aktiver synkronisering under avspeling (kan føre til noko forseinking)"
+
+msgctxt "#33186"
+msgid "The Kodi Sync Queue speeds up the start up sync. Other syncs are triggered by server events."
+msgstr ""
+"Kodi Sync Queue gjer oppstartssynkroniseringa raskare. Andre "
+"synkroniseringar blir utløyste av tenarhendingar."
+
+msgctxt "#33191"
+msgid "Restart Jellyfin for Kodi to apply this change?"
+msgstr "Start Jellyfin for Kodi på nytt for å bruke denne endringa?"
+
+msgctxt "#33193"
+msgid "Restarting..."
+msgstr "Startar på nytt…"
+
+msgctxt "#33194"
+msgid "Manage libraries"
+msgstr "Handsam bibliotek"
+
+msgctxt "#33195"
+msgid "Enable Jellyfin for Kodi"
+msgstr "Aktiver Jellyfin for Kodi"
+
+msgctxt "#33196"
+msgid "Advanced options"
+msgstr "Avanserte val"
+
+msgctxt "#33197"
+msgid "A sync is already running, please wait until it completes and try again."
+msgstr ""
+"Ei synkronisering køyrer allereie. Ver venleg og vent til ho er ferdig, og "
+"prøv igjen."
+
+msgctxt "#33198"
+msgid "Select the libraries to update"
+msgstr "Vel biblioteka som skal oppdaterast"
+
+msgctxt "#33199"
+msgid "Select the libraries to repair"
+msgstr "Vel biblioteka som skal reparerast"
+
+msgctxt "#33200"
+msgid "Select the libraries to remove"
+msgstr "Vel biblioteka som skal fjernast"
+
+msgctxt "#33201"
+msgid "Max artwork resolution"
+msgstr "Maks oppløysing for kunstverk"
+
+msgctxt "#33202"
+msgid "Transcode H265/HEVC RExt"
+msgstr "Transkod H265/HEVC RExt"
+
+msgctxt "#33203"
+msgid "Manage path replacements"
+msgstr "Handsam stadoppslag"
+
+msgctxt "#33204"
+msgid "Finish"
+msgstr "Fullfør"
+
+msgctxt "#33205"
+msgid "New Path Replacement"
+msgstr "Nytt stadoppslag"
+
+msgctxt "#33206"
+msgid "Remote Path"
+msgstr "Fjernstad"
+
+msgctxt "#33207"
+msgid "Local Path"
+msgstr "Lokal stad"
+
+msgctxt "#33208"
+msgid "360"
+msgstr "360"
+
+msgctxt "#33209"
+msgid "480"
+msgstr "480"
+
+msgctxt "#33210"
+msgid "600"
+msgstr "600"
+
+msgctxt "#33211"
+msgid "720"
+msgstr "720"
+
+msgctxt "#33212"
+msgid "1080"
+msgstr "1080"
+
+msgctxt "#33213"
+msgid "Unlimited [default]"
+msgstr "Uavgrensa [standard]"
+
+msgctxt "#33214"
+msgid "0.5 Mbps"
+msgstr "0.5 Mbps"
+
+msgctxt "#33215"
+msgid "1.0 Mbps"
+msgstr "1.0 Mbps"
+
+msgctxt "#33216"
+msgid "1.5 Mbps"
+msgstr "1.5 Mbps"
+
+msgctxt "#33217"
+msgid "2.0 Mbps"
+msgstr "2.0 Mbps"
+
+msgctxt "#33218"
+msgid "2.5 Mbps"
+msgstr "2.5 Mbps"
+
+msgctxt "#33219"
+msgid "3.0 Mbps"
+msgstr "3.0 Mbps"
+
+msgctxt "#33220"
+msgid "4.0 Mbps"
+msgstr "4.0 Mbps"
+
+msgctxt "#33221"
+msgid "5.0 Mbps"
+msgstr "5.0 Mbps"
+
+msgctxt "#33222"
+msgid "6.0 Mbps"
+msgstr "6.0 Mbps"
+
+msgctxt "#33223"
+msgid "7.0 Mbps"
+msgstr "7.0 Mbps"
+
+msgctxt "#33224"
+msgid "8.0 Mbps"
+msgstr "8.0 Mbps"
+
+msgctxt "#33225"
+msgid "9.0 Mbps"
+msgstr "9.0 Mbps"
+
+msgctxt "#33226"
+msgid "10.0 Mbps"
+msgstr "10.0 Mbps"
+
+msgctxt "#33227"
+msgid "12.0 Mbps"
+msgstr "12.0 Mbps"
+
+msgctxt "#33228"
+msgid "14.0 Mbps"
+msgstr "14.0 Mbps"
+
+msgctxt "#33229"
+msgid "16.0 Mbps"
+msgstr "16.0 Mbps"
+
+msgctxt "#33230"
+msgid "18.0 Mbps"
+msgstr "18.0 Mbps"
+
+msgctxt "#33231"
+msgid "20.0 Mbps"
+msgstr "20.0 Mbps"
+
+msgctxt "#33232"
+msgid "25.0 Mbps"
+msgstr "25.0 Mbps"
+
+msgctxt "#33233"
+msgid "30.0 Mbps"
+msgstr "30.0 Mbps"
+
+msgctxt "#33234"
+msgid "35.0 Mbps"
+msgstr "35.0 Mbps"
+
+msgctxt "#33235"
+msgid "40.0 Mbps"
+msgstr "40.0 Mbps"
+
+msgctxt "#33236"
+msgid "100.0 Mbps"
+msgstr "100.0 Mbps"
+
+msgctxt "#33237"
+msgid "1000.0 Mbps [default]"
+msgstr "1000.0 Mbps [standard]"
+
+msgctxt "#33238"
+msgid "Maximum"
+msgstr "Maksimum"
+
+msgctxt "#33239"
+msgid "96"
+msgstr "96"
+
+msgctxt "#33240"
+msgid "128"
+msgstr "128"
+
+msgctxt "#33241"
+msgid "160"
+msgstr "160"
+
+msgctxt "#33242"
+msgid "192"
+msgstr "192"
+
+msgctxt "#33243"
+msgid "256"
+msgstr "256"
+
+msgctxt "#33244"
+msgid "320"
+msgstr "320"
+
+msgctxt "#33245"
+msgid "384"
+msgstr "384"
+
+msgctxt "#33246"
+msgid "Segment Skipping"
+msgstr "Hopp over segment"
+
+msgctxt "#33247"
+msgid "Enable segment skipping"
+msgstr "Aktiver hopp over segment"
+
+msgctxt "#33248"
+msgid "Skip mode"
+msgstr "Hoppemodus"
+
+msgctxt "#33249"
+msgid "Auto skip"
+msgstr "Hopp over automatisk"
+
+msgctxt "#33250"
+msgid "Show skip button"
+msgstr "Vis hoppeknapp"
+
+msgctxt "#33251"
+msgid "Ask every time"
+msgstr "Spør kvar gong"
+
+msgctxt "#33252"
+msgid "Introduction"
+msgstr "Introduksjon"
+
+msgctxt "#33253"
+msgid "Credits"
+msgstr "Ettertekstar"
+
+msgctxt "#33254"
+msgid "Recap"
+msgstr "Oppsummering"
+
+msgctxt "#33255"
+msgid "Preview"
+msgstr "Førehandsvising"
+
+msgctxt "#33256"
+msgid "Skip"
+msgstr "Hopp over"
+
+msgctxt "#33259"
+msgid "Commercial"
+msgstr "Reklame"
+
+msgctxt "#33261"
+msgid "Off"
+msgstr "Av"
+
+msgctxt "#33262"
+msgid "Dismiss"
+msgstr "Lukk"
+
+msgctxt "#33264"
+msgid "{0}m {1}s"
+msgstr "{0}m {1}s"
+
+msgctxt "#33265"
+msgid "{0}s"
+msgstr "{0}s"
+
+msgctxt "#33269"
+msgid "Enable UpNext add-on integration"
+msgstr "Aktiver UpNext-tilleggsintegrering"
