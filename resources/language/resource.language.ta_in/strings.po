@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-25 05:54+0000\n"
-"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
+"Last-Translator: Niels van Velzen <git@ndat.nl>\n"
 "Language-Team: Tamil <https://translate.jellyfin.org/projects/jellyfin/"
 "jellyfin-kodi/ta/>\n"
 "Language: ta_in\n"
@@ -1301,4 +1301,4 @@ msgstr "அடுத்து வரவிருக்கும் துணை 
 
 msgctxt "#33262"
 msgid "Dismiss"
-msgstr "நிராகரி"
+msgstr ""
