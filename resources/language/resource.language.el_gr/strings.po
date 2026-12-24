@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-25 05:53+0000\n"
-"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
+"Last-Translator: Niels van Velzen <git@ndat.nl>\n"
 "Language-Team: Greek <https://translate.jellyfin.org/projects/jellyfin/"
 "jellyfin-kodi/el/>\n"
 "Language: el_gr\n"
@@ -1283,16 +1283,16 @@ msgstr "Η Γρήγορη Σύνδεση δεν είναι διαθέσιμη σ
 
 msgctxt "#33262"
 msgid "Dismiss"
-msgstr "Απόρριψη"
+msgstr ""
 
 msgctxt "#33264"
 msgid "{0}m {1}s"
-msgstr "{0}λ {1}δ"
+msgstr ""
 
 msgctxt "#33265"
 msgid "{0}s"
-msgstr "{0}δ"
+msgstr ""
 
 msgctxt "#33269"
 msgid "Enable UpNext add-on integration"
-msgstr "Ενεργοποίηση ενσωμάτωσης πρόσθετου UpNext"
+msgstr ""
