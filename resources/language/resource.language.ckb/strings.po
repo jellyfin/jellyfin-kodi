@@ -1,15 +1,15 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-08-02 23:50+0000\n"
-"Last-Translator: ahmadjamel89 <ahmadjamel89@gmail.com>\n"
-"Language-Team: Kurdish (Central) <https://translate.jellyfin.org/projects/"
+"PO-Revision-Date: 2026-12-25 05:55+0000\n"
+"Last-Translator: Ryan Cox <ryancox9@icloud.com>\n"
+"Language-Team: Kurdish (Sorani) <https://translate.jellyfin.org/projects/"
 "jellyfin/jellyfin-kodi/ckb/>\n"
 "Language: ckb\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#29999"
 msgid "Jellyfin for Kodi"
@@ -30,3 +30,1238 @@ msgstr "ناچارکردنی پەخشکردن بە HTTP"
 msgctxt "#30003"
 msgid "Login method"
 msgstr "ڕێگای چوونەژوورەوە"
+
+msgctxt "#30004"
+msgid "Log level"
+msgstr "ئاستی تۆمار"
+
+msgctxt "#30016"
+msgid "Device name"
+msgstr "ناوی ئامێر"
+
+msgctxt "#30022"
+msgid "Advanced"
+msgstr "پێشکەوتوو"
+
+msgctxt "#30024"
+msgid "Username"
+msgstr "ناوی بەکارهێنەر"
+
+msgctxt "#30091"
+msgid "Confirm file deletion"
+msgstr "دڵنیاکردنەوەی سڕینەوەی فایل"
+
+msgctxt "#30114"
+msgid "Offer delete after playback"
+msgstr "پێشنیاری سڕینەوە دوای پەخشکردن"
+
+msgctxt "#30115"
+msgid "For Episodes"
+msgstr "بۆ ئەڵقەکان"
+
+msgctxt "#30116"
+msgid "For Movies"
+msgstr "بۆ فیلمەکان"
+
+msgctxt "#30157"
+msgid "Enable enhanced artwork (i.e. cover art)"
+msgstr "چالاککردنی هونەری باشترکراو (واتە هونەری بەرگ)"
+
+msgctxt "#30160"
+msgid "Max stream bitrate"
+msgstr "زۆرترین ڕێژەی پەخشی ستریم"
+
+msgctxt "#30161"
+msgid "Preferred video codec"
+msgstr "کۆدێکی ڤیدیۆی پەسەندکراو"
+
+msgctxt "#30162"
+msgid "Preferred audio codec"
+msgstr "کۆدێکی دەنگی پەسەندکراو"
+
+msgctxt "#30163"
+msgid "Audio bitrate"
+msgstr "ڕێژەی دەنگ"
+
+msgctxt "#30164"
+msgid "Audio max channels"
+msgstr "زۆرترین کەناڵی دەنگ"
+
+msgctxt "#30165"
+msgid "Allow burned subtitles"
+msgstr "ڕێگەدان بە ژێرنووسە سووتاوەکان"
+
+msgctxt "#30170"
+msgid "Recently Added TV Shows"
+msgstr "بەرنامەکانی تەلەفیزیۆنی نوێ زیادکراو"
+
+msgctxt "#30171"
+msgid "In Progress TV Shows"
+msgstr "بەرنامەکانی تەلەفیزیۆنی لە بەردەوامبوون"
+
+msgctxt "#30174"
+msgid "Recently Added Movies"
+msgstr "فیلمەکانی نوێ زیادکراو"
+
+msgctxt "#30175"
+msgid "Recently Added Episodes"
+msgstr "ئەڵقەکانی نوێ زیادکراو"
+
+msgctxt "#30177"
+msgid "In Progress Movies"
+msgstr "فیلمەکانی لە بەردەوامبوون"
+
+msgctxt "#30178"
+msgid "In Progress Episodes"
+msgstr "ئەڵقەکانی لە بەردەوامبوون"
+
+msgctxt "#30179"
+msgid "Next Episodes"
+msgstr "ئەڵقەکانی داهاتوو"
+
+msgctxt "#30180"
+msgid "Favorite Movies"
+msgstr "فیلمە دڵخوازەکان"
+
+msgctxt "#30181"
+msgid "Favorite Shows"
+msgstr "بەرنامە دڵخوازەکان"
+
+msgctxt "#30182"
+msgid "Favorite Episodes"
+msgstr "ئەڵقە دڵخوازەکان"
+
+msgctxt "#30185"
+msgid "Boxsets"
+msgstr "کۆمەڵەکان"
+
+msgctxt "#30189"
+msgid "Unwatched Movies"
+msgstr "فیلمە نەبینراوەکان"
+
+msgctxt "#30229"
+msgid "Random Items"
+msgstr "بابەتە هەڕەمەکییەکان"
+
+msgctxt "#30230"
+msgid "Recommended Items"
+msgstr "بابەتە پێشنیارکراوەکان"
+
+msgctxt "#30235"
+msgid "Interface"
+msgstr "ڕووکار"
+
+msgctxt "#30239"
+msgid "Reset local Kodi database"
+msgstr "ڕێستکردنەوەی بنکەدراوەی خۆیی کۆدی"
+
+msgctxt "#30249"
+msgid "Enable welcome message"
+msgstr "چالاککردنی پەیامی بەخێربێن"
+
+msgctxt "#30251"
+msgid "Recently added Home Videos"
+msgstr "ڤیدیۆکانی ماڵەوەی نوێ زیادکراو"
+
+msgctxt "#30252"
+msgid "Recently added Photos"
+msgstr "وێنەکانی نوێ زیادکراو"
+
+msgctxt "#30253"
+msgid "Favourite Home Videos"
+msgstr "ڤیدیۆکانی ماڵەوەی دڵخواز"
+
+msgctxt "#30254"
+msgid "Favourite Photos"
+msgstr "وێنە دڵخوازەکان"
+
+msgctxt "#30255"
+msgid "Favourite Albums"
+msgstr "ئەلبومە دڵخوازەکان"
+
+msgctxt "#30256"
+msgid "Recently added Music videos"
+msgstr "ڤیدیۆکانی مۆسیقای نوێ زیادکراو"
+
+msgctxt "#30257"
+msgid "In progress Music videos"
+msgstr "ڤیدیۆکانی مۆسیقای لە بەردەوامبوون"
+
+msgctxt "#30258"
+msgid "Unwatched Music videos"
+msgstr "ڤیدیۆکانی مۆسیقای نەبینراو"
+
+msgctxt "#30302"
+msgid "Movies"
+msgstr "فیلمەکان"
+
+msgctxt "#30305"
+msgid "TV Shows"
+msgstr "بەرنامەکانی تەلەفیزیۆن"
+
+msgctxt "#30401"
+msgid "Jellyfin options"
+msgstr "هەڵبژاردەکانی جێلیفین"
+
+msgctxt "#30402"
+msgid "Jellyfin transcode"
+msgstr "ترانسکۆدی جێلیفین"
+
+msgctxt "#30405"
+msgid "Add to favorites"
+msgstr "زیادکردن بۆ دڵخوازەکان"
+
+msgctxt "#30406"
+msgid "Remove from favorites"
+msgstr "لابردن لە دڵخوازەکان"
+
+msgctxt "#30408"
+msgid "Settings"
+msgstr "ڕێکخستنەکان"
+
+msgctxt "#30409"
+msgid "Delete from Jellyfin"
+msgstr "سڕینەوە لە جێلیفین"
+
+msgctxt "#30410"
+msgid "Refresh this item"
+msgstr "نوێکردنەوەی ئەم بابەتە"
+
+msgctxt "#30412"
+msgid "Transcode"
+msgstr "ترانسکۆد"
+
+msgctxt "#30500"
+msgid "Verify connection"
+msgstr "پشتڕاستکردنەوەی پەیوەندی"
+
+msgctxt "#30504"
+msgid "Use alternate device name"
+msgstr "بەکارهێنانی ناوی ئامێری جێگرەوە"
+
+msgctxt "#30506"
+msgid "Sync"
+msgstr "هاوکاتکردن"
+
+msgctxt "#30507"
+msgid "Enable notification if update count is greater than"
+msgstr "چالاککردنی ئاگادارکردنەوە ئەگەر ژمارەی نوێکردنەوە گەورەتر بێت لە"
+
+msgctxt "#30509"
+msgid "Enable music library"
+msgstr "چالاککردنی کتێبخانەی مۆسیقا"
+
+msgctxt "#30511"
+msgid "Playback mode"
+msgstr "دۆخی پەخشکردن"
+
+msgctxt "#30512"
+msgid "Enable artwork caching"
+msgstr "چالاککردنی کاشکردنی هونەر"
+
+msgctxt "#30515"
+msgid "Paging - max items requested (default: 15)"
+msgstr "پەڕەکردن - زۆرترین بابەتی داواکراو (بنەڕەت: 15)"
+
+msgctxt "#30516"
+msgid "Playback"
+msgstr "پەخشکردن"
+
+msgctxt "#30517"
+msgid "Network credentials"
+msgstr "زانیارییەکانی تۆڕ"
+
+msgctxt "#30518"
+msgid "Enable cinema mode"
+msgstr "چالاککردنی دۆخی سینەما"
+
+msgctxt "#30519"
+msgid "Ask to play trailers"
+msgstr "داواکردن بۆ پەخشکردنی ترەیلەرەکان"
+
+msgctxt "#30520"
+msgid "Skip the delete confirmation (use at your own risk)"
+msgstr "تێپەڕاندنی دڵنیاکردنەوەی سڕینەوە (بە مەترسی خۆت بەکاریبهێنە)"
+
+msgctxt "#30521"
+msgid "Jump back on resume (in seconds)"
+msgstr "گەڕانەوە بۆ دواوە لە کاتی بەردەوامبوون (بە چرکە)"
+
+msgctxt "#30522"
+msgid "Transcode H265/HEVC"
+msgstr "ترانسکۆدی H265/HEVC"
+
+msgctxt "#30523"
+msgid "Transcode MPEG2"
+msgstr "ترانسکۆدی MPEG2"
+
+msgctxt "#30524"
+msgid "Transcode VC-1"
+msgstr "ترانسکۆدی VC-1"
+
+msgctxt "#30525"
+msgid "Transcode VP9"
+msgstr "ترانسکۆدی VP9"
+
+msgctxt "#30526"
+msgid "Transcode AV1"
+msgstr "ترانسکۆدی AV1"
+
+msgctxt "#30527"
+msgid "Ignore specials in next episodes"
+msgstr "پشتگوێخستنی تایبەتەکان لە ئەڵقەکانی داهاتوو"
+
+msgctxt "#30528"
+msgid "Permanent users"
+msgstr "بەکارهێنەرە هەمیشەییەکان"
+
+msgctxt "#30529"
+msgid "Startup delay (in seconds)"
+msgstr "دواکەوتنی دەستپێکردن (بە چرکە)"
+
+msgctxt "#30530"
+msgid "Enable server restart message"
+msgstr "چالاککردنی پەیامی دووبارە دەستپێکردنەوەی ڕاژەکار"
+
+msgctxt "#30531"
+msgid "Enable new content"
+msgstr "چالاککردنی ناوەڕۆکی نوێ"
+
+msgctxt "#30532"
+msgid "Duration of the video library pop up"
+msgstr "ماوەی پەنجەرەی کتێبخانەی ڤیدیۆ"
+
+msgctxt "#30533"
+msgid "Duration of the music library pop up"
+msgstr "ماوەی پەنجەرەی کتێبخانەی مۆسیقا"
+
+msgctxt "#30534"
+msgid "Notifications (in seconds)"
+msgstr "ئاگادارکردنەوەکان (بە چرکە)"
+
+msgctxt "#30535"
+msgid "Generate a new device Id"
+msgstr "دروستکردنی ناسنامەی ئامێری نوێ"
+
+msgctxt "#30536"
+msgid "Allow the screensaver during syncs"
+msgstr "ڕێگەدان بە شاشەپارێزەر لە کاتی هاوکاتکردنەکان"
+
+msgctxt "#30537"
+msgid "Transcode Hi10P"
+msgstr "ترانسکۆدی Hi10P"
+
+msgctxt "#30538"
+msgid "Max days in next episodes"
+msgstr "زۆرترین ڕۆژ لە ئەڵقەکانی داهاتوودا"
+
+msgctxt "#30539"
+msgid "Login"
+msgstr "چوونەژوورەوە"
+
+msgctxt "#30540"
+msgid "Manual login"
+msgstr "چوونەژوورەوەی دەستی"
+
+msgctxt "#30543"
+msgid "Username or email"
+msgstr "ناوی بەکارهێنەر یان ئیمەیل"
+
+msgctxt "#30545"
+msgid "Enable server offline"
+msgstr "چالاککردنی ڕاژەکاری ئۆفلاین"
+
+msgctxt "#30547"
+msgid "Display message"
+msgstr "پیشاندانی نامە"
+
+msgctxt "#30602"
+msgid "Password"
+msgstr "وشەی نهێنی"
+
+msgctxt "#30605"
+msgid "Sign in"
+msgstr "چوونەژوورەوە"
+
+msgctxt "#30606"
+msgid "Cancel"
+msgstr "هەڵوەشاندنەوە"
+
+msgctxt "#30607"
+msgid "Select main server"
+msgstr "هەڵبژاردنی ڕاژەکاری سەرەکی"
+
+msgctxt "#30608"
+msgid "Username or password cannot be empty"
+msgstr "ناوی بەکارهێنەر یان وشەی نهێنی نابێت بەتاڵ بێت"
+
+msgctxt "#30609"
+msgid "Unable to connect to the selected server"
+msgstr "ناتوانرێت بەسترێت بە ڕاژەکاری هەڵبژێردراو"
+
+msgctxt "#30610"
+msgid "Connect to"
+msgstr "بەستن بە"
+
+msgctxt "#30611"
+msgid "Manually add server"
+msgstr "زیادکردنی ڕاژەکار بە دەستی"
+
+msgctxt "#30612"
+msgid "Please sign in"
+msgstr "تکایە بچۆرە ژوورەوە"
+
+msgctxt "#30613"
+msgid "Change Jellyfin Connect user"
+msgstr "گۆڕینی بەکارهێنەری Jellyfin Connect"
+
+msgctxt "#30614"
+msgid "Connect to server"
+msgstr "بەستن بە ڕاژەکار"
+
+msgctxt "#30615"
+msgid "Host"
+msgstr "خانەخوێ"
+
+msgctxt "#30616"
+msgid "Connect"
+msgstr "بەستن"
+
+msgctxt "#30617"
+msgid "Server or port cannot be empty"
+msgstr "ڕاژەکار یان پۆرت نابێت بەتاڵ بێت"
+
+msgctxt "#30618"
+msgid "Quick Connect"
+msgstr "Quick Connect"
+
+msgctxt "#30619"
+msgid "Enter this code in the Jellyfin app or web interface:"
+msgstr "ئەم کۆدە لە ئەپی Jellyfin یان ڕووکاری وێب بنووسە:"
+
+msgctxt "#30620"
+msgid "Waiting for authorization..."
+msgstr "چاوەڕوانی مۆڵەتدانە..."
+
+msgctxt "#30621"
+msgid "Quick Connect is not available on this server"
+msgstr "Quick Connect لەم ڕاژەکارەدا بەردەست نییە"
+
+msgctxt "#30622"
+msgid "Quick Connect timed out. Please try again."
+msgstr "کاتی Quick Connect تەواو بوو. تکایە دووبارە هەوڵ بدە."
+
+msgctxt "#33000"
+msgid "Welcome"
+msgstr "بەخێربێن"
+
+msgctxt "#33006"
+msgid "Server is restarting"
+msgstr "ڕاژەکار دووبارە دەست پێدەکاتەوە"
+
+msgctxt "#33009"
+msgid "Invalid username or password"
+msgstr "ناوی بەکارهێنەر یان وشەی نهێنی هەڵە"
+
+msgctxt "#33013"
+msgid "Choose the audio stream"
+msgstr "هەڵبژاردنی ستریمی دەنگ"
+
+msgctxt "#33014"
+msgid "Choose the subtitles stream"
+msgstr "هەڵبژاردنی ستریمی ژێرنووس"
+
+msgctxt "#33015"
+msgid "Delete file from Jellyfin?"
+msgstr "فایل لە Jellyfin بسڕدرێتەوە؟"
+
+msgctxt "#33016"
+msgid "Play trailers?"
+msgstr "تریلەرەکان پەخش بکرێن؟"
+
+msgctxt "#33018"
+msgid "Gathering boxsets"
+msgstr "کۆکردنەوەی بۆکسسێتەکان"
+
+msgctxt "#33021"
+msgid "Gathering:"
+msgstr "کۆکردنەوە:"
+
+msgctxt "#33025"
+msgid "Completed in:"
+msgstr "تەواو بوو لە:"
+
+msgctxt "#33033"
+msgid "A new device Id has been generated. Kodi will now restart."
+msgstr "ناسنامەی ئامێرێکی نوێ دروست کرا. کۆدی ئێستا دووبارە دەست پێدەکاتەوە."
+
+msgctxt "#33035"
+msgid "Caution! If you choose Native mode, certain Jellyfin features will be missing, such as: Jellyfin cinema mode, direct stream/transcode options and parental access schedule."
+msgstr ""
+"ئاگاداربە! ئەگەر دۆخی Native هەڵبژێریت، هەندێک تایبەتمەندی Jellyfin ون دەبن، "
+"وەک: دۆخی سینەمای Jellyfin، هەڵبژاردەکانی پەخشی ڕاستەوخۆ/ترانسکۆد و خشتەی "
+"دەستگەیشتنی دایک و باوک."
+
+msgctxt "#33036"
+msgid "Add-on (default)"
+msgstr "پێوەکراو (بنەڕەت)"
+
+msgctxt "#33037"
+msgid "Native (direct paths)"
+msgstr "Native (ڕێڕەوی ڕاستەوخۆ)"
+
+msgctxt "#33039"
+msgid "Enable music library?"
+msgstr "کتێبخانەی مۆسیقا چالاک بکرێت؟"
+
+msgctxt "#33047"
+msgid "Kodi can't locate file:"
+msgstr "کۆدی ناتوانێت فایل بدۆزێتەوە:"
+
+msgctxt "#33048"
+msgid "You may need to verify your network credentials in the add-on settings or use the Jellyfin path substitution to format your path correctly (Jellyfin dashboard > library). Stop syncing?"
+msgstr ""
+"لەوانەیە پێویست بێت زانیارییەکانی تۆڕەکەت لە ڕێکخستنەکانی پێوەکراو پشتڕاست "
+"بکەیتەوە یان جێگۆڕکێی ڕێڕەوی Jellyfin بەکاربهێنیت بۆ ڕێکخستنی ڕێڕەوەکەت بە "
+"دروستی (داشبۆردی Jellyfin > کتێبخانە). هاوکاتکردن بوەستێنرێت؟"
+
+msgctxt "#33049"
+msgid "New"
+msgstr "نوێ"
+
+msgctxt "#33054"
+msgid "Add user to session"
+msgstr "زیادکردنی بەکارهێنەر بۆ دانیشتن"
+
+msgctxt "#33058"
+msgid "Perform local database reset"
+msgstr "ئەنجامدانی ڕێستکردنەوەی بنکەدراوەی ناوخۆیی"
+
+msgctxt "#33060"
+msgid "Sync theme media"
+msgstr "هاوکاتکردنی میدیای ڕووکار"
+
+msgctxt "#33061"
+msgid "Add/Remove user from the session"
+msgstr "زیادکردن/لابردنی بەکارهێنەر لە دانیشتن"
+
+msgctxt "#33062"
+msgid "Add user"
+msgstr "زیادکردنی بەکارهێنەر"
+
+msgctxt "#33063"
+msgid "Remove user"
+msgstr "لابردنی بەکارهێنەر"
+
+msgctxt "#33064"
+msgid "Remove user from the session"
+msgstr "لابردنی بەکارهێنەر لە دانیشتن"
+
+msgctxt "#33074"
+msgid "Are you sure you want to reset your local Kodi database?"
+msgstr "دڵنیایت دەتەوێت بنکەدراوەی ناوخۆیی کۆدی ڕێست بکەیتەوە؟"
+
+msgctxt "#33086"
+msgid "Remove all cached artwork?"
+msgstr "هەموو هونەرە کاشکراوەکان لاببرێن؟"
+
+msgctxt "#33087"
+msgid "Reset all Jellyfin add-on settings?"
+msgstr "هەموو ڕێکخستنەکانی پێوەکراوی Jellyfin ڕێست بکرێنەوە؟"
+
+msgctxt "#33088"
+msgid "Database reset has completed, Kodi will now restart to apply the changes."
+msgstr ""
+"ڕێستکردنەوەی بنکەدراوە تەواو بوو، کۆدی ئێستا دووبارە دەست پێدەکاتەوە بۆ "
+"جێبەجێکردنی گۆڕانکارییەکان."
+
+msgctxt "#33089"
+msgid "Enter folder name for backup"
+msgstr "ناوی فۆڵدەر بنووسە بۆ پاشەکەوت"
+
+msgctxt "#33090"
+msgid "Replace existing backup?"
+msgstr "پاشەکەوتی هەبوو جێگۆڕ بکرێت؟"
+
+msgctxt "#33091"
+msgid "Created backup at:"
+msgstr "پاشەکەوت دروست کرا لە:"
+
+msgctxt "#33092"
+msgid "Create a backup"
+msgstr "دروستکردنی پاشەکەوت"
+
+msgctxt "#33093"
+msgid "Backup folder"
+msgstr "فۆڵدەری پاشەکەوت"
+
+msgctxt "#33097"
+msgid "Important, cleanonupdate was removed in your advanced settings to prevent conflict with Jellyfin for Kodi. Kodi will restart now."
+msgstr ""
+"گرنگ، cleanonupdate لە ڕێکخستنەکانی پێشکەوتووت لابراوە بۆ ڕێگرتن لە ناکۆکی "
+"لەگەڵ Jellyfin for Kodi. کۆدی ئێستا دووبارە دەست پێدەکاتەوە."
+
+msgctxt "#33098"
+msgid "Refresh boxsets"
+msgstr "نوێکردنەوەی بۆکسسێتەکان"
+
+msgctxt "#33099"
+msgid "Install the server plugin Kodi Sync Queue to automatically apply Jellyfin library updates at startup. This setting can be found in the add-on settings > sync options > Enable Kodi Sync Queue."
+msgstr ""
+"پێوەکراوی ڕاژەکاری Kodi Sync Queue دابمەزرێنە بۆ جێبەجێکردنی خۆکارانەی "
+"نوێکردنەوەکانی کتێبخانەی Jellyfin لە کاتی دەستپێکردن. ئەم ڕێکخستنە لە "
+"ڕێکخستنەکانی پێوەکراو > هەڵبژاردەکانی هاوکاتکردن > چالاککردنی Kodi Sync Queue "
+"دەدۆزرێتەوە."
+
+msgctxt "#33101"
+msgid "Since you are using native playback mode with music enabled, do you want to import music rating from files?"
+msgstr ""
+"چونکە تۆ دۆخی پەخشی Native بە مۆسیقای چالاککراو بەکاردەهێنیت، دەتەوێت "
+"هەڵسەنگاندنی مۆسیقا لە فایلەکان هاوردە بکەیت؟"
+
+msgctxt "#33102"
+msgid "Resume the previous sync?"
+msgstr "هاوکاتکردنی پێشوو بەردەوام بێت؟"
+
+msgctxt "#33104"
+msgid "Find more info in the github wiki/Create-and-restore-from-backup."
+msgstr "زانیاری زیاتر لە ویکیی github/Create-and-restore-from-backup بدۆزەرەوە."
+
+msgctxt "#33105"
+msgid "Enable the context menu"
+msgstr "چالاککردنی لیستی چوارچێوە"
+
+msgctxt "#33106"
+msgid "Enable the option to transcode"
+msgstr "چالاککردنی هەڵبژاردەی ترانسکۆد"
+
+msgctxt "#33107"
+msgid "Users added to the session (no space between users). (eg username,username2)"
+msgstr ""
+"بەکارهێنەرانی زیادکراو بۆ دانیشتن (بێ بۆشایی لە نێوان بەکارهێنەران). (بۆ "
+"نموونە username,username2)"
+
+msgctxt "#33108"
+msgid "Notifications are delayed during video playback (except live tv)."
+msgstr ""
+"ئاگادارکردنەوەکان لە کاتی پەخشی ڤیدیۆ دوا دەخرێن (جگە لە تەلەفیزیۆنی "
+"ڕاستەوخۆ)."
+
+msgctxt "#33109"
+msgid "Plugin"
+msgstr "پێوەکراو"
+
+msgctxt "#33110"
+msgid "Restart Kodi to take effect."
+msgstr "کۆدی دووبارە دەست پێبکەرەوە بۆ کاریگەربوون."
+
+msgctxt "#33111"
+msgid "Reset the local database to apply the playback mode change."
+msgstr "بنکەدراوەی ناوخۆیی ڕێست بکەرەوە بۆ جێبەجێکردنی گۆڕینی دۆخی پەخش."
+
+msgctxt "#33112"
+msgid "Applies to Native and Add-on playback mode"
+msgstr "بۆ دۆخی پەخشی Native و پێوەکراو کاردەکات"
+
+msgctxt "#33113"
+msgid "Applies to Add-on playback mode only"
+msgstr "تەنها بۆ دۆخی پەخشی پێوەکراو کاردەکات"
+
+msgctxt "#33114"
+msgid "Enable external subtitles"
+msgstr "چالاککردنی ژێرنووسە دەرەکییەکان"
+
+msgctxt "#33115"
+msgid "Transcode options"
+msgstr "هەڵبژاردەکانی ترانسکۆد"
+
+msgctxt "#33116"
+msgid "Compress artwork (reduces quality)"
+msgstr "پەستانکردنەوەی هونەر (کوالیتی کەم دەکاتەوە)"
+
+msgctxt "#33118"
+msgid "You've changed the playback mode. Kodi needs to be reset to apply the change, would you like to do this now?"
+msgstr ""
+"تۆ دۆخی پەخشەکەت گۆڕیوە. کۆدی پێویستە ڕێست بکرێتەوە بۆ جێبەجێکردنی "
+"گۆڕانکارییەکە، دەتەوێت ئێستا ئەمە بکەیت؟"
+
+msgctxt "#33119"
+msgid "Something went wrong during the sync. You'll be able to restore progress when restarting Kodi. If the problem persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"هەڵەیەک ڕوویدا لە کاتی هاوکاتکردن. دەتوانیت پێشکەوتن بگەڕێنیتەوە کاتێک کۆدی "
+"دووبارە دەست پێدەکاتەوە. ئەگەر کێشەکە بەردەوام بوو، تکایە لە فۆرەمەکانی "
+"Jellyfin for Kodi ڕاپۆرت بدە، لەگەڵ لۆگی کۆدی."
+
+msgctxt "#33120"
+msgid "Select the libraries to add"
+msgstr "کتێبخانەکان هەڵبژێرە بۆ زیادکردن"
+
+msgctxt "#33121"
+msgid "All"
+msgstr "هەموو"
+
+msgctxt "#33122"
+msgid "Restart Kodi to resume where you left off."
+msgstr "کۆدی دووبارە دەستپێبکەرەوە بۆ بەردەوامبوون لەو شوێنەی کە وازت لێهێنا."
+
+msgctxt "#33123"
+msgid "Sync library to Kodi"
+msgstr "هاوکاتکردنی کتێبخانە لەگەڵ کۆدی"
+
+msgctxt "#33124"
+msgid "Include people (slow)"
+msgstr "خستنەڕووی کەسەکان (هێواش)"
+
+msgctxt "#33125"
+msgid "Enable remote control"
+msgstr "چالاککردنی کۆنترۆڵی دوور"
+
+msgctxt "#33128"
+msgid "Failed to retrieve latest content updates. No content updates will be applied until Kodi is restarted. If this issue persists, please report on the Jellyfin for Kodi forums, with your Kodi log."
+msgstr ""
+"نوێکردنەوەکانی نوێترین ناوەڕۆک بەدەستنەهاتن. هیچ نوێکردنەوەیەکی ناوەڕۆک "
+"جێبەجێ نابێت تا کۆدی دووبارە دەستپێدەکرێتەوە. ئەگەر ئەم کێشەیە بەردەوام بوو، "
+"تکایە لە فۆرەمەکانی جێلیفین بۆ کۆدی ڕاپۆرت بدە، لەگەڵ لۆگی کۆدی."
+
+msgctxt "#33129"
+msgid "You can sync libraries by launching the Jellyfin add-on > Add libraries."
+msgstr ""
+"دەتوانیت کتێبخانەکان هاوکات بکەیت بە دەستپێکردنی زیادکراوەی جێلیفین > "
+"زیادکردنی کتێبخانەکان."
+
+msgctxt "#33130"
+msgid "Select the source"
+msgstr "سەرچاوە هەڵبژێرە"
+
+msgctxt "#33131"
+msgid "Refreshing boxsets"
+msgstr "نوێکردنەوەی بۆکسسێتەکان"
+
+msgctxt "#33132"
+msgid "Repair library"
+msgstr "چاککردنەوەی کتێبخانە"
+
+msgctxt "#33133"
+msgid "Remove library from Kodi"
+msgstr "لابردنی کتێبخانە لە کۆدی"
+
+msgctxt "#33134"
+msgid "Add server"
+msgstr "زیادکردنی ڕاژەکار"
+
+msgctxt "#33135"
+msgid "Kodi will now restart to apply a small patch for your Kodi version."
+msgstr ""
+"کۆدی ئێستا دووبارە دەستپێدەکرێتەوە بۆ جێبەجێکردنی پاتچێکی بچووک بۆ وەشانی "
+"کۆدی."
+
+msgctxt "#33136"
+msgid "Update library"
+msgstr "نوێکردنەوەی کتێبخانە"
+
+msgctxt "#33137"
+msgid "Enable Kodi Sync Queue"
+msgstr "چالاککردنی ڕیزی هاوکاتکردنی کۆدی"
+
+msgctxt "#33138"
+msgid "You can update your library manually rather than rely on the server plugin Kodi Sync Queue. Launch the add-on and update libraries (or per library). To remove content, you'll need to repair the library."
+msgstr ""
+"دەتوانیت کتێبخانەکەت بە دەستی نوێ بکەیتەوە لەبری پشتبەستن بە پلاگینی ڕاژەکار "
+"ڕیزی هاوکاتکردنی کۆدی. زیادکراوەکە دەستپێبکە و کتێبخانەکان نوێ بکەرەوە (یان "
+"بۆ هەر کتێبخانەیەک). بۆ لابردنی ناوەڕۆک، پێویستە کتێبخانەکە چاک بکەیتەوە."
+
+msgctxt "#33139"
+msgid "Update libraries"
+msgstr "نوێکردنەوەی کتێبخانەکان"
+
+msgctxt "#33140"
+msgid "Repair libraries"
+msgstr "چاککردنەوەی کتێبخانەکان"
+
+msgctxt "#33141"
+msgid "Remove server"
+msgstr "لابردنی ڕاژەکار"
+
+msgctxt "#33142"
+msgid "Something went wrong. Try again later."
+msgstr "هەڵەیەک ڕوویدا. دواتر هەوڵبدەرەوە."
+
+msgctxt "#33143"
+msgid "Enable the option to delete"
+msgstr "چالاککردنی هەڵبژاردەی سڕینەوە"
+
+msgctxt "#33144"
+msgid "Removing library"
+msgstr "لابردنی کتێبخانە"
+
+msgctxt "#33145"
+msgid "Please make sure your Samba (smb) share of your Jellyfin server is accessible to your Kodi installation and that you have path substitution configured on your server. Otherwise, Kodi may fail to locate your files."
+msgstr ""
+"تکایە دڵنیابەرەوە کە هاوبەشی سامبا (smb)ی ڕاژەکاری جێلیفینەکەت بۆ "
+"دامەزراندنی کۆدی دەستڕاگەیشتنە و کە جێگۆڕکێی ڕێگا لە ڕاژەکارەکەتدا ڕێکخراوە. "
+"ئەگەر نا، کۆدی لەوانەیە نەتوانێت فایلەکانت بدۆزێتەوە."
+
+msgctxt "#33146"
+msgid "Unable to connect to Jellyfin."
+msgstr "ناتوانرێت پەیوەندی بە جێلیفینەوە بکرێت."
+
+msgctxt "#33147"
+msgid "Your access to Jellyfin is restricted."
+msgstr "دەستڕاگەیشتنت بە جێلیفین سنووردارە."
+
+msgctxt "#33148"
+msgid "Your access to this server is restricted."
+msgstr "دەستڕاگەیشتنت بەم ڕاژەکارە سنووردارە."
+
+msgctxt "#33149"
+msgid "Unable to connect to this server."
+msgstr "ناتوانرێت پەیوەندی بەم ڕاژەکارەوە بکرێت."
+
+msgctxt "#33150"
+msgid "Update server information"
+msgstr "نوێکردنەوەی زانیاری ڕاژەکار"
+
+msgctxt "#33151"
+msgid "Reconnect to the same server that was previously loaded. If you want to use a different server, reset your local database, including your user information."
+msgstr ""
+"دووبارە پەیوەندی بکە بە هەمان ئەو ڕاژەکارەی کە پێشتر بارکرابوو. ئەگەر "
+"دەتەوێت ڕاژەکارێکی جیاواز بەکاربهێنیت، بنکەدراوە ناوخۆییەکەت ڕێست بکەرەوە، "
+"لەگەڵ زانیاری بەکارهێنەرەکەت."
+
+msgctxt "#33152"
+msgid "Unable to locate TV Tunes in Kodi."
+msgstr "ناتوانرێت TV Tunes لە کۆدی بدۆزرێتەوە."
+
+msgctxt "#33153"
+msgid "Your Jellyfin theme media has been synced to Kodi"
+msgstr "میدیای ڕووکاری جێلیفینەکەت هاوکات کراوە لەگەڵ کۆدی"
+
+msgctxt "#33154"
+msgid "Add libraries"
+msgstr "زیادکردنی کتێبخانەکان"
+
+msgctxt "#33155"
+msgid "The currently applied patch for Jellyfin for Kodi is corrupted! Please post to the Jellyfin for Kodi forums if this issue persists. This will need to be fixed as soon as possible."
+msgstr ""
+"ئەو پاتچەی کە ئێستا جێبەجێکراوە بۆ جێلیفین بۆ کۆدی تێکچووە! تکایە لە "
+"فۆرەمەکانی جێلیفین بۆ کۆدی بنووسە ئەگەر ئەم کێشەیە بەردەوام بوو. پێویستە "
+"ئەمە هەر زوو چارەسەر بکرێت."
+
+msgctxt "#33156"
+msgid "A patch has been applied!"
+msgstr "پاتچێک جێبەجێکرا!"
+
+msgctxt "#33157"
+msgid "Audio only"
+msgstr "تەنها دەنگ"
+
+msgctxt "#33158"
+msgid "Subtitles only"
+msgstr "تەنها ژێرنووس"
+
+msgctxt "#33159"
+msgid "Enable audio/subtitles selection"
+msgstr "چالاککردنی هەڵبژاردەی دەنگ/ژێرنووس"
+
+msgctxt "#33163"
+msgid "Disabled/Media default"
+msgstr "ناچالاک/بنەڕەتی میدیا"
+
+msgctxt "#33160"
+msgid "To avoid errors, please update Jellyfin for Kodi to version: "
+msgstr "بۆ دوورکەوتنەوە لە هەڵە، تکایە جێلیفین بۆ کۆدی نوێ بکەرەوە بۆ وەشانی: "
+
+msgctxt "#33161"
+msgid "Update password"
+msgstr "نوێکردنەوەی وشەی نهێنی"
+
+msgctxt "#33162"
+msgid "Reset the music library?"
+msgstr "کتێبخانەی مۆسیقا ڕێست بکرێتەوە؟"
+
+msgctxt "#33164"
+msgid "Mask sensitive information in log (does not apply to kodi logging)"
+msgstr "شاردنەوەی زانیاری هەستیار لە لۆگدا (بۆ لۆگکردنی کۆدی جێبەجێ نابێت)"
+
+msgctxt "#33165"
+msgid "Failed to create backup"
+msgstr "دروستکردنی پاڵپشت بەدەستنەهات"
+
+msgctxt "#33166"
+msgid "(dynamic)"
+msgstr "(داینامیک)"
+
+msgctxt "#33167"
+msgid "Recently added"
+msgstr "دوایین زیادکراو"
+
+msgctxt "#33168"
+msgid "Favourites"
+msgstr "دڵخوازەکان"
+
+msgctxt "#33169"
+msgid "In Progress"
+msgstr "لە بەردەوامبووندا"
+
+msgctxt "#33170"
+msgid "Unwatched"
+msgstr "نەبینراو"
+
+msgctxt "#33171"
+msgid "By first letter"
+msgstr "بەپێی یەکەم پیت"
+
+msgctxt "#33172"
+msgid "You have {number} updates pending. This may take a little while before seeing new content. It might be faster to update your libraries via launching the Jellyfin add-on > update libraries. Proceed anyway?"
+msgstr ""
+"{number} نوێکردنەوەی چاوەڕوانکراوت هەیە. لەوانەیە کەمێک بخایەنێت پێش بینینی "
+"ناوەڕۆکی نوێ. لەوانەیە خێراتر بێت کتێبخانەکانت نوێ بکەیتەوە بە دەستپێکردنی "
+"زیادکراوەی جێلیفین > نوێکردنەوەی کتێبخانەکان. بەهەرحاڵ بەردەوام ببیت؟"
+
+msgctxt "#33173"
+msgid "Forget about the previous sync? This is not recommended."
+msgstr "لە هاوکاتکردنی پێشوو پەشیمان ببە؟ ئەمە پێشنیار ناکرێت."
+
+msgctxt "#33174"
+msgid "Paging - download threads (default: 3)"
+msgstr "پەڕەکردن - ڕێڕەوەکانی داگرتن (بنەڕەت: 3)"
+
+msgctxt "#33175"
+msgid "Paging tip: Each download thread requests your max items value from Jellyfin at the same time."
+msgstr ""
+"ئامۆژگاری پەڕەکردن: هەر ڕێڕەوێکی داگرتن بە هەمان کاتدا بەهای زۆرترین "
+"بڕگەکانت لە جێلیفین داوا دەکات."
+
+msgctxt "#33176"
+msgid "Update or repair your libraries to apply the changes below."
+msgstr ""
+"کتێبخانەکانت نوێ بکەرەوە یان چاک بکەرەوە بۆ جێبەجێکردنی گۆڕانکارییەکانی "
+"خوارەوە."
+
+msgctxt "#33177"
+msgid "Display the progress bar if update count greater than"
+msgstr "پیشاندانی شریتی پێشکەوتن ئەگەر ژمارەی نوێکردنەوە گەورەتر بوو لە"
+
+msgctxt "#33178"
+msgid "Processing updates"
+msgstr "پڕۆسەکردنی نوێکردنەوەکان"
+
+msgctxt "#33179"
+msgid "Force transcode"
+msgstr "ناچارکردنی ترانسکۆد"
+
+msgctxt "#33180"
+msgid "Restart Jellyfin for Kodi"
+msgstr "دووبارە دەستپێکردنەوەی جێلیفین بۆ کۆدی"
+
+msgctxt "#33181"
+msgid "Restarting to apply the patch"
+msgstr "دووبارە دەستپێکردنەوە بۆ جێبەجێکردنی پاتچەکە"
+
+msgctxt "#33182"
+msgid "Play with cinema mode"
+msgstr "لێدان بە دۆخی سینەما"
+
+msgctxt "#33183"
+msgid "Enable the option to play with cinema mode"
+msgstr "چالاککردنی هەڵبژاردەی لێدان بە دۆخی سینەما"
+
+msgctxt "#33184"
+msgid "Remove libraries"
+msgstr "لابردنی کتێبخانەکان"
+
+msgctxt "#33185"
+msgid "Enable sync during playback (may cause some lag)"
+msgstr "چالاککردنی هاوکاتکردن لە کاتی پەخشکردن (لەوانەیە کەمێک خاوی دروست بکات)"
+
+msgctxt "#33186"
+msgid "The Kodi Sync Queue speeds up the start up sync. Other syncs are triggered by server events."
+msgstr ""
+"ڕیزی هاوکاتکردنی کۆدی خێرایی دەستپێکردنەوەی هاوکاتکردن زیاد دەکات. "
+"هاوکاتکردنەکانی تر بە ڕووداوەکانی ڕاژەکار دەستپێدەکرێن."
+
+msgctxt "#33191"
+msgid "Restart Jellyfin for Kodi to apply this change?"
+msgstr "جێلیفین بۆ کۆدی دووبارە دەستپێبکرێتەوە بۆ جێبەجێکردنی ئەم گۆڕانکارییە؟"
+
+msgctxt "#33193"
+msgid "Restarting..."
+msgstr "دووبارە دەستپێکردنەوە…"
+
+msgctxt "#33194"
+msgid "Manage libraries"
+msgstr "بەڕێوەبردنی کتێبخانەکان"
+
+msgctxt "#33195"
+msgid "Enable Jellyfin for Kodi"
+msgstr "چالاککردنی جێلیفین بۆ کۆدی"
+
+msgctxt "#33196"
+msgid "Advanced options"
+msgstr "هەڵبژاردەکانی پێشکەوتوو"
+
+msgctxt "#33197"
+msgid "A sync is already running, please wait until it completes and try again."
+msgstr ""
+"هاوکاتکردنێک پێشتر لە کاردایە، تکایە چاوەڕێ بکە تا تەواو دەبێت و دووبارە "
+"هەوڵبدەرەوە."
+
+msgctxt "#33198"
+msgid "Select the libraries to update"
+msgstr "کتێبخانەکان هەڵبژێرە بۆ نوێکردنەوە"
+
+msgctxt "#33199"
+msgid "Select the libraries to repair"
+msgstr "کتێبخانەکان هەڵبژێرە بۆ چاککردنەوە"
+
+msgctxt "#33200"
+msgid "Select the libraries to remove"
+msgstr "کتێبخانەکان هەڵبژێرە بۆ لابردن"
+
+msgctxt "#33201"
+msgid "Max artwork resolution"
+msgstr "زۆرترین قەبارەی هونەری"
+
+msgctxt "#33202"
+msgid "Transcode H265/HEVC RExt"
+msgstr "ترانسکۆدکردنی H265/HEVC RExt"
+
+msgctxt "#33203"
+msgid "Manage path replacements"
+msgstr "بەڕێوەبردنی جێگۆڕکێی ڕێگا"
+
+msgctxt "#33204"
+msgid "Finish"
+msgstr "تەواوکردن"
+
+msgctxt "#33205"
+msgid "New Path Replacement"
+msgstr "جێگۆڕکێی ڕێگای نوێ"
+
+msgctxt "#33206"
+msgid "Remote Path"
+msgstr "ڕێگای دوور"
+
+msgctxt "#33207"
+msgid "Local Path"
+msgstr "ڕێگای ناوخۆیی"
+
+msgctxt "#33208"
+msgid "360"
+msgstr "360"
+
+msgctxt "#33209"
+msgid "480"
+msgstr "480"
+
+msgctxt "#33210"
+msgid "600"
+msgstr "600"
+
+msgctxt "#33211"
+msgid "720"
+msgstr "720"
+
+msgctxt "#33212"
+msgid "1080"
+msgstr "1080"
+
+msgctxt "#33213"
+msgid "Unlimited [default]"
+msgstr "بێ سنوور [بنەڕەت]"
+
+msgctxt "#33214"
+msgid "0.5 Mbps"
+msgstr "0.5 Mbps"
+
+msgctxt "#33215"
+msgid "1.0 Mbps"
+msgstr "1.0 Mbps"
+
+msgctxt "#33216"
+msgid "1.5 Mbps"
+msgstr "1.5 Mbps"
+
+msgctxt "#33217"
+msgid "2.0 Mbps"
+msgstr "2.0 Mbps"
+
+msgctxt "#33218"
+msgid "2.5 Mbps"
+msgstr "2.5 Mbps"
+
+msgctxt "#33219"
+msgid "3.0 Mbps"
+msgstr "3.0 Mbps"
+
+msgctxt "#33220"
+msgid "4.0 Mbps"
+msgstr "4.0 Mbps"
+
+msgctxt "#33221"
+msgid "5.0 Mbps"
+msgstr "5.0 Mbps"
+
+msgctxt "#33222"
+msgid "6.0 Mbps"
+msgstr "6.0 Mbps"
+
+msgctxt "#33223"
+msgid "7.0 Mbps"
+msgstr "7.0 Mbps"
+
+msgctxt "#33224"
+msgid "8.0 Mbps"
+msgstr "8.0 Mbps"
+
+msgctxt "#33225"
+msgid "9.0 Mbps"
+msgstr "9.0 Mbps"
+
+msgctxt "#33226"
+msgid "10.0 Mbps"
+msgstr "10.0 Mbps"
+
+msgctxt "#33227"
+msgid "12.0 Mbps"
+msgstr "12.0 Mbps"
+
+msgctxt "#33228"
+msgid "14.0 Mbps"
+msgstr "14.0 Mbps"
+
+msgctxt "#33229"
+msgid "16.0 Mbps"
+msgstr "16.0 Mbps"
+
+msgctxt "#33230"
+msgid "18.0 Mbps"
+msgstr "18.0 Mbps"
+
+msgctxt "#33231"
+msgid "20.0 Mbps"
+msgstr "20.0 Mbps"
+
+msgctxt "#33232"
+msgid "25.0 Mbps"
+msgstr "25.0 Mbps"
+
+msgctxt "#33233"
+msgid "30.0 Mbps"
+msgstr "30.0 Mbps"
+
+msgctxt "#33234"
+msgid "35.0 Mbps"
+msgstr "35.0 Mbps"
+
+msgctxt "#33235"
+msgid "40.0 Mbps"
+msgstr "40.0 Mbps"
+
+msgctxt "#33236"
+msgid "100.0 Mbps"
+msgstr "100.0 Mbps"
+
+msgctxt "#33237"
+msgid "1000.0 Mbps [default]"
+msgstr "1000.0 Mbps [بنەڕەت]"
+
+msgctxt "#33238"
+msgid "Maximum"
+msgstr "زۆرترین"
+
+msgctxt "#33239"
+msgid "96"
+msgstr "96"
+
+msgctxt "#33240"
+msgid "128"
+msgstr "128"
+
+msgctxt "#33241"
+msgid "160"
+msgstr "160"
+
+msgctxt "#33242"
+msgid "192"
+msgstr "192"
+
+msgctxt "#33243"
+msgid "256"
+msgstr "256"
+
+msgctxt "#33244"
+msgid "320"
+msgstr "320"
+
+msgctxt "#33245"
+msgid "384"
+msgstr "384"
+
+msgctxt "#33246"
+msgid "Segment Skipping"
+msgstr "تێپەڕاندنی بەش"
+
+msgctxt "#33247"
+msgid "Enable segment skipping"
+msgstr "چالاککردنی تێپەڕاندنی بەش"
+
+msgctxt "#33248"
+msgid "Skip mode"
+msgstr "دۆخی تێپەڕاندن"
+
+msgctxt "#33249"
+msgid "Auto skip"
+msgstr "تێپەڕاندنی خۆکار"
+
+msgctxt "#33250"
+msgid "Show skip button"
+msgstr "پیشاندانی دوگمەی تێپەڕاندن"
+
+msgctxt "#33251"
+msgid "Ask every time"
+msgstr "هەموو جارێک بپرسە"
+
+msgctxt "#33252"
+msgid "Introduction"
+msgstr "پێشەکی"
+
+msgctxt "#33253"
+msgid "Credits"
+msgstr "نووسینەکانی کۆتایی"
+
+msgctxt "#33254"
+msgid "Recap"
+msgstr "کورتەباس"
+
+msgctxt "#33255"
+msgid "Preview"
+msgstr "پێشبینین"
+
+msgctxt "#33256"
+msgid "Skip"
+msgstr "تێپەڕاندن"
+
+msgctxt "#33259"
+msgid "Commercial"
+msgstr "ڕیکلام"
+
+msgctxt "#33261"
+msgid "Off"
+msgstr "ناچالاک"
+
+msgctxt "#33262"
+msgid "Dismiss"
+msgstr "پشتگوێخستن"
+
+msgctxt "#33264"
+msgid "{0}m {1}s"
+msgstr "{0} خولەک {1} چرکە"
+
+msgctxt "#33265"
+msgid "{0}s"
+msgstr "{0} چرکە"
+
+msgctxt "#33269"
+msgid "Enable UpNext add-on integration"
+msgstr "چالاککردنی یەکخستنی زیادکراوی UpNext"
