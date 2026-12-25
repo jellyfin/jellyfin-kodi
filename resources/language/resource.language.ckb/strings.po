@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-25 05:55+0000\n"
-"Last-Translator: Niels van Velzen <git@ndat.nl>\n"
+"PO-Revision-Date: 2026-12-26 17:29+0000\n"
+"Last-Translator: ahmadjamel89 <ahmadjamel89@gmail.com>\n"
 "Language-Team: Kurdish (Sorani) <https://translate.jellyfin.org/projects/"
 "jellyfin/jellyfin-kodi/ckb/>\n"
 "Language: ckb\n"
@@ -33,7 +33,7 @@ msgstr "ڕێگای چوونەژوورەوە"
 
 msgctxt "#30004"
 msgid "Log level"
-msgstr ""
+msgstr "ئاستی تۆمار"
 
 msgctxt "#30016"
 msgid "Device name"
