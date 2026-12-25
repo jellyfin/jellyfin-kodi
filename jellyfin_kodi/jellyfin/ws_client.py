@@ -36,6 +36,7 @@ class WSClient(threading.Thread):
         self.client = client
         threading.Thread.__init__(self)
         self.keepalive = None
+        self.connected_once = False
 
     def send(self, message, data=""):
 
@@ -119,6 +120,17 @@ class WSClient(threading.Thread):
             self.keepalive.stop()
         self.keepalive = KeepAlive(self, ws)
         self.keepalive.start()
+
+        if self.connected_once:
+            # Library changes pushed by the server while the connection was down
+            # are lost. Let the service fetch them from the sync queue.
+            LOG.info("--->[ websocket reconnected ]")
+            data = {}
+            if not self.client.config.data["app.default"]:
+                data["ServerId"] = self.client.auth.server_id
+            self.client.callback("WebSocketReconnected", data)
+
+        self.connected_once = True
 
     def on_message(self, ws, message):
 
