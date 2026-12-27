@@ -284,16 +284,21 @@ class Actions(object):
             LOG.info("[ playlist/%s ] %s", item["Id"], item["Name"])
 
             self.set_listitem(item, listitem, None, False)
-            path = "{}/Audio/{}/stream.mp3?static=true&ApiKey={}".format(
-                server_address, item["Id"], token
-            )
-            listitem.setPath(path)
 
             play = playutils.PlayUtils(
                 item, False, self.server_id, self.server, self.api_client
             )
             source = play.select_source(play.get_sources())
             play.set_external_subs(source, listitem)
+
+            # Set the stream extension to match the container
+            # format. If no container format can be determined, fall
+            # back to mp3 (legacy behavior).
+            container = (source.get("Container") or "mp3").split(",")[0]
+            path = "{}/Audio/{}/stream.{}?static=true&ApiKey={}".format(
+                server_address, item["Id"], container, token
+            )
+            listitem.setPath(path)
 
             playutils.set_properties(
                 item, item["PlaybackInfo"]["Method"], self.server_id
