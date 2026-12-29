@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-25 05:54+0000\n"
-"Last-Translator: Niels van Velzen <git@ndat.nl>\n"
+"PO-Revision-Date: 2026-12-30 11:29+0000\n"
+"Last-Translator: Xuan Hoang <whattonameidontevenknow@gmail.com>\n"
 "Language-Team: Vietnamese <https://translate.jellyfin.org/projects/jellyfin/"
 "jellyfin-kodi/vi/>\n"
 "Language: vi_vn\n"
@@ -1247,23 +1247,26 @@ msgstr "Kết nối nhanh"
 
 msgctxt "#30619"
 msgid "Enter this code in the Jellyfin app or web interface:"
-msgstr ""
+msgstr "Nhập mã này vào trong ứng dụng Jellyfin hoặc giao diện web:"
 
 msgctxt "#30620"
 msgid "Waiting for authorization..."
-msgstr ""
+msgstr "Đang chờ xác thực..."
 
+#, fuzzy
 msgctxt "#30621"
 msgid "Quick Connect is not available on this server"
-msgstr ""
+msgstr "Kết Nối Nhanh không khả dụng trên máy chủ này"
 
+#, fuzzy
 msgctxt "#30622"
 msgid "Quick Connect timed out. Please try again."
-msgstr ""
+msgstr "Đã hết thời gian chờ cho Kết Nối Nhanh. Xin vui lòng thử lại."
 
+#, fuzzy
 msgctxt "#33262"
 msgid "Dismiss"
-msgstr ""
+msgstr "Bỏ qua"
 
 msgctxt "#33264"
 msgid "{0}m {1}s"
@@ -1275,4 +1278,4 @@ msgstr ""
 
 msgctxt "#33269"
 msgid "Enable UpNext add-on integration"
-msgstr ""
+msgstr "Bật tích hợp tiện ích UpNext"
