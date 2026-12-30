@@ -23,6 +23,8 @@ LOG = LazyLogger(__name__)
 class Player(xbmc.Player):
 
     played = {}
+    playback_start_file = None
+    _start_token = None
     up_next = False
     skip_segments = {}
     skip_prompted = set()
@@ -53,6 +55,15 @@ class Player(xbmc.Player):
         First, ensure previous playback terminated correctly in Jellyfin.
         """
 
+        previous_playback = bool(self.played)
+        file_before_cleanup = self.get_playing_file() if previous_playback else None
+        if file_before_cleanup == self.playback_start_file and self.is_playing_file(
+            file_before_cleanup
+        ):
+            return
+
+        # Kodi can dispatch other playback callbacks inside waitForAbort().
+        start_token = self._start_token = object()
         self.stop_playback()
         self._reset_state(restart=True)
         count = 0
@@ -71,7 +82,7 @@ class Player(xbmc.Player):
                 except Exception:
                     count += 1
 
-                if monitor.waitForAbort(1):
+                if monitor.waitForAbort(1) or self._start_token is not start_token:
                     return
             else:
                 LOG.info("Cancel playback report")
@@ -83,7 +94,7 @@ class Player(xbmc.Player):
 
         while not items:
 
-            if monitor.waitForAbort(2):
+            if monitor.waitForAbort(2) or self._start_token is not start_token:
                 return
 
             items = window("jellyfin_play.json")
@@ -104,6 +115,12 @@ class Player(xbmc.Player):
 
         window("jellyfin_play.json", items)
 
+        # A path match confirms a file reached during cleanup.
+        self.playback_start_file = (
+            file_before_cleanup
+            if previous_playback and item["Path"] != current_file
+            else current_file
+        )
         self.set_item(current_file, item)
         # Detect current audio/subtitle state from Kodi player
         self.detect_audio_subs(item)
@@ -434,12 +451,16 @@ class Player(xbmc.Player):
 
     def onPlayBackStopped(self):
         """Will be called when user stops playing a file."""
+        self._start_token = None
+        self.playback_start_file = None
         window("jellyfin_play", clear=True)
         self.stop_playback()
         LOG.info("--<[ playback ]")
 
     def onPlayBackEnded(self):
         """Will be called when kodi stops playing a file."""
+        self._start_token = None
+        self.playback_start_file = None
         self.stop_playback()
         LOG.info("--<<[ playback ]")
 
