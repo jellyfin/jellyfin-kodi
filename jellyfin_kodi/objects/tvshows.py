@@ -149,6 +149,14 @@ class TVShows(KodiDb):
         season_episodes = {}
 
         for season in self.server.jellyfin.get_seasons(obj["Id"])["Items"]:
+            if not season.get("SeriesId"):
+                LOG.warning(
+                    "Skipping season %s [%s] of %s: no SeriesId",
+                    season.get("Name"),
+                    season.get("Id"),
+                    obj["Title"],
+                )
+                continue
 
             if season["SeriesId"] != obj["Id"]:
                 obj["SeriesId"] = season["SeriesId"]
