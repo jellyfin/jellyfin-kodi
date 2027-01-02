@@ -1261,10 +1261,34 @@ msgctxt "#33269"
 msgid "Enable UpNext add-on integration"
 msgstr "Enable UpNext add-on integration"
 
-#. Reserved: 33257, 33258 and 33260
+msgctxt "#33263"
+msgid "Cast members to sync per item"
+msgstr "Cast members to sync per item"
+
+msgctxt "#33274"
+msgid "Keep the first cast members in Jellyfin order for each movie, show and episode. Guest stars count; directors and writers do not."
+msgstr "Keep the first cast members in Jellyfin order for each movie, show and episode. Guest stars count; directors and writers do not."
+
+msgctxt "#33270"
+msgid "5"
+msgstr "5"
+
+msgctxt "#33271"
+msgid "10"
+msgstr "10"
+
+msgctxt "#33272"
+msgid "25"
+msgstr "25"
+
+msgctxt "#33273"
+msgid "50"
+msgstr "50"
+
+#. Reserved: 33257, 33258, 33260 and 33266
 #. These are currently translated and
 #. reusing them would require removal
 #. across all language files.
-#. Unused: 33263, 33266, 33267, 33268
+#. Unused: 33267, 33268
 #. Please use these next and remove from
 #. this list.

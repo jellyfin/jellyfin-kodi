@@ -68,6 +68,21 @@
 		</category>
 		<category id="sync" label="30506" help="">
 			<group id="1" label="33186">
+				<setting id="syncCastLimit" type="integer" label="33263" help="33274">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="33261">0</option>
+							<option label="33270">5</option>
+							<option label="33271">10</option>
+							<option label="33272">25</option>
+							<option label="33273">50</option>
+							<option label="33121">-1</option>
+						</options>
+					</constraints>
+					<control type="spinner" format="string"/>
+				</setting>
 				<setting id="kodiCompanion" type="boolean" label="33137" help="">
 					<level>0</level>
 					<default>true</default>

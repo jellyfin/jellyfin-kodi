@@ -98,7 +98,7 @@ class Movies(KodiDb):
         obj["Mpaa"] = API.get_mpaa(obj["Mpaa"])
         obj["Resume"] = API.adjust_resume((obj["Resume"] or 0) / 10000000.0)
         obj["Runtime"] = round(float((obj["Runtime"] or 0) / 10000000.0), 6)
-        obj["People"] = API.get_people_artwork(obj["People"])
+        obj["People"] = API.get_sync_people(obj["People"])
         obj["DateAdded"] = Local(obj["DateAdded"]).split(".")[0].replace("T", " ")
         obj["DatePlayed"] = (
             None
