@@ -227,6 +227,10 @@ add_people_movie_obj = ["{People}", "{MovieId}", "movie"]
 add_people_mvideo_obj = ["{People}", "{MvideoId}", "musicvideo"]
 add_people_tvshow_obj = ["{People}", "{ShowId}", "tvshow"]
 add_people_episode_obj = ["{People}", "{EpisodeId}", "episode"]
+delete_cast = """
+DELETE FROM actor_link WHERE media_id = ? AND media_type = ?
+"""
+
 add_actor_link = """
 INSERT INTO     actor_link(actor_id, media_id, media_type, role, cast_order)
 VALUES          (?, ?, ?, ?, ?)

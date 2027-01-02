@@ -15,6 +15,13 @@ LOG = LazyLogger(__name__)
 ##################################################################################################
 
 
+def get_sync_cast_limit():
+    try:
+        return int(settings("syncCastLimit"))
+    except (TypeError, ValueError):
+        return -1
+
+
 class API(object):
     def __init__(self, item, server=None):
         """Get item information in special cases.
@@ -255,6 +262,21 @@ class API(object):
     def get_user_artwork(self, user_id):
         """Get jellyfin user profile picture."""
         return "%s/Users/%s/Images/Primary?Format=original" % (self.server, user_id)
+
+    def get_sync_people(self, people, limit=None):
+        """Keep Jellyfin billing order and do not count crew against the cap."""
+        if limit is None:
+            limit = get_sync_cast_limit()
+        if limit >= 0:
+            retained = []
+            for person in people:
+                if person["Type"] in ("Actor", "GuestStar"):
+                    if limit == 0:
+                        continue
+                    limit -= 1
+                retained.append(person)
+            people = retained
+        return self.get_people_artwork(people)
 
     def get_people_artwork(self, people):
         """Get people (actor, director, etc) artwork."""

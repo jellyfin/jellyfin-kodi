@@ -121,7 +121,7 @@ class Kodi(object):
         except TypeError:
             return ""
 
-    def add_people(self, people, *args):
+    def add_people(self, people, media_id, media_type):
 
         def add_thumbnail(person_id, person, person_type):
 
@@ -136,6 +136,7 @@ class Kodi(object):
 
                 self.artwork.update(person["imageurl"], person_id, art, "thumb")
 
+        args = (media_id, media_type)
         cast_order = 1
 
         bulk_updates = {}
@@ -175,6 +176,10 @@ class Kodi(object):
                 )
 
             add_thumbnail(person_id, person, person_type)
+
+        # Replace just this item's cast, not the shared people or other items links...
+        if media_type in ("movie", "tvshow", "episode"):
+            self.cursor.execute(QU.delete_cast, args)
 
         for sql, parameters in bulk_updates.items():
             self.cursor.executemany(sql, parameters)
